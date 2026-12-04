@@ -95,17 +95,17 @@ input,select{
 
 <div class="card green">
 <h3>Top Bullish Sector</h3>
-Defence
+Loading...
 </div>
 
 <div class="card red">
 <h3>Top Risk Sector</h3>
-IT Services
+Loading...
 </div>
 
 <div class="card grey">
 <h3>Emerging Theme</h3>
-Renewable Energy
+Loading...
 </div>
 
 </div>
@@ -183,13 +183,27 @@ Renewable Energy
 fetch('news-data.json')
 .then(r=>r.json())
 .then(data=>{
+
 document.getElementById('marketData').innerHTML =
-"<b>Last Updated:</b> " + data.lastUpdated +
-"<br><br><b>Status:</b> Dashboard Connected";
+"<b>Last Updated:</b> "
++ data.lastUpdated
++ "<br><br><b>Status:</b> Dashboard Connected";
+
+document.getElementById('bullishSector').innerText =
+data.bullishSector;
+
+document.getElementById('riskSector').innerText =
+data.riskSector;
+
+document.getElementById('emergingTheme').innerText =
+data.emergingTheme;
+
 })
 .catch(()=>{
+
 document.getElementById('marketData').innerHTML =
 "Unable to connect to news-data.json";
+
 });
 
 </script>
