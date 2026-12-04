@@ -12,30 +12,20 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Create Market Intelligence Data
-        run: |
-          cat > news-data.json << 'EOF'
-          {
-            "lastUpdated":"AUTO",
-            "bullishSector":"Defence",
-            "riskSector":"IT Services",
-            "emergingTheme":"Renewable Energy",
-            "opportunities":[
-              "HAL",
-              "BEL",
-              "BHEL",
-              "NTPC Green",
-              "Power Grid"
-            ],
-            "risks":[
-              "Weak IT Demand",
-              "Rising FMCG Costs",
-              "Auto Margin Pressure"
-            ]
-          }
-          EOF
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
 
-          sed -i "s/AUTO/$(date)/g" news-data.json
+      - name: Install Dependencies
+        run: |
+          pip install requests
+
+      - name: Run News Processor
+        env:
+          NEWSAPI_KEY: ${{ secrets.NEWSAPI_KEY }}
+        run: |
+          python process_news.py
 
       - name: Commit Updates
         run: |
@@ -44,6 +34,6 @@ jobs:
 
           git add news-data.json
 
-          git commit -m "update market intelligence" || true
+          git commit -m "update market news" || true
 
           git push
