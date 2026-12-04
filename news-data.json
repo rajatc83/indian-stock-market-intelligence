@@ -1,18 +1,3 @@
 {
-  "lastUpdated":"Fri Dec  4 17:46:29 UTC 2026",
-  "bullishSector":"Defence",
-  "riskSector":"IT Services",
-  "emergingTheme":"Renewable Energy",
-  "opportunities":[
-    "HAL",
-    "BEL",
-    "BHEL",
-    "NTPC Green",
-    "Power Grid"
-  ],
-  "risks":[
-    "Weak IT Demand",
-    "Rising FMCG Costs",
-    "Auto Margin Pressure"
-  ]
+  "status": "Waiting for first NewsAPI update"
 }
