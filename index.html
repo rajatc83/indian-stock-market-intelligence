@@ -1,212 +1,47 @@
-<!DOCTYPE html>
-<html>
-<head>
-<meta charset="UTF-8">
-<title>Indian Stock Market Intelligence Dashboard V3</title>
-
-<style>
-body{
-    margin:0;
-    background:#08101f;
-    color:white;
-    font-family:Arial;
-}
-
-header{
-    background:#101827;
-    padding:20px;
-}
-
-h1{
-    margin:0;
-}
-
-.refresh-btn{
-    float:right;
-    background:#f59e0b;
-    color:black;
-    font-size:18px;
-    font-weight:bold;
-    padding:12px 20px;
-    border:none;
-    border-radius:10px;
-    cursor:pointer;
-}
-
-.container{
-    padding:20px;
-}
-
-.card{
-    background:#1e293b;
-    border-radius:12px;
-    padding:20px;
-    margin-bottom:20px;
-}
-
-.grid{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-    gap:15px;
-}
-
-.green{
-    background:#14532d;
-}
-
-.red{
-    background:#7f1d1d;
-}
-
-.grey{
-    background:#374151;
-}
-
-input,select{
-    padding:10px;
-    width:100%;
-    border-radius:8px;
-    border:none;
-}
-</style>
-
-</head>
-
-<body>
-
-<header>
-
-<button class="refresh-btn">
-🔄 Refresh Market Intelligence
-</button>
-
-<h1>Indian Stock Market Intelligence Dashboard</h1>
-
-</header>
-
-<div class="container">
-
-<div class="card">
-<h2>Market Intelligence Summary</h2>
-<div id="marketData">Loading...</div>
-</div>
-
-<div class="grid">
-
-<div class="card green">
-<h3>Top Bullish Sector</h3>
-Loading...
-</div>
-
-<div class="card red">
-<h3>Top Risk Sector</h3>
-Loading...
-</div>
-
-<div class="card grey">
-<h3>Emerging Theme</h3>
-Loading...
-</div>
-
-</div>
-
-<div class="card">
-<h2>Search</h2>
-
-<input type="text" placeholder="Search Sector, Stock, Theme">
-
-<br><br>
-
-<select>
-<option>All Sectors</option>
-<option>Banking</option>
-<option>Financial Services</option>
-<option>NBFC</option>
-<option>Insurance</option>
-<option>IT</option>
-<option>Pharma</option>
-<option>FMCG</option>
-<option>Auto</option>
-<option>Realty</option>
-<option>Infrastructure</option>
-<option>Cement</option>
-<option>Metal</option>
-<option>Chemicals</option>
-<option>Telecom</option>
-<option>Power</option>
-<option>Energy</option>
-<option>Oil & Gas</option>
-<option>Renewables</option>
-<option>Defence</option>
-<option>PSU</option>
-<option>Capital Goods</option>
-<option>Logistics</option>
-<option>Agriculture</option>
-<option>Textile</option>
-<option>Consumer Durables</option>
-</select>
-
-</div>
-
-<div class="card">
-<h2>Top Opportunities</h2>
-
-<ul>
-<li>HAL - Defence Orders Rising</li>
-<li>BEL - Defence Electronics Demand</li>
-<li>NTPC Green - Renewable Expansion</li>
-<li>Power Grid - Infrastructure Push</li>
-</ul>
-
-</div>
-
-<div class="card">
-<h2>Top Risks</h2>
-
-<ul>
-<li>Weak IT Export Demand</li>
-<li>Rising Input Cost in FMCG</li>
-<li>Margin Pressure in Auto Ancillaries</li>
-</ul>
-
-</div>
-
-<div class="card">
-<h2>Watchlist</h2>
-<p>Add your preferred stocks here in future versions.</p>
-</div>
-
-</div>
-
 <script>
 
 fetch('news-data.json')
-.then(r=>r.json())
-.then(data=>{
+.then(r => r.json())
+.then(data => {
 
-document.getElementById('marketData').innerHTML =
-"<b>Last Updated:</b> "
-+ data.lastUpdated
-+ "<br><br><b>Status:</b> Dashboard Connected";
+let html = `
+<b>Last Updated:</b> ${data.lastUpdated || "Loading"}
+<br><br>
+<b>Bullish Sector:</b> ${data.bullishSector || "Loading"}
+<br>
+<b>Risk Sector:</b> ${data.riskSector || "Loading"}
+<br>
+<b>Emerging Theme:</b> ${data.emergingTheme || "Loading"}
+`;
 
-document.getElementById('bullishSector').innerText =
-data.bullishSector;
+if(data.news){
 
-document.getElementById('riskSector').innerText =
-data.riskSector;
+html += "<hr><h3>Latest Market News</h3>";
 
-document.getElementById('emergingTheme').innerText =
-data.emergingTheme;
+data.news.slice(0,10).forEach(item => {
+
+html += `
+<div style="margin-bottom:15px;padding:10px;background:#111827;border-radius:8px;">
+<b>${item.headline}</b>
+<br>
+Sector: ${item.sector}
+<br>
+Source: ${item.source}
+</div>
+`;
+
+});
+
+}
+
+document.getElementById('marketData').innerHTML = html;
 
 })
-.catch(()=>{
+.catch(err => {
 
 document.getElementById('marketData').innerHTML =
-"Unable to connect to news-data.json";
+"Unable to load market intelligence.";
 
 });
 
 </script>
-
-</body>
-</html>
