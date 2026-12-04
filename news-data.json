@@ -1,3 +1,160 @@
 {
-  "status": "Waiting for first NewsAPI update"
+  "lastUpdated": "2026-12-04 18:28 UTC",
+  "bullishSector": "General",
+  "riskSector": "Under Analysis",
+  "emergingTheme": "General",
+  "opportunities": [],
+  "risks": [],
+  "news": [
+    {
+      "headline": "Inside the Gritty, Neo-Noir Cinematography of 'Furious' with DP Doug Emmett",
+      "source": "Nofilmschool.com",
+      "published": "2026-12-03T16:00:03Z",
+      "sector": "IT"
+    },
+    {
+      "headline": "Today\u2019s News in a Nutshell",
+      "source": "Khabarhub.com",
+      "published": "2026-12-03T15:45:46Z",
+      "sector": "General"
+    },
+    {
+      "headline": "Remembering Warren Buffett: lessons from Omaha",
+      "source": "Livemint",
+      "published": "2026-12-03T04:05:14Z",
+      "sector": "General"
+    },
+    {
+      "headline": "Quant Mutual Fund picks silver in November, points to bottoming out of precious metal prices in Q4 2026: Check details",
+      "source": "Livemint",
+      "published": "2026-12-03T02:05:39Z",
+      "sector": "General"
+    },
+    {
+      "headline": "Buzzing stocks: BSE, Happiest Minds, SpiceJet, KPI Green, Shakti Pumps among 12 stocks in focus",
+      "source": "BusinessLine",
+      "published": "2026-12-03T01:58:02Z",
+      "sector": "General"
+    },
+    {
+      "headline": "Sensex crashes 1,000 points: Why is the stock market falling today?",
+      "source": "India Today",
+      "published": "2026-12-02T06:35:35Z",
+      "sector": "General"
+    },
+    {
+      "headline": "FPI flows turn positive for FY27 after \u20b91.83-trn net investment in 60 days",
+      "source": "Business Standard",
+      "published": "2026-12-02T05:00:42Z",
+      "sector": "IT"
+    },
+    {
+      "headline": "The Location of the Flood/Post-Flood Boundary: Some Crucial Considerations",
+      "source": "Answersingenesis.org",
+      "published": "2026-12-02T05:00:00Z",
+      "sector": "General"
+    },
+    {
+      "headline": "Stock market crash today: BSE Sensex tanks 1,000 points, Nifty50 below 25,700; top reasons for fall",
+      "source": "The Times of India",
+      "published": "2026-12-02T04:53:41Z",
+      "sector": "General"
+    },
+    {
+      "headline": "Sensex sinks 1,000 points as crude, US yields rise; Warren Buffett\u2019s legacy in focus",
+      "source": "BusinessLine",
+      "published": "2026-12-02T04:31:19Z",
+      "sector": "General"
+    },
+    {
+      "headline": "Quote of the Day by Stephen Hawking: \"We are just an advanced breed of monkeys on a minor planet of a very average...\"",
+      "source": "The Times of India",
+      "published": "2026-12-02T03:56:35Z",
+      "sector": "General"
+    },
+    {
+      "headline": "Stock market today: BSE Sensex opens 760 points down, NSE Nifty50 slides below 25,700",
+      "source": "The Times of India",
+      "published": "2026-12-02T03:03:54Z",
+      "sector": "General"
+    },
+    {
+      "headline": "Nifty faces gap-down start as crude oil prices and US yields rise",
+      "source": "BusinessLine",
+      "published": "2026-12-02T02:41:17Z",
+      "sector": "General"
+    },
+    {
+      "headline": "Economic Digest: A Snapshot of Nepal\u2019s Business News",
+      "source": "Khabarhub.com",
+      "published": "2026-12-02T02:15:04Z",
+      "sector": "General"
+    },
+    {
+      "headline": "Today\u2019s News in a Nutshell",
+      "source": "Khabarhub.com",
+      "published": "2026-12-01T15:45:28Z",
+      "sector": "General"
+    },
+    {
+      "headline": "Elon Musk\u2019s SpaceX-Bloom Energy deal: What\u2019s the India connection that led to MTAR Technologies\u2019 20% rally?",
+      "source": "Livemint",
+      "published": "2026-12-01T11:54:26Z",
+      "sector": "General"
+    },
+    {
+      "headline": "Magadh, Dwarikesh, Triveni rally up to 14%; what's driving sugar stocks?",
+      "source": "Business Standard",
+      "published": "2026-12-01T08:07:46Z",
+      "sector": "General"
+    },
+    {
+      "headline": "Looking for steady compounders? 14 largecap stocks clocked 50% profit growth for two straight quarters",
+      "source": "Economictimes.com",
+      "published": "2026-12-01T04:25:45Z",
+      "sector": "IT"
+    },
+    {
+      "headline": "Stocks to watch: Tata stocks, APL Apollo, Zydus Life, NCC, PC Jeweller",
+      "source": "Business Standard",
+      "published": "2026-12-01T02:32:15Z",
+      "sector": "General"
+    },
+    {
+      "headline": "How rich is India?",
+      "source": "The Times of India",
+      "published": "2026-11-30T14:01:13Z",
+      "sector": "General"
+    },
+    {
+      "headline": "Creative Destruction: 9/11, Enron, and American Bitcoin",
+      "source": "Activistpost.com",
+      "published": "2026-11-30T14:00:00Z",
+      "sector": "IT"
+    },
+    {
+      "headline": "Indian govt allocates higher sugar quota of 25 lakh tonnes for domestic sales in Dec",
+      "source": "BusinessLine",
+      "published": "2026-11-30T13:50:30Z",
+      "sector": "General"
+    },
+    {
+      "headline": "The Best New Restaurants in America, 2026",
+      "source": "esquire.com",
+      "published": "2026-11-30T12:00:00Z",
+      "sector": "General"
+    },
+    {
+      "headline": "Air fryers, hair dryers, hotpots, juicers: Why a handful of upstarts are going big on small appliances",
+      "source": "Livemint",
+      "published": "2026-11-30T11:56:46Z",
+      "sector": "General"
+    },
+    {
+      "headline": "Stock market today: BSE Sensex jumps over 1,300 points, Nifty50 tops 25,950; key reasons behind rally",
+      "source": "The Times of India",
+      "published": "2026-11-30T08:26:53Z",
+      "sector": "General"
+    }
+  ]
 }
