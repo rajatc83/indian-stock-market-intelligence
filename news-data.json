@@ -1,9 +1,49 @@
 {
-  "lastUpdated": "2026-12-05 12:50 UTC",
-  "bullishSector": "Capital Goods",
+  "lastUpdated": "2026-12-05 18:42 UTC",
+  "bullishSector": "Auto",
   "riskSector": "Insurance",
-  "emergingTheme": "Capital Goods",
+  "emergingTheme": "Auto",
   "opportunities": [
+    {
+      "headline": "PRISM IPO: OYO parent company to raise up to \u20b93,350 crore, eyes December launch; check FY26 revenue, profit, key details",
+      "sector": "Auto",
+      "source": "Livemint"
+    },
+    {
+      "headline": "MSEDCL IPO: State-owned power distributor to raise \u20b910,000 cr by Feb; check FY26 revenue, debt and profit",
+      "sector": "Auto",
+      "source": "Livemint"
+    },
+    {
+      "headline": "Who is Devyani Jaipuria? RJ Corp appoints new director to lead its $1.5 billion solar energy expansion across Africa",
+      "sector": "Auto",
+      "source": "Livemint"
+    },
+    {
+      "headline": "Equity capital gains tax needs a better balance",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "SEBI initiates prosecution against Avadhut Sathe Trading Academy",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "Patanjali Foods gets FSSAI order banning sale of Ruchi No. 1 Vanaspati batch over safety concerns",
+      "sector": "General",
+      "source": "Livemint"
+    },
+    {
+      "headline": "NCDRC stays CCPA order against Ola\u2019s pre-ride add-on feature",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "RBI removes 15% limit on FPI/NRI investment into corporate bonds",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
     {
       "headline": "Rupee falls 3 paise to close at 93 against US dollar after RBI policy decision",
       "sector": "Insurance",
@@ -13,61 +53,287 @@
       "headline": "Co-operative society refuses to release \u20b910 lakh FD over land dispute: What Bengaluru consumer panel ordered",
       "sector": "General",
       "source": "Livemint"
-    },
-    {
-      "headline": "TVS Motor to double Indonesia manufacturing capacity to 5 lakh units with $50 million investment",
-      "sector": "Capital Goods",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "Adani plans new port in Gujarat, eyes \u20b92-3 lakh crore investment in Mundra",
-      "sector": "General",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "RBI delivers a decisive 50 bps hike, anchoring markets with growth optimism",
-      "sector": "General",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "RBI eases foreign investment norms, removes investment limits for NRIs, OCIs",
-      "sector": "General",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "RBI MPC decision: 50 bps repo rate hike to 6% \u2014 what does it mean for your equity investments and gold returns?",
-      "sector": "General",
-      "source": "Livemint"
-    },
-    {
-      "headline": "RBI eases foreign investments in corporate bonds, plans wider access for banks",
-      "sector": "Banking",
-      "source": "Livemint"
-    },
-    {
-      "headline": "Investment towards privacy tech startups ramps up 14 times between 2025 and 2026",
-      "sector": "General",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "IT gains fail to offset Bank losses as markets await RBI rate decision",
-      "sector": "Banking",
-      "source": "BusinessLine"
     }
   ],
   "risks": [
     {
-      "headline": "RBI in talks with aggressive gold lenders as falling prices strain repayments",
-      "sector": "General",
-      "source": "Livemint"
+      "headline": "IRDAI slaps \u20b93 cr penalty on Cholamandalam MS General Insurance",
+      "sector": "Insurance",
+      "source": "BusinessLine"
     },
     {
-      "headline": "RBI policy meeting tomorrow: What lies ahead for interest rates, bond yields and debt mutual fund investors?",
-      "sector": "Insurance",
+      "headline": "RBI in talks with aggressive gold lenders as falling prices strain repayments",
+      "sector": "General",
       "source": "Livemint"
     }
   ],
   "news": [
+    {
+      "headline": "Sold jointly inherited property with siblings? ITAT clarifies the \u20b950 lakh reassessment threshold for co-owners",
+      "source": "Livemint",
+      "published": "2026-12-04T17:54:54Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "PRISM IPO: OYO parent company to raise up to \u20b93,350 crore, eyes December launch; check FY26 revenue, profit, key details",
+      "source": "Livemint",
+      "published": "2026-12-04T17:48:47Z",
+      "sector": "Auto",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Sending money abroad from India? New RBI rules require banks to disclose forex charges, documents and timelines",
+      "source": "Livemint",
+      "published": "2026-12-04T17:03:36Z",
+      "sector": "Banking",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "RBI\u2019s rate panel hikes repo rate by 50 bps to curb inflation",
+      "source": "BusinessLine",
+      "published": "2026-12-04T16:36:16Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "MSEDCL IPO: State-owned power distributor to raise \u20b910,000 cr by Feb; check FY26 revenue, debt and profit",
+      "source": "Livemint",
+      "published": "2026-12-04T16:13:28Z",
+      "sector": "Auto",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Who is Devyani Jaipuria? RJ Corp appoints new director to lead its $1.5 billion solar energy expansion across Africa",
+      "source": "Livemint",
+      "published": "2026-12-04T16:07:29Z",
+      "sector": "Auto",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Microsoft offers buyouts to 60,000 staff as CEO Satya Nadella flags AI workforce shift: 'You can vote with your feet'",
+      "source": "Livemint",
+      "published": "2026-12-04T16:00:51Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Equity capital gains tax needs a better balance",
+      "source": "BusinessLine",
+      "published": "2026-12-04T15:59:14Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Edelweiss Altiva SIF NFO: What the new long-short multi-asset fund offers and how it will invest your money",
+      "source": "Livemint",
+      "published": "2026-12-04T15:51:04Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "SC clears decks for Adani\u2019s Dharavi redevelopment project, dismisses UAE-based Seclink\u2019s appeal",
+      "source": "BusinessLine",
+      "published": "2026-12-04T15:39:01Z",
+      "sector": "Auto",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "IRDAI slaps \u20b93 cr penalty on Cholamandalam MS General Insurance",
+      "source": "BusinessLine",
+      "published": "2026-12-04T15:28:17Z",
+      "sector": "Insurance",
+      "sentiment": "Negative"
+    },
+    {
+      "headline": "Flipkart seeks RBI nod to transfer NBFC licence to PhonePe",
+      "source": "BusinessLine",
+      "published": "2026-12-04T15:28:12Z",
+      "sector": "NBFC",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Over 900 BITS Pilani students get job offers in first phase of placements",
+      "source": "BusinessLine",
+      "published": "2026-12-04T15:27:54Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Public listing helps improve management, financial strength: RBI Governor Sanjay Malhotra",
+      "source": "BusinessLine",
+      "published": "2026-12-04T15:26:02Z",
+      "sector": "Insurance",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "SEBI initiates prosecution against Avadhut Sathe Trading Academy",
+      "source": "BusinessLine",
+      "published": "2026-12-04T15:18:24Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Patanjali Foods gets FSSAI order banning sale of Ruchi No. 1 Vanaspati batch over safety concerns",
+      "source": "Livemint",
+      "published": "2026-12-04T15:13:43Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Nvidia shares slide over 6% as AI chip giant is expected to delay quarterly SEC filing",
+      "source": "Moneycontrol",
+      "published": "2026-12-04T15:09:32Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "NCDRC stays CCPA order against Ola\u2019s pre-ride add-on feature",
+      "source": "BusinessLine",
+      "published": "2026-12-04T14:54:19Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Reserve Bank of India to allow banks to raise funds via general-purpose bonds",
+      "source": "BusinessLine",
+      "published": "2026-12-04T14:53:14Z",
+      "sector": "Banking",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "More market hours, more questions: Is India ready?",
+      "source": "BusinessLine",
+      "published": "2026-12-04T14:48:08Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "RBI removes 15% limit on FPI/NRI investment into corporate bonds",
+      "source": "BusinessLine",
+      "published": "2026-12-04T14:43:50Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Gold smuggling rises in FY27 as seizures in April-September exceed full FY26",
+      "source": "BusinessLine",
+      "published": "2026-12-04T14:38:58Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Nykaa Pink Friday Sale draws half a million new customers in first week",
+      "source": "BusinessLine",
+      "published": "2026-12-04T14:24:48Z",
+      "sector": "Defence",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Flipkart moves to transfer NBFC licence to PhonePe; duo seek RBI nod",
+      "source": "Livemint",
+      "published": "2026-12-04T14:14:30Z",
+      "sector": "NBFC",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Repo rate hike threatens \u2018double whammy\u2019 for auto industry",
+      "source": "BusinessLine",
+      "published": "2026-12-04T14:12:38Z",
+      "sector": "Auto",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Gold smuggling rises in FY27 as seizures in April-September exceed full FY26",
+      "source": "BusinessLine",
+      "published": "2026-12-04T14:04:30Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "50 bps rate hike not enough? More pain ahead? How should investors position money across FDs, bonds and mutual funds?",
+      "source": "Livemint",
+      "published": "2026-12-04T14:00:50Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "FICCI President Vijay Sankar explains why \u2018trained electricians get better salaries than entry-level engineers\u2019",
+      "source": "Livemint",
+      "published": "2026-12-04T14:00:24Z",
+      "sector": "Auto",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Sumitomo will develop 18 million square feet in Mumbai by FY36",
+      "source": "BusinessLine",
+      "published": "2026-12-04T13:49:47Z",
+      "sector": "Auto",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Higher borrowing costs to weigh on India Inc, consumer demand",
+      "source": "BusinessLine",
+      "published": "2026-12-04T13:47:17Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Broker\u2019s call: Milky Mist (Sell)",
+      "source": "BusinessLine",
+      "published": "2026-12-04T13:18:23Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Veritas Finance IPO to open on December 9, price band set at \u20b9333\u2013351",
+      "source": "BusinessLine",
+      "published": "2026-12-04T13:01:14Z",
+      "sector": "NBFC",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Mindspace REIT raises \u20b9500 cr via debentures",
+      "source": "BusinessLine",
+      "published": "2026-12-04T12:59:07Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Geojit launches fully digital NRI account opening facility",
+      "source": "BusinessLine",
+      "published": "2026-12-04T12:56:58Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "New tax residency rules expected to bring objectivity, certainty, say experts",
+      "source": "BusinessLine",
+      "published": "2026-12-04T12:56:11Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Banks shrug off RBI\u2019s 50 bps hike, lead market recovery",
+      "source": "BusinessLine",
+      "published": "2026-12-04T12:53:14Z",
+      "sector": "Banking",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "RBI proposes allowing banks to issue general purpose bonds to raise capital",
+      "source": "Livemint",
+      "published": "2026-12-04T12:52:18Z",
+      "sector": "Banking",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Shalimar Paints gets exchange nod for Infra.Market share swap",
+      "source": "BusinessLine",
+      "published": "2026-12-04T12:51:35Z",
+      "sector": "Defence",
+      "sentiment": "Neutral"
+    },
     {
       "headline": "Sugar stocks rise up to 9%; Triveni Engineering, Shree Renuka, Bajaj Hindusthan lead",
       "source": "Moneycontrol",
@@ -151,272 +417,6 @@
       "published": "2026-12-04T11:09:34Z",
       "sector": "Insurance",
       "sentiment": "Positive"
-    },
-    {
-      "headline": "Sensex today | Stock Market Highlights: Sensex ends 429 pts higher at 83,796; Nifty closes near 25,700 as RBI hikes repo rate; HCL Tech, Kotak Bank top gainers",
-      "source": "BusinessLine",
-      "published": "2026-12-04T11:06:14Z",
-      "sector": "Banking",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Co-operative society refuses to release \u20b910 lakh FD over land dispute: What Bengaluru consumer panel ordered",
-      "source": "Livemint",
-      "published": "2026-12-04T11:04:00Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Sattva Group aims \u20b9900 crore revenue from luxury housing project in Hyderabad",
-      "source": "BusinessLine",
-      "published": "2026-12-04T10:59:51Z",
-      "sector": "Auto",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Walmart offers to buy back up to 14% of Flipkart employees' shares as IPO gets delayed",
-      "source": "Livemint",
-      "published": "2026-12-04T10:46:14Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Walmart offers ESOPs buyback to Flipkart employees as IPO delayed",
-      "source": "Livemint",
-      "published": "2026-12-04T10:24:27Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "ADB approves $525 mn loans for rural roads, higher education projects in Karnataka",
-      "source": "BusinessLine",
-      "published": "2026-12-04T10:12:04Z",
-      "sector": "Infrastructure",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Gold loans: RBI urges lenders to take \u2018empathetic view\u2019 of borrowers, says auction should only be used as \u2018last resort\u2019",
-      "source": "Livemint",
-      "published": "2026-12-04T09:44:56Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "RBI defends mandatory listing for large NBFCs amid Tata Sons debate",
-      "source": "Livemint",
-      "published": "2026-12-04T09:33:09Z",
-      "sector": "NBFC",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Tata Sons row: RBI lays out virtues of listing, says will enforce rules as per laid-out statutes",
-      "source": "BusinessLine",
-      "published": "2026-12-04T09:32:43Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "These part-time jobs play a major role in student gig economy: WFH options, eligibility, skills required and more",
-      "source": "Livemint",
-      "published": "2026-12-04T09:31:48Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Vedanta's Anil Agarwal suggests govt hand management of gold PSUs to private sector. Here's why",
-      "source": "Livemint",
-      "published": "2026-12-04T09:23:41Z",
-      "sector": "PSU",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "RBI raises repo rate by 50 bps to 6%: Will your mutual fund portfolio gain or lose? Experts decode the likely impact",
-      "source": "Livemint",
-      "published": "2026-12-04T09:20:51Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Post Tiger Global ruling by SC: Finmin notifies new tax residency rules",
-      "source": "BusinessLine",
-      "published": "2026-12-04T09:07:31Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Banks lift markets after RBI\u2019s surprise 50 bps rate hike",
-      "source": "BusinessLine",
-      "published": "2026-12-04T08:19:43Z",
-      "sector": "Banking",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "TVS Motor to double Indonesia manufacturing capacity to 5 lakh units with $50 million investment",
-      "source": "BusinessLine",
-      "published": "2026-12-04T08:18:27Z",
-      "sector": "Capital Goods",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "NHEV to set up 271 charging stations across 5,500 km of national highways",
-      "source": "BusinessLine",
-      "published": "2026-12-04T08:11:26Z",
-      "sector": "Auto",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Adani plans new port in Gujarat, eyes \u20b92-3 lakh crore investment in Mundra",
-      "source": "BusinessLine",
-      "published": "2026-12-04T07:44:06Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Inside the Flipkart reset: Can Rohit Bhagat finally get Flipkart to deliver for Walmart?",
-      "source": "Livemint",
-      "published": "2026-12-04T07:43:20Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Gold loan stress surfaces: Why Fedfina, Bajaj Finance and DCB Bank are auctioning pledged jewellery",
-      "source": "Livemint",
-      "published": "2026-12-04T07:23:07Z",
-      "sector": "Banking",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "RBI delivers a decisive 50 bps hike, anchoring markets with growth optimism",
-      "source": "BusinessLine",
-      "published": "2026-12-04T07:22:01Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "RBI MPC meeting decision on bonds, fintech companies: What Governor Sanjay Malhotra said in rate hike speech",
-      "source": "Livemint",
-      "published": "2026-12-04T07:21:52Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "OYO parent PRISM to file RHP next week, pre-pones IPO launch to December: Sources",
-      "source": "BusinessLine",
-      "published": "2026-12-04T07:05:08Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "SpiceJet's scheduled flight operations remain uncertain",
-      "source": "BusinessLine",
-      "published": "2026-12-04T07:02:21Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "RBI eases foreign investment norms, removes investment limits for NRIs, OCIs",
-      "source": "BusinessLine",
-      "published": "2026-12-04T07:02:15Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "RBI plans to widen account aggregator framework",
-      "source": "Livemint",
-      "published": "2026-12-04T06:51:07Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "No FDEs on the market? Indian IT is making its own",
-      "source": "Livemint",
-      "published": "2026-12-04T06:50:34Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "RBI hikes repo rate by 50 bps: What it means for loan borrowers and stock markets",
-      "source": "BusinessLine",
-      "published": "2026-12-04T06:49:48Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "RBI MPC decision: 50 bps repo rate hike to 6% \u2014 what does it mean for your equity investments and gold returns?",
-      "source": "Livemint",
-      "published": "2026-12-04T06:33:10Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "RBI eases foreign investments in corporate bonds, plans wider access for banks",
-      "source": "Livemint",
-      "published": "2026-12-04T05:50:23Z",
-      "sector": "Banking",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "RBI MPC 50 bps rate hike impact on home loan EMIs: \u20b930 lakhs vs \u20b950 lakhs vs \u20b91 cr; calculation for borrowers here",
-      "source": "Livemint",
-      "published": "2026-12-04T05:47:51Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Investment towards privacy tech startups ramps up 14 times between 2025 and 2026",
-      "source": "BusinessLine",
-      "published": "2026-12-04T05:19:36Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "RBI MPC 50 bps rate hike impact on FD interest amount: New vs renewed vs existing fixed deposits compared",
-      "source": "Livemint",
-      "published": "2026-12-04T05:15:30Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Nifty Prediction Today \u2013 December 4, 2026: Nifty futures: Set to rebound",
-      "source": "BusinessLine",
-      "published": "2026-12-04T04:56:12Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "RBI MPC Meeting Live Updates: RBI goes for jumbo 50 bps rate hike, raises repo rate to 6% in aggressive inflation fight",
-      "source": "Moneycontrol",
-      "published": "2026-12-04T04:35:44Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Veritas Finance IPO to open on Dec 9; price band fixed at \u20b9333-351",
-      "source": "BusinessLine",
-      "published": "2026-12-04T04:35:26Z",
-      "sector": "NBFC",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Reserve Bank of India raises key interest rate for second consecutive time",
-      "source": "Livemint",
-      "published": "2026-12-04T04:35:07Z",
-      "sector": "Banking",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Anthropic to join Nasdaq 100: Artificial intelligence company goes elite along with tech giants like Apple, Nvidia",
-      "source": "Livemint",
-      "published": "2026-12-04T04:23:37Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "InCred Holdings to launch \u20b91,494-crore IPO on December 9",
-      "source": "BusinessLine",
-      "published": "2026-12-04T04:18:01Z",
-      "sector": "General",
-      "sentiment": "Neutral"
     }
   ]
 }
