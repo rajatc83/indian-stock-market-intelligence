@@ -6,8 +6,17 @@ from datetime import datetime
 API_KEY = os.environ.get("NEWSAPI_KEY")
 
 query = (
-    "Indian stock market OR NSE OR BSE OR banking OR defence "
-    "OR infrastructure OR power OR renewable energy"
+    '"NSE" OR "BSE" OR '
+    '"Indian stock market" OR '
+    '"Sensex" OR '
+    '"Nifty" OR '
+    '"stock market" OR '
+    '"earnings" OR '
+    '"order win" OR '
+    '"capex" OR '
+    '"banking sector" OR '
+    '"defence sector" OR '
+    '"renewable energy India"'
 )
 
 url = (
