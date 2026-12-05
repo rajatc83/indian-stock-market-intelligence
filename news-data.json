@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-05 04:01 UTC",
-  "bullishSector": "General",
-  "riskSector": "General",
-  "emergingTheme": "General",
+  "lastUpdated": "2026-12-05 04:09 UTC",
+  "bullishSector": "Banking",
+  "riskSector": "Insurance",
+  "emergingTheme": "Banking",
   "opportunities": [
     {
       "headline": "IT gains fail to offset Bank losses as markets await RBI rate decision",
@@ -58,7 +58,7 @@
   "risks": [
     {
       "headline": "RBI policy meeting tomorrow: What lies ahead for interest rates, bond yields and debt mutual fund investors?",
-      "sector": "General",
+      "sector": "Insurance",
       "source": "Livemint"
     },
     {
@@ -350,7 +350,7 @@
       "headline": "RBI policy meeting tomorrow: What lies ahead for interest rates, bond yields and debt mutual fund investors?",
       "source": "Livemint",
       "published": "2026-12-03T15:04:04Z",
-      "sector": "General",
+      "sector": "Insurance",
       "sentiment": "Negative"
     },
     {
