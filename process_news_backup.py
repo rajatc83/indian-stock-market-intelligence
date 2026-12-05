@@ -376,4 +376,3 @@ with open(
     )
 
 print("Generated news-data.json")
-
