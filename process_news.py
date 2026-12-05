@@ -5,18 +5,19 @@ from datetime import datetime
 
 API_KEY = os.environ.get("NEWSAPI_KEY")
 
+# Focus on Indian market related news
 query = (
-    '"NSE" OR "BSE" OR '
-    '"Indian stock market" OR '
-    '"Sensex" OR '
+    '"NSE" OR '
+    '"BSE" OR '
     '"Nifty" OR '
-    '"stock market" OR '
+    '"Sensex" OR '
+    '"Indian stock market" OR '
     '"earnings" OR '
     '"order win" OR '
     '"capex" OR '
     '"banking sector" OR '
     '"defence sector" OR '
-    '"renewable energy India"'
+    '"renewable energy"'
 )
 
 url = (
@@ -24,7 +25,7 @@ url = (
     f"q={query}"
     f"&language=en"
     f"&sortBy=publishedAt"
-    f"&pageSize=25"
+    f"&pageSize=50"
     f"&apiKey={API_KEY}"
 )
 
@@ -34,46 +35,115 @@ data = response.json()
 articles = data.get("articles", [])
 
 sector_keywords = {
-    "Defence": ["defence", "defense", "military"],
-    "Banking": ["bank", "banking"],
-    "Power": ["power", "electricity"],
-    "Renewables": ["renewable", "solar", "wind"],
-    "IT": ["it", "software", "technology"],
-    "Pharma": ["pharma", "drug", "healthcare"],
-    "Infrastructure": ["infrastructure", "construction"],
-    "Auto": ["auto", "vehicle", "ev"]
+    "Defence": ["defence", "defense", "military", "hal", "bel"],
+    "Banking": ["bank", "banking", "hdfc", "sbi", "icici"],
+    "Power": ["power", "electricity", "ntpc"],
+    "Renewables": ["renewable", "solar", "wind", "green energy"],
+    "IT": ["software", "technology", "it services", "infosys", "tcs", "wipro"],
+    "Pharma": ["pharma", "drug", "healthcare", "hospital"],
+    "Infrastructure": ["infrastructure", "construction", "roads", "highway"],
+    "Auto": ["auto", "vehicle", "ev", "automobile"],
+    "PSU": ["psu", "government company"],
+    "Oil & Gas": ["oil", "gas", "ongc", "ioc"],
+    "Capital Goods": ["capital goods", "engineering", "manufacturing"]
 }
 
-sector_count = {}
+positive_words = [
+    "order",
+    "contract",
+    "approval",
+    "expansion",
+    "growth",
+    "profit",
+    "investment",
+    "record",
+    "wins",
+    "agreement",
+    "deal"
+]
 
+negative_words = [
+    "loss",
+    "decline",
+    "fall",
+    "warning",
+    "debt",
+    "penalty",
+    "investigation",
+    "downgrade",
+    "weakness",
+    "slowdown"
+]
+
+blocked_words = [
+    "movie",
+    "film",
+    "cinema",
+    "actor",
+    "actress",
+    "football",
+    "sports",
+    "entertainment",
+    "music"
+]
+
+sector_count = {}
 processed_news = []
+opportunities = []
+risks = []
 
 for article in articles:
 
     title = article.get("title", "")
 
+    if not title:
+        continue
+
+    title_lower = title.lower()
+
+    if any(word in title_lower for word in blocked_words):
+        continue
+
     sector = "General"
 
-    lower = title.lower()
+    for sec, keywords in sector_keywords.items():
 
-    for sec, words in sector_keywords.items():
-        if any(word in lower for word in words):
+        if any(keyword in title_lower for keyword in keywords):
             sector = sec
             break
 
     sector_count[sector] = sector_count.get(sector, 0) + 1
 
+    sentiment = "Neutral"
+
+    if any(word in title_lower for word in positive_words):
+        sentiment = "Positive"
+
+        opportunities.append({
+            "headline": title,
+            "sector": sector
+        })
+
+    elif any(word in title_lower for word in negative_words):
+        sentiment = "Negative"
+
+        risks.append({
+            "headline": title,
+            "sector": sector
+        })
+
     processed_news.append({
         "headline": title,
-        "source": article.get("source", {}).get("name"),
-        "published": article.get("publishedAt"),
-        "sector": sector
+        "source": article.get("source", {}).get("name", "Unknown"),
+        "published": article.get("publishedAt", ""),
+        "sector": sector,
+        "sentiment": sentiment
     })
 
 bullish_sector = (
     max(sector_count, key=sector_count.get)
     if sector_count
-    else "Unknown"
+    else "Under Analysis"
 )
 
 market_data = {
@@ -81,9 +151,11 @@ market_data = {
     "bullishSector": bullish_sector,
     "riskSector": "Under Analysis",
     "emergingTheme": bullish_sector,
-    "opportunities": [],
-    "risks": [],
-    "news": processed_news
+
+    "opportunities": opportunities[:10],
+    "risks": risks[:10],
+
+    "news": processed_news[:50]
 }
 
 with open("news-data.json", "w", encoding="utf-8") as f:
