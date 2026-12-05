@@ -1,66 +1,92 @@
-<script>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Indian Stock Market Intelligence Dashboard</title>
 
-window.onload = function() {
+<style>
 
-const marketElement = document.getElementById('marketData');
-
-if (!marketElement) {
-    console.error('marketData element not found');
-    return;
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#0b1220;
+    color:white;
 }
+
+header{
+    background:#111827;
+    padding:20px;
+}
+
+h1{
+    margin:0;
+}
+
+.refresh-btn{
+    float:right;
+    background:#f59e0b;
+    color:black;
+    font-weight:bold;
+    font-size:18px;
+    border:none;
+    border-radius:10px;
+    padding:12px 20px;
+    cursor:pointer;
+}
+
+.card{
+    background:#1f2937;
+    border-radius:12px;
+    padding:20px;
+    margin:20px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>
+Indian Stock Market Intelligence Dashboard
+</h1>
+
+<button class="refresh-btn">
+🔄 Refresh Market Intelligence
+</button>
+
+</header>
+
+<div class="card">
+
+<h2>Market Intelligence</h2>
+
+<div id="marketData">
+Loading...
+</div>
+
+</div>
+
+<script>
 
 fetch('news-data.json')
 .then(response => response.json())
 .then(data => {
 
-    let html = `
-        <b>Last Updated:</b> ${data.lastUpdated || "Loading"}
-        <br><br>
-        <b>Bullish Sector:</b> ${data.bullishSector || "Loading"}
-        <br>
-        <b>Risk Sector:</b> ${data.riskSector || "Loading"}
-        <br>
-        <b>Emerging Theme:</b> ${data.emergingTheme || "Loading"}
-    `;
-
-    if (data.news && Array.isArray(data.news)) {
-
-        html += "<hr><h3>Latest Market News</h3>";
-
-        data.news.slice(0, 10).forEach(item => {
-
-            html += `
-                <div style="
-                    margin-bottom:15px;
-                    padding:10px;
-                    background:#111827;
-                    border-radius:8px;">
-                    <b>${item.headline || "No headline"}</b>
-                    <br>
-                    Sector: ${item.sector || "Unknown"}
-                    <br>
-                    Source: ${item.source || "Unknown"}
-                </div>
-            `;
-
-        });
-    }
-
-    marketElement.innerHTML = html;
+document.getElementById('marketData').innerHTML =
+"<b>Last Updated:</b> " + data.lastUpdated;
 
 })
 .catch(error => {
 
-    console.error(error);
-
-    marketElement.innerHTML = `
-        <b>Market Intelligence Status</b>
-        <br><br>
-        Unable to load news-data.json
-    `;
+document.getElementById('marketData').innerHTML =
+"Unable to load data.";
 
 });
 
-};
-
 </script>
+
+</body>
+</html>
