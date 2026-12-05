@@ -41,9 +41,8 @@ URL = (
 SECTOR_KEYWORDS = {
 
     "Railways": [
-        "railway", "railways",
-        "rvnl", "railtel",
-        "irctc", "rail"
+        "railway", "railways", "railtel",
+        "rvnl", "irctc", "rail"
     ],
 
     "Defence": [
@@ -55,12 +54,20 @@ SECTOR_KEYWORDS = {
     "Banking": [
         "bank", "banking",
         "hdfc", "sbi",
-        "icici", "axis"
+        "icici", "axis bank"
     ],
 
     "NBFC": [
         "nbfc",
-        "finance company"
+        "finance company",
+        "finance"
+    ],
+
+    "Insurance": [
+        "insurance",
+        "lic",
+        "sbi life",
+        "hdfc life"
     ],
 
     "Auto": [
@@ -75,8 +82,8 @@ SECTOR_KEYWORDS = {
     "Power": [
         "power",
         "electricity",
-        "ntpc",
-        "powergrid"
+        "powergrid",
+        "ntpc"
     ],
 
     "Renewables": [
@@ -106,15 +113,15 @@ SECTOR_KEYWORDS = {
     "Healthcare": [
         "healthcare",
         "hospital",
-        "max healthcare",
-        "apollo"
+        "apollo",
+        "max healthcare"
     ],
 
     "Infrastructure": [
         "infrastructure",
+        "construction",
         "road",
         "highway",
-        "construction",
         "ncc"
     ],
 
@@ -129,10 +136,10 @@ SECTOR_KEYWORDS = {
     "Metal": [
         "steel",
         "metal",
-        "hindalco",
         "tatasteel",
         "tata steel",
-        "jsw steel"
+        "jsw steel",
+        "hindalco"
     ],
 
     "Oil & Gas": [
@@ -143,11 +150,22 @@ SECTOR_KEYWORDS = {
         "bpcl"
     ],
 
+    "Sugar": [
+        "sugar",
+        "ethanol"
+    ],
+
+    "Chemicals": [
+        "chemical",
+        "chemicals",
+        "speciality chemicals"
+    ],
+
     "FMCG": [
         "fmcg",
         "consumer goods",
-        "hul",
-        "britannia"
+        "britannia",
+        "hul"
     ],
 
     "PSU": [
@@ -179,7 +197,8 @@ POSITIVE_WORDS = [
     "gains",
     "strong",
     "upgrade",
-    "capex"
+    "capex",
+    "bags"
 ]
 
 NEGATIVE_WORDS = [
@@ -210,8 +229,8 @@ BLOCKED_WORDS = [
     "restaurant",
     "recipe",
     "music",
-    "cricket",
     "football",
+    "cricket",
     "travel",
     "festival",
     "quote of the day",
@@ -258,32 +277,32 @@ try:
 
             sentiment = "Positive"
 
-            bullish_count[sector] = (
-                bullish_count.get(sector, 0) + 1
-            )
+            if sector != "General":
+                bullish_count[sector] = bullish_count.get(sector, 0) + 1
 
             opportunities.append({
                 "headline": title,
                 "sector": sector,
-                "source": article.get(
-                    "source", {}
-                ).get("name", "Unknown")
+                "source": article.get("source", {}).get(
+                    "name",
+                    "Unknown"
+                )
             })
 
         elif any(word in lower for word in NEGATIVE_WORDS):
 
             sentiment = "Negative"
 
-            risk_count[sector] = (
-                risk_count.get(sector, 0) + 1
-            )
+            if sector != "General":
+                risk_count[sector] = risk_count.get(sector, 0) + 1
 
             risks.append({
                 "headline": title,
                 "sector": sector,
-                "source": article.get(
-                    "source", {}
-                ).get("name", "Unknown")
+                "source": article.get("source", {}).get(
+                    "name",
+                    "Unknown"
+                )
             })
 
         processed_news.append({
@@ -321,18 +340,12 @@ try:
             datetime.utcnow().strftime(
                 "%Y-%m-%d %H:%M UTC"
             ),
-        "bullishSector":
-            bullish_sector,
-        "riskSector":
-            risk_sector,
-        "emergingTheme":
-            bullish_sector,
-        "opportunities":
-            opportunities[:10],
-        "risks":
-            risks[:10],
-        "news":
-            processed_news[:50]
+        "bullishSector": bullish_sector,
+        "riskSector": risk_sector,
+        "emergingTheme": bullish_sector,
+        "opportunities": opportunities[:10],
+        "risks": risks[:10],
+        "news": processed_news[:50]
     }
 
 except Exception as e:
