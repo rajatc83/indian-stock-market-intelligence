@@ -1,9 +1,24 @@
 {
-  "lastUpdated": "2026-12-05 04:09 UTC",
+  "lastUpdated": "2026-12-05 06:57 UTC",
   "bullishSector": "Banking",
   "riskSector": "Insurance",
   "emergingTheme": "Banking",
   "opportunities": [
+    {
+      "headline": "RBI MPC decision: 50 bps repo rate hike to 6% \u2014 what does it mean for your equity investments and gold returns?",
+      "sector": "General",
+      "source": "Livemint"
+    },
+    {
+      "headline": "RBI eases foreign investments in corporate bonds, plans wider access for banks",
+      "sector": "Banking",
+      "source": "Livemint"
+    },
+    {
+      "headline": "Investment towards privacy tech startups ramps up 14 times between 2025 and 2026",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
     {
       "headline": "IT gains fail to offset Bank losses as markets await RBI rate decision",
       "sector": "Banking",
@@ -38,21 +53,6 @@
       "headline": "Retail investment in G-Secs: More measures needed to popularise it",
       "sector": "General",
       "source": "BusinessLine"
-    },
-    {
-      "headline": "Railway Ministry spends 3/4th of capex BE in April-Oct",
-      "sector": "Railways",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "JioBlackRock Advantage World Equity Fund through GIFT City: How it works, minimum investment and more",
-      "sector": "Telecom",
-      "source": "Livemint"
-    },
-    {
-      "headline": "India\u2019s economy: Strong growth, rising inflation",
-      "sector": "General",
-      "source": "BusinessLine"
     }
   ],
   "risks": [
@@ -73,6 +73,104 @@
     }
   ],
   "news": [
+    {
+      "headline": "RBI plans to widen account aggregator framework",
+      "source": "Livemint",
+      "published": "2026-12-04T06:51:07Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "No FDEs on the market? Indian IT is making its own",
+      "source": "Livemint",
+      "published": "2026-12-04T06:50:34Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "RBI hikes repo rate by 50 bps: What it means for loan borrowers and stock markets",
+      "source": "BusinessLine",
+      "published": "2026-12-04T06:49:48Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "RBI MPC decision: 50 bps repo rate hike to 6% \u2014 what does it mean for your equity investments and gold returns?",
+      "source": "Livemint",
+      "published": "2026-12-04T06:33:10Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "RBI eases foreign investments in corporate bonds, plans wider access for banks",
+      "source": "Livemint",
+      "published": "2026-12-04T05:50:23Z",
+      "sector": "Banking",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "RBI MPC 50 bps rate hike impact on home loan EMIs: \u20b930 lakhs vs \u20b950 lakhs vs \u20b91 cr; calculation for borrowers here",
+      "source": "Livemint",
+      "published": "2026-12-04T05:47:51Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Investment towards privacy tech startups ramps up 14 times between 2025 and 2026",
+      "source": "BusinessLine",
+      "published": "2026-12-04T05:19:36Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "RBI MPC 50 bps rate hike impact on FD interest amount: New vs renewed vs existing fixed deposits compared",
+      "source": "Livemint",
+      "published": "2026-12-04T05:15:30Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Nifty Prediction Today \u2013 December 4, 2026: Nifty futures: Set to rebound",
+      "source": "BusinessLine",
+      "published": "2026-12-04T04:56:12Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "RBI MPC Meeting Live Updates: RBI goes for jumbo 50 bps rate hike, raises repo rate to 6% in aggressive inflation fight",
+      "source": "Moneycontrol",
+      "published": "2026-12-04T04:35:44Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Veritas Finance IPO to open on Dec 9; price band fixed at \u20b9333-351",
+      "source": "BusinessLine",
+      "published": "2026-12-04T04:35:26Z",
+      "sector": "NBFC",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Reserve Bank of India raises key interest rate for second consecutive time",
+      "source": "Livemint",
+      "published": "2026-12-04T04:35:07Z",
+      "sector": "Banking",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Anthropic to join Nasdaq 100: Artificial intelligence company goes elite along with tech giants like Apple, Nvidia",
+      "source": "Livemint",
+      "published": "2026-12-04T04:23:37Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "InCred Holdings to launch \u20b91,494-crore IPO on December 9",
+      "source": "BusinessLine",
+      "published": "2026-12-04T04:18:01Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
     {
       "headline": "IT gains fail to offset Bank losses as markets await RBI rate decision",
       "source": "BusinessLine",
@@ -324,104 +422,6 @@
       "published": "2026-12-03T16:05:42Z",
       "sector": "Capital Goods",
       "sentiment": "Positive"
-    },
-    {
-      "headline": "2027 APEX Awards: Emirates, with Starlink-powered live TV service, named world\u2019s best for inflight entertainment",
-      "source": "Livemint",
-      "published": "2026-12-03T15:51:44Z",
-      "sector": "Power",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Redemptions, global sell-off prompt MFs to reopen overseas funds",
-      "source": "BusinessLine",
-      "published": "2026-12-03T15:34:08Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Retail investment in G-Secs: More measures needed to popularise it",
-      "source": "BusinessLine",
-      "published": "2026-12-03T15:32:29Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "RBI policy meeting tomorrow: What lies ahead for interest rates, bond yields and debt mutual fund investors?",
-      "source": "Livemint",
-      "published": "2026-12-03T15:04:04Z",
-      "sector": "Insurance",
-      "sentiment": "Negative"
-    },
-    {
-      "headline": "Railway Ministry spends 3/4th of capex BE in April-Oct",
-      "source": "BusinessLine",
-      "published": "2026-12-03T15:02:02Z",
-      "sector": "Railways",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "JioBlackRock Advantage World Equity Fund through GIFT City: How it works, minimum investment and more",
-      "source": "Livemint",
-      "published": "2026-12-03T14:56:55Z",
-      "sector": "Telecom",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "INOX India signs \u20b9500 crore MoU with Gujarat to expand cryogenic manufacturing for space sector",
-      "source": "BusinessLine",
-      "published": "2026-12-03T14:48:22Z",
-      "sector": "Capital Goods",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Razorpay files updated IPO papers with SEBI; proposes \u20b92,700 crore fresh issue",
-      "source": "BusinessLine",
-      "published": "2026-12-03T14:47:30Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "India\u2019s economy: Strong growth, rising inflation",
-      "source": "BusinessLine",
-      "published": "2026-12-03T14:36:07Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "PPF vs NSC: Can you invest \u20b910 lakh in both schemes? Check interest rates, investment limits and tax benefits",
-      "source": "Livemint",
-      "published": "2026-12-03T14:25:42Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "DRA forays into commercial real estate; eyes IPO",
-      "source": "BusinessLine",
-      "published": "2026-12-03T14:23:36Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "IIT Kanpur records 817 placement offers on Day 1; IIT Kharagpur crosses 1,200 offers",
-      "source": "BusinessLine",
-      "published": "2026-12-03T14:16:32Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Day Trading Guide for December 4, 2026: Intraday supports, resistances for Nifty 50 stocks",
-      "source": "BusinessLine",
-      "published": "2026-12-03T14:09:18Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Where did mutual fund investors put money in 2026? Flexi-cap funds led inflows, while small-caps posted higher returns",
-      "source": "Livemint",
-      "published": "2026-12-03T14:02:13Z",
-      "sector": "General",
-      "sentiment": "Neutral"
     }
   ]
 }
