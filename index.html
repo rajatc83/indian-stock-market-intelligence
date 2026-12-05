@@ -41,6 +41,13 @@ h1{
     margin:20px;
 }
 
+.news-item{
+    background:#111827;
+    padding:10px;
+    border-radius:8px;
+    margin-bottom:10px;
+}
+
 </style>
 
 </head>
@@ -71,20 +78,58 @@ Loading...
 
 <script>
 
+window.onload = function() {
+
 fetch('news-data.json')
 .then(response => response.json())
 .then(data => {
 
-document.getElementById('marketData').innerHTML =
-"<b>Last Updated:</b> " + data.lastUpdated;
+let html = `
+<b>Last Updated:</b> ${data.lastUpdated || "Loading"}
+<br><br>
+
+<b>Bullish Sector:</b> ${data.bullishSector || "Loading"}
+<br>
+
+<b>Risk Sector:</b> ${data.riskSector || "Loading"}
+<br>
+
+<b>Emerging Theme:</b> ${data.emergingTheme || "Loading"}
+`;
+
+if (data.news && Array.isArray(data.news)) {
+
+html += "<hr><h3>Latest Market News</h3>";
+
+data.news.slice(0,10).forEach(item => {
+
+html += `
+<div class="news-item">
+<b>${item.headline || "No headline"}</b>
+<br>
+Sector: ${item.sector || "Unknown"}
+<br>
+Source: ${item.source || "Unknown"}
+</div>
+`;
+
+});
+
+}
+
+document.getElementById('marketData').innerHTML = html;
 
 })
 .catch(error => {
 
+console.error(error);
+
 document.getElementById('marketData').innerHTML =
-"Unable to load data.";
+"Unable to load market intelligence.";
 
 });
+
+};
 
 </script>
 
