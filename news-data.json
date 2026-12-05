@@ -1,160 +1,365 @@
 {
-  "lastUpdated": "2026-12-05 01:01 UTC",
+  "lastUpdated": "2026-12-05 03:37 UTC",
   "bullishSector": "General",
   "riskSector": "Under Analysis",
   "emergingTheme": "General",
-  "opportunities": [],
-  "risks": [],
+  "opportunities": [
+    {
+      "headline": "India\u2019s growth-stock trade roars back after a bruising 2025",
+      "sector": "General"
+    },
+    {
+      "headline": "IEI Integration sees strong 2027 order visibility on network security, video demand",
+      "sector": "General"
+    },
+    {
+      "headline": "New Zealand-India trade deal: How boards can build business in India",
+      "sector": "General"
+    },
+    {
+      "headline": "Ulta Beauty Taps ChatGPT and TikTok Shop to Fuel eCommerce Growth",
+      "sector": "General"
+    }
+  ],
+  "risks": [
+    {
+      "headline": "Red Wings Snowed In By Avalanche, Suffering 4-0 Shutout Loss",
+      "sector": "General"
+    },
+    {
+      "headline": "Moody's downgrades Nike on prolonged turnaround, weak cash flow",
+      "sector": "General"
+    }
+  ],
   "news": [
     {
-      "headline": "COP31 could not deliver a pact, but India Inc. can lead on climate action in the national interest",
+      "headline": "Anthropic\u2019s blockbuster IPO delivers tax jackpot: $1 billion for California, $60 million for New York City",
       "source": "Livemint",
-      "published": "2026-12-04T00:30:16Z",
-      "sector": "General"
+      "published": "2026-12-04T03:36:11Z",
+      "sector": "General",
+      "sentiment": "Neutral"
     },
     {
-      "headline": "As new entrant, JSW Motors may move faster with EVs than legacy cos: JSW Group chairman Sajjan Jindal",
+      "headline": "Korean won advances to 2-year high, defying dollar strength",
+      "source": "Free Malaysia Today",
+      "published": "2026-12-04T03:30:52Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "India\u2019s growth-stock trade roars back after a bruising 2025",
       "source": "Economictimes.com",
-      "published": "2026-12-04T00:00:00Z",
-      "sector": "IT"
+      "published": "2026-12-04T03:28:22Z",
+      "sector": "General",
+      "sentiment": "Positive"
     },
     {
-      "headline": "Inside the Gritty, Neo-Noir Cinematography of 'Furious' with DP Doug Emmett",
-      "source": "Nofilmschool.com",
-      "published": "2026-12-03T16:00:03Z",
-      "sector": "IT"
+      "headline": "Data#3 Shares Rise Nearly 6% as ASX Tech Stocks Rally and IT Services Firm Extends 71% Gain Over Past Year",
+      "source": "Ibtimes.com.au",
+      "published": "2026-12-04T03:24:52Z",
+      "sector": "IT",
+      "sentiment": "Neutral"
     },
     {
-      "headline": "Today\u2019s News in a Nutshell",
-      "source": "Khabarhub.com",
-      "published": "2026-12-03T15:45:46Z",
-      "sector": "General"
+      "headline": "Zip Co Shares Soar More Than 9% as Citi Lifts Target and Investors Warm to Plan to Split US, Australian Units",
+      "source": "Ibtimes.com.au",
+      "published": "2026-12-04T03:24:17Z",
+      "sector": "General",
+      "sentiment": "Neutral"
     },
     {
-      "headline": "Remembering Warren Buffett: lessons from Omaha",
+      "headline": "Red Wings Snowed In By Avalanche, Suffering 4-0 Shutout Loss",
+      "source": "The Hockey News",
+      "published": "2026-12-04T03:19:38Z",
+      "sector": "General",
+      "sentiment": "Negative"
+    },
+    {
+      "headline": "IEI Integration sees strong 2027 order visibility on network security, video demand",
+      "source": "Digitimes",
+      "published": "2026-12-04T03:16:15Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Flyers Lose 3rd Straight, Fell 3-2 vs. The Islanders on Thursday",
+      "source": "Phillyhockeynow.com",
+      "published": "2026-12-04T03:07:36Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "New Zealand urged to use Five Eyes ties to gain influence in global AI race",
+      "source": "New Zealand Herald",
+      "published": "2026-12-04T03:00:00Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Tesla-SpaceX merger: How Elon Musk plans to combine electric cars, rockets, robotics and AI",
       "source": "Livemint",
-      "published": "2026-12-03T04:05:14Z",
-      "sector": "General"
+      "published": "2026-12-04T02:58:02Z",
+      "sector": "General",
+      "sentiment": "Neutral"
     },
     {
-      "headline": "Quant Mutual Fund picks silver in November, points to bottoming out of precious metal prices in Q4 2026: Check details",
-      "source": "Livemint",
-      "published": "2026-12-03T02:05:39Z",
-      "sector": "General"
+      "headline": "Why I'd buy these ASX ETFs alongside the Nasdaq 100 ETF",
+      "source": "Motley Fool Australia",
+      "published": "2026-12-04T02:48:39Z",
+      "sector": "General",
+      "sentiment": "Neutral"
     },
     {
-      "headline": "Buzzing stocks: BSE, Happiest Minds, SpiceJet, KPI Green, Shakti Pumps among 12 stocks in focus",
-      "source": "BusinessLine",
-      "published": "2026-12-03T01:58:02Z",
-      "sector": "General"
+      "headline": "Moody's downgrades Nike on prolonged turnaround, weak cash flow",
+      "source": "CNBC",
+      "published": "2026-12-04T02:48:30Z",
+      "sector": "General",
+      "sentiment": "Negative"
     },
     {
-      "headline": "Sensex crashes 1,000 points: Why is the stock market falling today?",
-      "source": "India Today",
-      "published": "2026-12-02T06:35:35Z",
-      "sector": "General"
+      "headline": "New Zealand-India trade deal: How boards can build business in India",
+      "source": "New Zealand Herald",
+      "published": "2026-12-04T02:45:21Z",
+      "sector": "General",
+      "sentiment": "Positive"
     },
     {
-      "headline": "FPI flows turn positive for FY27 after \u20b91.83-trn net investment in 60 days",
-      "source": "Business Standard",
-      "published": "2026-12-02T05:00:42Z",
-      "sector": "IT"
+      "headline": "Condor Sevens marks 40th anniversary as 1700 players head to Mount Maunganui",
+      "source": "New Zealand Herald",
+      "published": "2026-12-04T02:45:00Z",
+      "sector": "Auto",
+      "sentiment": "Neutral"
     },
     {
-      "headline": "The Location of the Flood/Post-Flood Boundary: Some Crucial Considerations",
-      "source": "Answersingenesis.org",
-      "published": "2026-12-02T05:00:00Z",
-      "sector": "General"
+      "headline": "KKR-backed InCred Holdings seeks $1 billion valuation in India IPO",
+      "source": "Economictimes.com",
+      "published": "2026-12-04T02:42:52Z",
+      "sector": "General",
+      "sentiment": "Neutral"
     },
     {
-      "headline": "Stock market crash today: BSE Sensex tanks 1,000 points, Nifty50 below 25,700; top reasons for fall",
-      "source": "The Times of India",
-      "published": "2026-12-02T04:53:41Z",
-      "sector": "General"
+      "headline": "earnings-watch 0.48.0",
+      "source": "Pypi.org",
+      "published": "2026-12-04T02:32:27Z",
+      "sector": "General",
+      "sentiment": "Neutral"
     },
     {
-      "headline": "Sensex sinks 1,000 points as crude, US yields rise; Warren Buffett\u2019s legacy in focus",
-      "source": "BusinessLine",
-      "published": "2026-12-02T04:31:19Z",
-      "sector": "General"
+      "headline": "TMC Transformers IPO subscription opens: Check price band and brokerages views",
+      "source": "Economictimes.com",
+      "published": "2026-12-04T02:31:55Z",
+      "sector": "General",
+      "sentiment": "Neutral"
     },
     {
-      "headline": "Quote of the Day by Stephen Hawking: \"We are just an advanced breed of monkeys on a minor planet of a very average...\"",
-      "source": "The Times of India",
-      "published": "2026-12-02T03:56:35Z",
-      "sector": "General"
+      "headline": "Shree Balajee Tapes & Packaging IPO opens for subscription: Check price, lot size, key dates and other details",
+      "source": "Economictimes.com",
+      "published": "2026-12-04T02:25:15Z",
+      "sector": "General",
+      "sentiment": "Neutral"
     },
     {
-      "headline": "Stock market today: BSE Sensex opens 760 points down, NSE Nifty50 slides below 25,700",
-      "source": "The Times of India",
-      "published": "2026-12-02T03:03:54Z",
-      "sector": "General"
-    },
-    {
-      "headline": "Nifty faces gap-down start as crude oil prices and US yields rise",
-      "source": "BusinessLine",
-      "published": "2026-12-02T02:41:17Z",
-      "sector": "General"
+      "headline": "Anthropic secures Nasdaq 100 spot after volatile post-IPO ride",
+      "source": "CNA",
+      "published": "2026-12-04T02:17:58Z",
+      "sector": "General",
+      "sentiment": "Neutral"
     },
     {
       "headline": "Economic Digest: A Snapshot of Nepal\u2019s Business News",
       "source": "Khabarhub.com",
-      "published": "2026-12-02T02:15:04Z",
-      "sector": "General"
+      "published": "2026-12-04T02:15:37Z",
+      "sector": "General",
+      "sentiment": "Neutral"
     },
     {
-      "headline": "Today\u2019s News in a Nutshell",
-      "source": "Khabarhub.com",
-      "published": "2026-12-01T15:45:28Z",
-      "sector": "General"
-    },
-    {
-      "headline": "Elon Musk\u2019s SpaceX-Bloom Energy deal: What\u2019s the India connection that led to MTAR Technologies\u2019 20% rally?",
-      "source": "Livemint",
-      "published": "2026-12-01T11:54:26Z",
-      "sector": "General"
-    },
-    {
-      "headline": "Magadh, Dwarikesh, Triveni rally up to 14%; what's driving sugar stocks?",
-      "source": "Business Standard",
-      "published": "2026-12-01T08:07:46Z",
-      "sector": "General"
-    },
-    {
-      "headline": "Looking for steady compounders? 14 largecap stocks clocked 50% profit growth for two straight quarters",
-      "source": "Economictimes.com",
-      "published": "2026-12-01T04:25:45Z",
-      "sector": "IT"
-    },
-    {
-      "headline": "Stocks to watch: Tata stocks, APL Apollo, Zydus Life, NCC, PC Jeweller",
-      "source": "Business Standard",
-      "published": "2026-12-01T02:32:15Z",
-      "sector": "General"
-    },
-    {
-      "headline": "How rich is India?",
+      "headline": "Stock market today: GIFT Nifty signals positive start ahead of RBI MPC meeting",
       "source": "The Times of India",
-      "published": "2026-11-30T14:01:13Z",
-      "sector": "General"
+      "published": "2026-12-04T02:13:49Z",
+      "sector": "General",
+      "sentiment": "Neutral"
     },
     {
-      "headline": "Creative Destruction: 9/11, Enron, and American Bitcoin",
-      "source": "Activistpost.com",
-      "published": "2026-11-30T14:00:00Z",
-      "sector": "IT"
+      "headline": "Oil Price Today (December 4): Brent crude dips to $93 despite rising Iran attacks. What are experts saying?",
+      "source": "Economictimes.com",
+      "published": "2026-12-04T02:12:49Z",
+      "sector": "Oil & Gas",
+      "sentiment": "Neutral"
     },
     {
-      "headline": "Indian govt allocates higher sugar quota of 25 lakh tonnes for domestic sales in Dec",
+      "headline": "Gold little changed ahead of US payrolls data",
+      "source": "Economictimes.com",
+      "published": "2026-12-04T02:06:28Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Ulta Beauty Q3 Earnings Call Highlights",
+      "source": "Biztoc.com",
+      "published": "2026-12-04T02:04:46Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Why Hormel Stock Tanked by Almost 12% Today",
+      "source": "Biztoc.com",
+      "published": "2026-12-04T02:04:29Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Indian stocks to open on flat note as all eyes on RBI",
       "source": "BusinessLine",
-      "published": "2026-11-30T13:50:30Z",
-      "sector": "General"
+      "published": "2026-12-04T01:58:46Z",
+      "sector": "General",
+      "sentiment": "Neutral"
     },
     {
-      "headline": "The Best New Restaurants in America, 2026",
-      "source": "esquire.com",
-      "published": "2026-11-30T12:00:00Z",
-      "sector": "General"
+      "headline": "83-year-old father sought maintenance from son after settlement deed dispute; Family Court awards Rs 75,000 per month but Madras High Court sets it aside after finding father earned Rs 82,000 in rent from commercial properties",
+      "source": "The Times of India",
+      "published": "2026-12-04T01:58:04Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Anthropic secures Nasdaq 100 spot after volatile post-IPO ride",
+      "source": "Economictimes.com",
+      "published": "2026-12-04T01:55:33Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Stocks to focus today: Tech Mahindra, IEX, Dr Reddy\u2019s, IREDA, Refex Ind, NBCC, TVS Motor and others",
+      "source": "BusinessLine",
+      "published": "2026-12-04T01:51:11Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Sensex Today | Nifty 50 | Stock Market Live Updates: GIFT Nifty signals a muted start; Asian shares trade higher",
+      "source": "Economictimes.com",
+      "published": "2026-12-04T01:48:23Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Bursa opens higher, breaks 3-day losing streak",
+      "source": "Free Malaysia Today",
+      "published": "2026-12-04T01:39:00Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "The golfers who made billions off Tiger Woods are preparing for 1 last payday",
+      "source": "Golf.com",
+      "published": "2026-12-04T01:38:14Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Ulta Beauty Taps ChatGPT and TikTok Shop to Fuel eCommerce Growth",
+      "source": "pymnts.com",
+      "published": "2026-12-04T01:29:31Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Max Scherzer reveals what especially frustrates him as MLB lockout continues",
+      "source": "ClutchPoints",
+      "published": "2026-12-04T01:24:42Z",
+      "sector": "Auto",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Prediction: Nvidia Stock Will Be Worth This Much by the End of 2028",
+      "source": "Biztoc.com",
+      "published": "2026-12-04T01:20:33Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Sensex today | Stock Market Live: Stock to buy today: Adani Ports and SEZ\u00a0(\u20b91,914.60)",
+      "source": "BusinessLine",
+      "published": "2026-12-04T01:19:15Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Argan Q3 Earnings Call Highlights",
+      "source": "Biztoc.com",
+      "published": "2026-12-04T01:18:52Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "United Just Raised The Cost Of Saver Business Awards! Here Is Their Fully Updated Hidden Award Chart!",
+      "source": "Dansdeals.com",
+      "published": "2026-12-04T01:16:45Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Monash IVF says social engineering helped hackers copy patient data",
+      "source": "iTnews",
+      "published": "2026-12-04T01:05:03Z",
+      "sector": "Capital Goods",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "'We'll Get It Done,' Trump Says of Keystone XL Pipeline While Signing BAAJA",
+      "source": "Common Dreams",
+      "published": "2026-12-04T01:02:24Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Princess Catherine's 'black sheep' uncle Gary Goldsmith faces taxing times: RICHARD EDEN",
+      "source": "Dailymail.com",
+      "published": "2026-12-04T01:00:49Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Bank reserves rise to N41.42tn as liquidity expands",
+      "source": "The Punch",
+      "published": "2026-12-04T00:50:32Z",
+      "sector": "Banking",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Can Ghana turn its raw commodities into industrial wealth?",
+      "source": "Al Jazeera English",
+      "published": "2026-12-04T00:48:55Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Musk admits Tesla\u2019s first Cybercab sales are partly to win MKBHD bet",
+      "source": "Electrek",
+      "published": "2026-12-04T00:41:14Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Docusign Q3 Earnings Call Highlights",
+      "source": "Biztoc.com",
+      "published": "2026-12-04T00:33:48Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Compared to Estimates, ServiceTitan Inc. (TTAN) Q3 Earnings: A Look at Key Metrics",
+      "source": "Biztoc.com",
+      "published": "2026-12-04T00:32:36Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Big on size, short on buyers: Inside India\u2019s \u20b962-trillion bond market trap",
+      "source": "Livemint",
+      "published": "2026-12-04T00:31:19Z",
+      "sector": "General",
+      "sentiment": "Neutral"
     }
   ]
 }
