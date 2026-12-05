@@ -8,12 +8,14 @@ API_KEY = os.environ.get("NEWSAPI_KEY")
 QUERY = (
     '"NSE" OR '
     '"BSE" OR '
-    '"Nifty" OR '
     '"Sensex" OR '
+    '"Nifty" OR '
     '"stock market" OR '
     '"earnings" OR '
-    '"order win" OR '
-    '"capex"'
+    '"IPO" OR '
+    '"capex" OR '
+    '"order" OR '
+    '"investment"'
 )
 
 DOMAINS = (
@@ -37,24 +39,44 @@ URL = (
 )
 
 SECTOR_KEYWORDS = {
+
+    "Railways": [
+        "railway", "railways",
+        "rvnl", "railtel",
+        "irctc", "rail"
+    ],
+
     "Defence": [
-        "defence", "defense", "hal", "bel"
+        "defence", "defense",
+        "hal", "bel",
+        "bharat electronics"
     ],
 
     "Banking": [
-        "bank", "banking", "hdfc",
-        "sbi", "icici", "axis bank"
+        "bank", "banking",
+        "hdfc", "sbi",
+        "icici", "axis"
+    ],
+
+    "NBFC": [
+        "nbfc",
+        "finance company"
     ],
 
     "Auto": [
-        "auto", "automobile",
-        "vehicle", "motors",
-        "ev", "electric vehicle"
+        "auto",
+        "automobile",
+        "vehicle",
+        "motors",
+        "ev",
+        "electric vehicle"
     ],
 
     "Power": [
-        "power", "electricity",
-        "ntpc", "powergrid"
+        "power",
+        "electricity",
+        "ntpc",
+        "powergrid"
     ],
 
     "Renewables": [
@@ -76,22 +98,56 @@ SECTOR_KEYWORDS = {
     "Pharma": [
         "pharma",
         "drug",
-        "healthcare"
+        "healthcare",
+        "hospital",
+        "zydus"
+    ],
+
+    "Healthcare": [
+        "healthcare",
+        "hospital",
+        "max healthcare",
+        "apollo"
     ],
 
     "Infrastructure": [
         "infrastructure",
         "road",
         "highway",
-        "construction"
+        "construction",
+        "ncc"
+    ],
+
+    "Telecom": [
+        "telecom",
+        "airtel",
+        "jio",
+        "vodafone",
+        "5g"
+    ],
+
+    "Metal": [
+        "steel",
+        "metal",
+        "hindalco",
+        "tatasteel",
+        "tata steel",
+        "jsw steel"
     ],
 
     "Oil & Gas": [
         "oil",
         "gas",
         "ongc",
-        "bpcl",
-        "ioc"
+        "ioc",
+        "bpcl"
+    ],
+
+    "FMCG": [
+        "fmcg",
+        "consumer goods",
+        "hul",
+        "britannia"
     ],
 
     "PSU": [
@@ -118,7 +174,9 @@ POSITIVE_WORDS = [
     "wins",
     "agreement",
     "deal",
-    "surge",
+    "rally",
+    "surges",
+    "gains",
     "strong",
     "upgrade",
     "capex"
@@ -136,7 +194,10 @@ NEGATIVE_WORDS = [
     "weakness",
     "slowdown",
     "crash",
-    "drop"
+    "drop",
+    "strike",
+    "protest",
+    "resigns"
 ]
 
 BLOCKED_WORDS = [
@@ -146,13 +207,11 @@ BLOCKED_WORDS = [
     "actor",
     "actress",
     "celebrity",
-    "entertainment",
     "restaurant",
     "recipe",
     "music",
-    "sports",
-    "football",
     "cricket",
+    "football",
     "travel",
     "festival",
     "quote of the day",
@@ -162,20 +221,17 @@ BLOCKED_WORDS = [
 try:
 
     response = requests.get(URL, timeout=30)
-
-    if response.status_code != 200:
-        raise Exception(
-            f"NewsAPI Error {response.status_code}"
-        )
+    response.raise_for_status()
 
     data = response.json()
-
     articles = data.get("articles", [])
 
     processed_news = []
     opportunities = []
     risks = []
-    sector_count = {}
+
+    bullish_count = {}
+    risk_count = {}
 
     for article in articles:
 
@@ -184,37 +240,27 @@ try:
         if not title:
             continue
 
-        title_lower = title.lower()
+        lower = title.lower()
 
-        if any(
-            word in title_lower
-            for word in BLOCKED_WORDS
-        ):
+        if any(word in lower for word in BLOCKED_WORDS):
             continue
 
         sector = "General"
 
         for sec, words in SECTOR_KEYWORDS.items():
-
-            if any(
-                word in title_lower
-                for word in words
-            ):
+            if any(word in lower for word in words):
                 sector = sec
                 break
 
-        sector_count[sector] = (
-            sector_count.get(sector, 0) + 1
-        )
-
         sentiment = "Neutral"
 
-        if any(
-            word in title_lower
-            for word in POSITIVE_WORDS
-        ):
+        if any(word in lower for word in POSITIVE_WORDS):
 
             sentiment = "Positive"
+
+            bullish_count[sector] = (
+                bullish_count.get(sector, 0) + 1
+            )
 
             opportunities.append({
                 "headline": title,
@@ -224,12 +270,13 @@ try:
                 ).get("name", "Unknown")
             })
 
-        elif any(
-            word in title_lower
-            for word in NEGATIVE_WORDS
-        ):
+        elif any(word in lower for word in NEGATIVE_WORDS):
 
             sentiment = "Negative"
+
+            risk_count[sector] = (
+                risk_count.get(sector, 0) + 1
+            )
 
             risks.append({
                 "headline": title,
@@ -253,16 +300,19 @@ try:
 
     bullish_sector = (
         max(
-            sector_count,
-            key=sector_count.get
+            bullish_count,
+            key=bullish_count.get
         )
-        if sector_count
+        if bullish_count
         else "Under Analysis"
     )
 
     risk_sector = (
-        risks[0]["sector"]
-        if risks
+        max(
+            risk_count,
+            key=risk_count.get
+        )
+        if risk_count
         else "Under Analysis"
     )
 
@@ -271,22 +321,16 @@ try:
             datetime.utcnow().strftime(
                 "%Y-%m-%d %H:%M UTC"
             ),
-
         "bullishSector":
             bullish_sector,
-
         "riskSector":
             risk_sector,
-
         "emergingTheme":
             bullish_sector,
-
         "opportunities":
             opportunities[:10],
-
         "risks":
             risks[:10],
-
         "news":
             processed_news[:50]
     }
@@ -298,7 +342,6 @@ except Exception as e:
             datetime.utcnow().strftime(
                 "%Y-%m-%d %H:%M UTC"
             ),
-
         "bullishSector": "Error",
         "riskSector": "Error",
         "emergingTheme": "Error",
@@ -313,7 +356,6 @@ with open(
     "w",
     encoding="utf-8"
 ) as f:
-
     json.dump(
         market_data,
         f,
