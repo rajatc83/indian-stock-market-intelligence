@@ -1,48 +1,66 @@
 <script>
 
-fetch('news-data.json')
-.then(r => r.json())
-.then(data => {
+window.onload = function() {
 
-let html = `
-<b>Last Updated:</b> ${data.lastUpdated || "Loading"}
-<br><br>
-<b>Bullish Sector:</b> ${data.bullishSector || "Loading"}
-<br>
-<b>Risk Sector:</b> ${data.riskSector || "Loading"}
-<br>
-<b>Emerging Theme:</b> ${data.emergingTheme || "Loading"}
-`;
+const marketElement = document.getElementById('marketData');
 
-if(data.news){
-
-html += "<hr><h3>Latest Market News</h3>";
-
-data.news.slice(0,10).forEach(item => {
-
-html += `
-<div style="margin-bottom:15px;padding:10px;background:#111827;border-radius:8px;">
-<b>${item.headline}</b>
-<br>
-Sector: ${item.sector}
-<br>
-Source: ${item.source}
-</div>
-`;
-
-});
-
+if (!marketElement) {
+    console.error('marketData element not found');
+    return;
 }
 
-document.getElementById('marketData').innerHTML = html;
+fetch('news-data.json')
+.then(response => response.json())
+.then(data => {
+
+    let html = `
+        <b>Last Updated:</b> ${data.lastUpdated || "Loading"}
+        <br><br>
+        <b>Bullish Sector:</b> ${data.bullishSector || "Loading"}
+        <br>
+        <b>Risk Sector:</b> ${data.riskSector || "Loading"}
+        <br>
+        <b>Emerging Theme:</b> ${data.emergingTheme || "Loading"}
+    `;
+
+    if (data.news && Array.isArray(data.news)) {
+
+        html += "<hr><h3>Latest Market News</h3>";
+
+        data.news.slice(0, 10).forEach(item => {
+
+            html += `
+                <div style="
+                    margin-bottom:15px;
+                    padding:10px;
+                    background:#111827;
+                    border-radius:8px;">
+                    <b>${item.headline || "No headline"}</b>
+                    <br>
+                    Sector: ${item.sector || "Unknown"}
+                    <br>
+                    Source: ${item.source || "Unknown"}
+                </div>
+            `;
+
+        });
+    }
+
+    marketElement.innerHTML = html;
 
 })
-.catch(err => {
+.catch(error => {
 
-document.getElementById('marketData').innerHTML =
-"Unable to load market intelligence.";
+    console.error(error);
+
+    marketElement.innerHTML = `
+        <b>Market Intelligence Status</b>
+        <br><br>
+        Unable to load news-data.json
+    `;
 
 });
 
-</script>
+};
+
 </script>
