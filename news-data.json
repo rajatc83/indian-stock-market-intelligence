@@ -1,9 +1,14 @@
 {
-  "lastUpdated": "2026-12-05 18:42 UTC",
+  "lastUpdated": "2026-12-06 00:50 UTC",
   "bullishSector": "Auto",
   "riskSector": "Insurance",
   "emergingTheme": "Auto",
   "opportunities": [
+    {
+      "headline": "Carl Icahns firm hits record low after report bondholders hire advisers amid debt selloff",
+      "sector": "General",
+      "source": "Livemint"
+    },
     {
       "headline": "PRISM IPO: OYO parent company to raise up to \u20b93,350 crore, eyes December launch; check FY26 revenue, profit, key details",
       "sector": "Auto",
@@ -48,11 +53,6 @@
       "headline": "Rupee falls 3 paise to close at 93 against US dollar after RBI policy decision",
       "sector": "Insurance",
       "source": "BusinessLine"
-    },
-    {
-      "headline": "Co-operative society refuses to release \u20b910 lakh FD over land dispute: What Bengaluru consumer panel ordered",
-      "sector": "General",
-      "source": "Livemint"
     }
   ],
   "risks": [
@@ -68,6 +68,20 @@
     }
   ],
   "news": [
+    {
+      "headline": "InCred prioritizes lower dilution in IPO, other businesses to list eventually",
+      "source": "Livemint",
+      "published": "2026-12-05T00:30:58Z",
+      "sector": "Auto",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Carl Icahns firm hits record low after report bondholders hire advisers amid debt selloff",
+      "source": "Livemint",
+      "published": "2026-12-04T18:43:05Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
     {
       "headline": "Sold jointly inherited property with siblings? ITAT clarifies the \u20b950 lakh reassessment threshold for co-owners",
       "source": "Livemint",
@@ -403,20 +417,6 @@
       "published": "2026-12-04T11:36:12Z",
       "sector": "General",
       "sentiment": "Neutral"
-    },
-    {
-      "headline": "Clarus Capital invests \u20b975 crore in Milestone Gears ahead of IPO",
-      "source": "BusinessLine",
-      "published": "2026-12-04T11:31:48Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Rupee falls 3 paise to close at 93 against US dollar after RBI policy decision",
-      "source": "BusinessLine",
-      "published": "2026-12-04T11:09:34Z",
-      "sector": "Insurance",
-      "sentiment": "Positive"
     }
   ]
 }
