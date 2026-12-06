@@ -1,9 +1,24 @@
 {
-  "lastUpdated": "2026-12-06 06:57 UTC",
+  "lastUpdated": "2026-12-06 12:49 UTC",
   "bullishSector": "Auto",
   "riskSector": "Defence",
   "emergingTheme": "Auto",
   "opportunities": [
+    {
+      "headline": "Govt considering industry demands on capital gains tax, STT: FM Sitharaman",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "Gold and silver allocation: How much should investors hold in precious metals? Experts explain the ideal portfolio mix",
+      "sector": "Metal",
+      "source": "Livemint"
+    },
+    {
+      "headline": "New NFO! Nuvama MF launches Numa SIF with Equity Long-Short Fund\u2014Offer period, minimum investment amount, other details",
+      "sector": "General",
+      "source": "Livemint"
+    },
     {
       "headline": "\u2018No more wafers\u2019: TSMC CEO's joking remark flags AI chip supply crunch as company adds $100 billion to US investments",
       "sector": "General",
@@ -38,21 +53,6 @@
       "headline": "SEBI initiates prosecution against Avadhut Sathe Trading Academy",
       "sector": "General",
       "source": "BusinessLine"
-    },
-    {
-      "headline": "Patanjali Foods gets FSSAI order banning sale of Ruchi No. 1 Vanaspati batch over safety concerns",
-      "sector": "General",
-      "source": "Livemint"
-    },
-    {
-      "headline": "NCDRC stays CCPA order against Ola\u2019s pre-ride add-on feature",
-      "sector": "General",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "RBI removes 15% limit on FPI/NRI investment into corporate bonds",
-      "sector": "General",
-      "source": "BusinessLine"
     }
   ],
   "risks": [
@@ -83,6 +83,90 @@
     }
   ],
   "news": [
+    {
+      "headline": "Govt considering industry demands on capital gains tax, STT: FM Sitharaman",
+      "source": "BusinessLine",
+      "published": "2026-12-05T12:41:15Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Cochin Shipyard to invest \u20b914.47 crore in three Keralam deep-tech start-ups",
+      "source": "BusinessLine",
+      "published": "2026-12-05T11:50:09Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Nifty and Nifty Bank Prediction for the week 07 Dec\u201926 to 11 Dec\u201926 by BL GURU",
+      "source": "BusinessLine",
+      "published": "2026-12-05T11:08:02Z",
+      "sector": "Banking",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Know Income tax DTAA rules as CBDT extends new tax residency checks to pending assessments for AY 2026\u201327, earlier years",
+      "source": "Livemint",
+      "published": "2026-12-05T09:39:31Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Gold and silver allocation: How much should investors hold in precious metals? Experts explain the ideal portfolio mix",
+      "source": "Livemint",
+      "published": "2026-12-05T09:19:47Z",
+      "sector": "Metal",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "IndusInd General Insurance launches \u2018Wedding Insurance\u2019: From expenses to damages \u2014 Here\u2019s what risks it covers",
+      "source": "Livemint",
+      "published": "2026-12-05T09:16:13Z",
+      "sector": "Insurance",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Who is investor Mohnish Pabrai? Here\u2019s why he called his $650,100 Warren Buffett lunch the \u2018bargain of the century\u2019",
+      "source": "Livemint",
+      "published": "2026-12-05T09:08:31Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Five-judge SC bench to hear on Dec 8 pleas challenging 2023 law on CEC, EC appointments",
+      "source": "BusinessLine",
+      "published": "2026-12-05T08:33:38Z",
+      "sector": "Defence",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Axis Direct simplifies NRI demat and trading account opening: Here\u2019s how eligible NRIs, OCIs can complete process online",
+      "source": "Livemint",
+      "published": "2026-12-05T08:30:26Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "IAI\u2013DCX radar plant in Shoolagiri in Tamil Nadu to begin production in 2027",
+      "source": "BusinessLine",
+      "published": "2026-12-05T08:23:56Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "PM Kisan 25th Instalment 2027: When will farmers receive the next \u20b92,000 payment? Check the expected date and status",
+      "source": "Livemint",
+      "published": "2026-12-05T07:42:47Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "New NFO! Nuvama MF launches Numa SIF with Equity Long-Short Fund\u2014Offer period, minimum investment amount, other details",
+      "source": "Livemint",
+      "published": "2026-12-05T07:28:11Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
     {
       "headline": "Gold ETFs vs Sovereign Gold Bonds: Where should investors put their money amid gold price volatility? Experts weigh in",
       "source": "Livemint",
@@ -346,90 +430,6 @@
       "headline": "Gold smuggling rises in FY27 as seizures in April-September exceed full FY26",
       "source": "BusinessLine",
       "published": "2026-12-04T14:38:58Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Nykaa Pink Friday Sale draws half a million new customers in first week",
-      "source": "BusinessLine",
-      "published": "2026-12-04T14:24:48Z",
-      "sector": "Defence",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Flipkart moves to transfer NBFC licence to PhonePe; duo seek RBI nod",
-      "source": "Livemint",
-      "published": "2026-12-04T14:14:30Z",
-      "sector": "NBFC",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Repo rate hike threatens \u2018double whammy\u2019 for auto industry",
-      "source": "BusinessLine",
-      "published": "2026-12-04T14:12:38Z",
-      "sector": "Auto",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Gold smuggling rises in FY27 as seizures in April-September exceed full FY26",
-      "source": "BusinessLine",
-      "published": "2026-12-04T14:04:30Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "50 bps rate hike not enough? More pain ahead? How should investors position money across FDs, bonds and mutual funds?",
-      "source": "Livemint",
-      "published": "2026-12-04T14:00:50Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "FICCI President Vijay Sankar explains why \u2018trained electricians get better salaries than entry-level engineers\u2019",
-      "source": "Livemint",
-      "published": "2026-12-04T14:00:24Z",
-      "sector": "Auto",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Sumitomo will develop 18 million square feet in Mumbai by FY36",
-      "source": "BusinessLine",
-      "published": "2026-12-04T13:49:47Z",
-      "sector": "Auto",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Higher borrowing costs to weigh on India Inc, consumer demand",
-      "source": "BusinessLine",
-      "published": "2026-12-04T13:47:17Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Broker\u2019s call: Milky Mist (Sell)",
-      "source": "BusinessLine",
-      "published": "2026-12-04T13:18:23Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Veritas Finance IPO to open on December 9, price band set at \u20b9333\u2013351",
-      "source": "BusinessLine",
-      "published": "2026-12-04T13:01:14Z",
-      "sector": "NBFC",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Mindspace REIT raises \u20b9500 cr via debentures",
-      "source": "BusinessLine",
-      "published": "2026-12-04T12:59:07Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Geojit launches fully digital NRI account opening facility",
-      "source": "BusinessLine",
-      "published": "2026-12-04T12:56:58Z",
       "sector": "General",
       "sentiment": "Neutral"
     }
