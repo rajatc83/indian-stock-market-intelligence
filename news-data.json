@@ -1,9 +1,24 @@
 {
-  "lastUpdated": "2026-12-06 12:49 UTC",
+  "lastUpdated": "2026-12-06 18:39 UTC",
   "bullishSector": "Auto",
   "riskSector": "Defence",
   "emergingTheme": "Auto",
   "opportunities": [
+    {
+      "headline": "Noida International Airport to anchor Uttar Pradesh\u2019s new services investment push: Here\u2019s why",
+      "sector": "General",
+      "source": "Livemint"
+    },
+    {
+      "headline": "Integris Medtech IPO: Acquisition-led growth",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "Private investment picking up; 2026-27 to see positive growth despite RBI hike, says FM",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
     {
       "headline": "Govt considering industry demands on capital gains tax, STT: FM Sitharaman",
       "sector": "General",
@@ -38,24 +53,14 @@
       "headline": "MSEDCL IPO: State-owned power distributor to raise \u20b910,000 cr by Feb; check FY26 revenue, debt and profit",
       "sector": "Auto",
       "source": "Livemint"
-    },
-    {
-      "headline": "Who is Devyani Jaipuria? RJ Corp appoints new director to lead its $1.5 billion solar energy expansion across Africa",
-      "sector": "Auto",
-      "source": "Livemint"
-    },
-    {
-      "headline": "Equity capital gains tax needs a better balance",
-      "sector": "General",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "SEBI initiates prosecution against Avadhut Sathe Trading Academy",
-      "sector": "General",
-      "source": "BusinessLine"
     }
   ],
   "risks": [
+    {
+      "headline": "Short-term debt funds in the sweet spot",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
     {
       "headline": "ITAT cancels \u20b911 lakh tax penalty on property buyer who received cash gifts from family: Key lessons for taxpayers",
       "sector": "General",
@@ -83,6 +88,146 @@
     }
   ],
   "news": [
+    {
+      "headline": "Noida International Airport to anchor Uttar Pradesh\u2019s new services investment push: Here\u2019s why",
+      "source": "Livemint",
+      "published": "2026-12-05T17:56:36Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Nifty & Bank Nifty \u0b87\u0ba8\u0bcd\u0ba4 \u0bb5\u0bbe\u0bb0\u0bae\u0bcd (07 Dec\u201926 to 11 Dec\u201926)\u0b8e\u0ba9\u0bcd\u0ba9 \u0b86\u0b95\u0bc1\u0bae\u0bcd? \u0b8e\u0b99\u0bcd\u0b95\u0bc1 \u0b9a\u0bc6\u0bb2\u0bcd\u0bb2\u0bc1\u0bae\u0bcd?",
+      "source": "BusinessLine",
+      "published": "2026-12-05T16:58:17Z",
+      "sector": "Banking",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Holdco discounts: Indian market\u2019s unsolved puzzle",
+      "source": "BusinessLine",
+      "published": "2026-12-05T16:54:24Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Integris Medtech IPO: Acquisition-led growth",
+      "source": "BusinessLine",
+      "published": "2026-12-05T16:54:14Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Beware the global stock trap",
+      "source": "BusinessLine",
+      "published": "2026-12-05T16:21:48Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Short-term debt funds in the sweet spot",
+      "source": "BusinessLine",
+      "published": "2026-12-05T16:20:50Z",
+      "sector": "General",
+      "sentiment": "Negative"
+    },
+    {
+      "headline": "Bandu\u2019s Blockbusters for December 6, 2026",
+      "source": "BusinessLine",
+      "published": "2026-12-05T16:20:38Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Municipal bonds: Attractive yields, limited access",
+      "source": "BusinessLine",
+      "published": "2026-12-05T16:20:19Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Index Outlook: Uptrend holds",
+      "source": "BusinessLine",
+      "published": "2026-12-05T16:19:16Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "F&O Tracker:\u00a0Bulls retain their advantage",
+      "source": "BusinessLine",
+      "published": "2026-12-05T16:11:10Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Mastering Derivatives: Volatility explosion, yet rangebound movement?",
+      "source": "BusinessLine",
+      "published": "2026-12-05T16:10:27Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Bank of India Flexi Cap Fund: Making the most of flexibility",
+      "source": "BusinessLine",
+      "published": "2026-12-05T16:07:31Z",
+      "sector": "Banking",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "India has been a great story for the last few years: Coca-Cola Global CFO",
+      "source": "BusinessLine",
+      "published": "2026-12-05T16:00:55Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Tata Sons row: Nirmala Sitharaman urges Parsi elders to help resolve dispute, says prolonged feud could hurt brand",
+      "source": "Livemint",
+      "published": "2026-12-05T15:29:36Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "FM to nudge industry on salary hikes; says fiscal deficit target will be met",
+      "source": "BusinessLine",
+      "published": "2026-12-05T14:26:17Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Warren Buffett\u2019s wealth creation lessons for Indian investors: Why patience, discipline and compounding matter",
+      "source": "Livemint",
+      "published": "2026-12-05T14:18:55Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Post Office Monthly Income Scheme 2026: How can you earn \u20b95,550 a month? Check rate, limits, tax",
+      "source": "Livemint",
+      "published": "2026-12-05T13:42:19Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "IOC approves four projects worth \u20b916,659 crore",
+      "source": "BusinessLine",
+      "published": "2026-12-05T13:35:34Z",
+      "sector": "Oil & Gas",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Private investment picking up; 2026-27 to see positive growth despite RBI hike, says FM",
+      "source": "BusinessLine",
+      "published": "2026-12-05T13:32:11Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "LinkedIn, Cisco plan 252 layoffs in California: Which offices will be affected and when? What do WARN filings reveal?",
+      "source": "Livemint",
+      "published": "2026-12-05T13:00:07Z",
+      "sector": "Auto",
+      "sentiment": "Neutral"
+    },
     {
       "headline": "Govt considering industry demands on capital gains tax, STT: FM Sitharaman",
       "source": "BusinessLine",
@@ -292,146 +437,6 @@
       "published": "2026-12-04T17:48:47Z",
       "sector": "Auto",
       "sentiment": "Positive"
-    },
-    {
-      "headline": "Sending money abroad from India? New RBI rules require banks to disclose forex charges, documents and timelines",
-      "source": "Livemint",
-      "published": "2026-12-04T17:03:36Z",
-      "sector": "Banking",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "RBI\u2019s rate panel hikes repo rate by 50 bps to curb inflation",
-      "source": "BusinessLine",
-      "published": "2026-12-04T16:36:16Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "MSEDCL IPO: State-owned power distributor to raise \u20b910,000 cr by Feb; check FY26 revenue, debt and profit",
-      "source": "Livemint",
-      "published": "2026-12-04T16:13:28Z",
-      "sector": "Auto",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Who is Devyani Jaipuria? RJ Corp appoints new director to lead its $1.5 billion solar energy expansion across Africa",
-      "source": "Livemint",
-      "published": "2026-12-04T16:07:29Z",
-      "sector": "Auto",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Microsoft offers buyouts to 60,000 staff as CEO Satya Nadella flags AI workforce shift: 'You can vote with your feet'",
-      "source": "Livemint",
-      "published": "2026-12-04T16:00:51Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Equity capital gains tax needs a better balance",
-      "source": "BusinessLine",
-      "published": "2026-12-04T15:59:14Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Edelweiss Altiva SIF NFO: What the new long-short multi-asset fund offers and how it will invest your money",
-      "source": "Livemint",
-      "published": "2026-12-04T15:51:04Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "SC clears decks for Adani\u2019s Dharavi redevelopment project, dismisses UAE-based Seclink\u2019s appeal",
-      "source": "BusinessLine",
-      "published": "2026-12-04T15:39:01Z",
-      "sector": "Auto",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "IRDAI slaps \u20b93 cr penalty on Cholamandalam MS General Insurance",
-      "source": "BusinessLine",
-      "published": "2026-12-04T15:28:17Z",
-      "sector": "Insurance",
-      "sentiment": "Negative"
-    },
-    {
-      "headline": "Flipkart seeks RBI nod to transfer NBFC licence to PhonePe",
-      "source": "BusinessLine",
-      "published": "2026-12-04T15:28:12Z",
-      "sector": "NBFC",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Over 900 BITS Pilani students get job offers in first phase of placements",
-      "source": "BusinessLine",
-      "published": "2026-12-04T15:27:54Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Public listing helps improve management, financial strength: RBI Governor Sanjay Malhotra",
-      "source": "BusinessLine",
-      "published": "2026-12-04T15:26:02Z",
-      "sector": "Insurance",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "SEBI initiates prosecution against Avadhut Sathe Trading Academy",
-      "source": "BusinessLine",
-      "published": "2026-12-04T15:18:24Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Patanjali Foods gets FSSAI order banning sale of Ruchi No. 1 Vanaspati batch over safety concerns",
-      "source": "Livemint",
-      "published": "2026-12-04T15:13:43Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Nvidia shares slide over 6% as AI chip giant is expected to delay quarterly SEC filing",
-      "source": "Moneycontrol",
-      "published": "2026-12-04T15:09:32Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "NCDRC stays CCPA order against Ola\u2019s pre-ride add-on feature",
-      "source": "BusinessLine",
-      "published": "2026-12-04T14:54:19Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Reserve Bank of India to allow banks to raise funds via general-purpose bonds",
-      "source": "BusinessLine",
-      "published": "2026-12-04T14:53:14Z",
-      "sector": "Banking",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "More market hours, more questions: Is India ready?",
-      "source": "BusinessLine",
-      "published": "2026-12-04T14:48:08Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "RBI removes 15% limit on FPI/NRI investment into corporate bonds",
-      "source": "BusinessLine",
-      "published": "2026-12-04T14:43:50Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Gold smuggling rises in FY27 as seizures in April-September exceed full FY26",
-      "source": "BusinessLine",
-      "published": "2026-12-04T14:38:58Z",
-      "sector": "General",
-      "sentiment": "Neutral"
     }
   ]
 }
