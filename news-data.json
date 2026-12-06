@@ -1,9 +1,14 @@
 {
-  "lastUpdated": "2026-12-06 00:50 UTC",
+  "lastUpdated": "2026-12-06 06:57 UTC",
   "bullishSector": "Auto",
-  "riskSector": "Insurance",
+  "riskSector": "Defence",
   "emergingTheme": "Auto",
   "opportunities": [
+    {
+      "headline": "\u2018No more wafers\u2019: TSMC CEO's joking remark flags AI chip supply crunch as company adds $100 billion to US investments",
+      "sector": "General",
+      "source": "Livemint"
+    },
     {
       "headline": "Carl Icahns firm hits record low after report bondholders hire advisers amid debt selloff",
       "sector": "General",
@@ -48,14 +53,24 @@
       "headline": "RBI removes 15% limit on FPI/NRI investment into corporate bonds",
       "sector": "General",
       "source": "BusinessLine"
-    },
-    {
-      "headline": "Rupee falls 3 paise to close at 93 against US dollar after RBI policy decision",
-      "sector": "Insurance",
-      "source": "BusinessLine"
     }
   ],
   "risks": [
+    {
+      "headline": "ITAT cancels \u20b911 lakh tax penalty on property buyer who received cash gifts from family: Key lessons for taxpayers",
+      "sector": "General",
+      "source": "Livemint"
+    },
+    {
+      "headline": "Bitcoin remains below $44,000 today: 5 key reasons behind the cryptocurrency crash and what investors should watch next",
+      "sector": "Defence",
+      "source": "Livemint"
+    },
+    {
+      "headline": "Google surpasses Nvidia in market cap as Jensen Huang's company delayed an SEC quarterly filing over \u2018material weakness\u2019",
+      "sector": "General",
+      "source": "Livemint"
+    },
     {
       "headline": "IRDAI slaps \u20b93 cr penalty on Cholamandalam MS General Insurance",
       "sector": "Insurance",
@@ -68,6 +83,104 @@
     }
   ],
   "news": [
+    {
+      "headline": "Gold ETFs vs Sovereign Gold Bonds: Where should investors put their money amid gold price volatility? Experts weigh in",
+      "source": "Livemint",
+      "published": "2026-12-05T06:42:31Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "PM Modi to visit Canada on Dec 11-12: Canadian PM Carney",
+      "source": "BusinessLine",
+      "published": "2026-12-05T06:22:44Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "NAMTECH empanelled as institutional partner under PM-SETU for transforming ITIs",
+      "source": "BusinessLine",
+      "published": "2026-12-05T05:26:16Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Rajnath invites countries to forge resilient partnerships at Aero India, for peaceful world",
+      "source": "BusinessLine",
+      "published": "2026-12-05T05:13:25Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Scale AI layoffs: Meta-backed startup cuts dozens of jobs in frontier data team amid restructuring",
+      "source": "Livemint",
+      "published": "2026-12-05T04:47:33Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "RBI raises Floating Rate Bond 2031 interest rate by 91 bps for Dec 2026\u2013June 2027 period; check revised rate, earnings",
+      "source": "Livemint",
+      "published": "2026-12-05T04:45:19Z",
+      "sector": "Auto",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Gold, silver prices today, 5 December: Check retail rates of 24K, 22K, 18K gold, 999 fine silver\u2014Chennai, Mumbai, Delhi",
+      "source": "Livemint",
+      "published": "2026-12-05T04:41:02Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "ITAT cancels \u20b911 lakh tax penalty on property buyer who received cash gifts from family: Key lessons for taxpayers",
+      "source": "Livemint",
+      "published": "2026-12-05T04:40:53Z",
+      "sector": "General",
+      "sentiment": "Negative"
+    },
+    {
+      "headline": "Bitcoin remains below $44,000 today: 5 key reasons behind the cryptocurrency crash and what investors should watch next",
+      "source": "Livemint",
+      "published": "2026-12-05T04:11:50Z",
+      "sector": "Defence",
+      "sentiment": "Negative"
+    },
+    {
+      "headline": "On food system resilience and nutrition security",
+      "source": "BusinessLine",
+      "published": "2026-12-05T03:37:58Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "\u2018No more wafers\u2019: TSMC CEO's joking remark flags AI chip supply crunch as company adds $100 billion to US investments",
+      "source": "Livemint",
+      "published": "2026-12-05T03:21:35Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Google surpasses Nvidia in market cap as Jensen Huang's company delayed an SEC quarterly filing over \u2018material weakness\u2019",
+      "source": "Livemint",
+      "published": "2026-12-05T03:14:31Z",
+      "sector": "General",
+      "sentiment": "Negative"
+    },
+    {
+      "headline": "SGB 2021-22 Series VIII: RBI sets 7 December premature redemption date; Sovereign Gold Bond investors to gain up to 166%",
+      "source": "Livemint",
+      "published": "2026-12-05T01:52:02Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Nvidia misses quarterly filing deadline for first time in 20 years amid Jensen Huang controversy | What we know so far",
+      "source": "Livemint",
+      "published": "2026-12-05T01:42:43Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
     {
       "headline": "InCred prioritizes lower dilution in IPO, other businesses to list eventually",
       "source": "Livemint",
@@ -317,104 +430,6 @@
       "headline": "Geojit launches fully digital NRI account opening facility",
       "source": "BusinessLine",
       "published": "2026-12-04T12:56:58Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "New tax residency rules expected to bring objectivity, certainty, say experts",
-      "source": "BusinessLine",
-      "published": "2026-12-04T12:56:11Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Banks shrug off RBI\u2019s 50 bps hike, lead market recovery",
-      "source": "BusinessLine",
-      "published": "2026-12-04T12:53:14Z",
-      "sector": "Banking",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "RBI proposes allowing banks to issue general purpose bonds to raise capital",
-      "source": "Livemint",
-      "published": "2026-12-04T12:52:18Z",
-      "sector": "Banking",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Shalimar Paints gets exchange nod for Infra.Market share swap",
-      "source": "BusinessLine",
-      "published": "2026-12-04T12:51:35Z",
-      "sector": "Defence",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Sugar stocks rise up to 9%; Triveni Engineering, Shree Renuka, Bajaj Hindusthan lead",
-      "source": "Moneycontrol",
-      "published": "2026-12-04T12:46:16Z",
-      "sector": "Sugar",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "SpiceJet loses UK ruling on leased jets as cash-strapped airline's troubles mount",
-      "source": "BusinessLine",
-      "published": "2026-12-04T12:44:26Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Rate hike may dampen sales in mid-income, affordable housing segment",
-      "source": "BusinessLine",
-      "published": "2026-12-04T12:41:20Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "AIFs need new exit routes as $26-52 billion secondary supply builds",
-      "source": "BusinessLine",
-      "published": "2026-12-04T12:41:04Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "RBI in talks with aggressive gold lenders as falling prices strain repayments",
-      "source": "Livemint",
-      "published": "2026-12-04T12:04:05Z",
-      "sector": "General",
-      "sentiment": "Negative"
-    },
-    {
-      "headline": "Patanjali Foods vanaspati sample found unsafe in Kolkata; FSSAI bans sale of one batch",
-      "source": "BusinessLine",
-      "published": "2026-12-04T12:02:42Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Encube Ethicals IPO: Should investors consider?",
-      "source": "BusinessLine",
-      "published": "2026-12-04T12:00:25Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "It\u2019s Electric!",
-      "source": "BusinessLine",
-      "published": "2026-12-04T11:57:43Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Bengal realtors say RBI rate hike may hit housing affordability; upbeat about long-term prospects",
-      "source": "BusinessLine",
-      "published": "2026-12-04T11:45:07Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "RBI allows NRIs and OCIs to invest in corporate bonds without limits: What overseas Indian investors should know",
-      "source": "Livemint",
-      "published": "2026-12-04T11:36:12Z",
       "sector": "General",
       "sentiment": "Neutral"
     }
