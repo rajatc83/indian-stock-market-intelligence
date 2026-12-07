@@ -1,9 +1,29 @@
 {
-  "lastUpdated": "2026-12-07 13:01 UTC",
-  "bullishSector": "Auto",
-  "riskSector": "Oil & Gas",
-  "emergingTheme": "Auto",
+  "lastUpdated": "2026-12-07 18:58 UTC",
+  "bullishSector": "Banking",
+  "riskSector": "Auto",
+  "emergingTheme": "Banking",
   "opportunities": [
+    {
+      "headline": "Is growth sacrifice worth the rate hike?",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "Want to invest in US stocks through mutual funds? 9 international fund schemes reopen for fresh investments in India",
+      "sector": "General",
+      "source": "Livemint"
+    },
+    {
+      "headline": "Kaku Nakhate: The dealmaker who found comfort in saas-bahu serials and Candy Crush",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "Mutual Funds raise banking bets as credit growth, asset quality improve",
+      "sector": "Banking",
+      "source": "BusinessLine"
+    },
     {
       "headline": "Gen Z-focused investment platform Trackk raises $8 million, led by Z47",
       "sector": "General",
@@ -33,29 +53,14 @@
       "headline": "29-year-old man loses \u20b925 lakh in trading investment scam: 5 key lessons every stock market participant should learn",
       "sector": "Auto",
       "source": "Livemint"
-    },
-    {
-      "headline": "What will Bumble CEO Whitney Wolfe Herd get after $1.3 billion Ithaca deal? Inside her $5.7 million exit payout",
-      "sector": "General",
-      "source": "Livemint"
-    },
-    {
-      "headline": "Noida International Airport to anchor Uttar Pradesh\u2019s new services investment push: Here\u2019s why",
-      "sector": "General",
-      "source": "Livemint"
-    },
-    {
-      "headline": "Integris Medtech IPO: Acquisition-led growth",
-      "sector": "General",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "Private investment picking up; 2026-27 to see positive growth despite RBI hike, says FM",
-      "sector": "General",
-      "source": "BusinessLine"
     }
   ],
   "risks": [
+    {
+      "headline": "SpiceJet posts \u20b91,843-crore FY26 loss; auditors flag revival uncertainties",
+      "sector": "Auto",
+      "source": "BusinessLine"
+    },
     {
       "headline": "India drops 10% green hydrogen mandate for oil refineries over concerns of higher petrol & diesel prices",
       "sector": "Oil & Gas",
@@ -75,24 +80,156 @@
       "headline": "Short-term debt funds in the sweet spot",
       "sector": "General",
       "source": "BusinessLine"
-    },
-    {
-      "headline": "ITAT cancels \u20b911 lakh tax penalty on property buyer who received cash gifts from family: Key lessons for taxpayers",
-      "sector": "General",
-      "source": "Livemint"
-    },
-    {
-      "headline": "Bitcoin remains below $44,000 today: 5 key reasons behind the cryptocurrency crash and what investors should watch next",
-      "sector": "Defence",
-      "source": "Livemint"
-    },
-    {
-      "headline": "Google surpasses Nvidia in market cap as Jensen Huang's company delayed an SEC quarterly filing over \u2018material weakness\u2019",
-      "sector": "General",
-      "source": "Livemint"
     }
   ],
   "news": [
+    {
+      "headline": "Diving in at the deeptech end",
+      "source": "BusinessLine",
+      "published": "2026-12-06T18:54:20Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Brick-n-mortar meets quick commerce",
+      "source": "BusinessLine",
+      "published": "2026-12-06T18:49:55Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "The institution must ultimately grow bigger than its founder: Anjan Chatterjee",
+      "source": "BusinessLine",
+      "published": "2026-12-06T18:12:52Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "A costly storage mandate",
+      "source": "BusinessLine",
+      "published": "2026-12-06T18:00:40Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Advance tax payment due on December 15: Who needs to pay, how much is due and how to calculate your tax liability",
+      "source": "Livemint",
+      "published": "2026-12-06T17:53:09Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Is growth sacrifice worth the rate hike?",
+      "source": "BusinessLine",
+      "published": "2026-12-06T17:42:02Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Warren Buffett India links: Which company did he invest in? Who was his biggest connection? When did he visit New Delhi?",
+      "source": "Livemint",
+      "published": "2026-12-06T16:17:50Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Want to invest in US stocks through mutual funds? 9 international fund schemes reopen for fresh investments in India",
+      "source": "Livemint",
+      "published": "2026-12-06T16:07:36Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Editorial. Fading lustre",
+      "source": "BusinessLine",
+      "published": "2026-12-06T16:00:43Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Kaku Nakhate: The dealmaker who found comfort in saas-bahu serials and Candy Crush",
+      "source": "BusinessLine",
+      "published": "2026-12-06T16:00:38Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Unravelling the microcredit paradox",
+      "source": "BusinessLine",
+      "published": "2026-12-06T15:52:05Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Front-loaded rate hike could hurt retail borrowers",
+      "source": "BusinessLine",
+      "published": "2026-12-06T15:07:13Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Bank of Maharashtra introduces \u2018FurEver\u2019 accounts for pet parents",
+      "source": "BusinessLine",
+      "published": "2026-12-06T14:38:09Z",
+      "sector": "Banking",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "India\u2019s box office renews its pace in the franchise wave",
+      "source": "BusinessLine",
+      "published": "2026-12-06T14:11:26Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Gold price crosses \u20b91.30 lakh again despite RBI rate hike: Why bullion prices are rising and what investors should know",
+      "source": "Livemint",
+      "published": "2026-12-06T14:01:10Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "SpiceJet's survival plans run into auditor doubts",
+      "source": "Livemint",
+      "published": "2026-12-06T13:42:53Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "SpiceJet posts \u20b91,843-crore FY26 loss; auditors flag revival uncertainties",
+      "source": "BusinessLine",
+      "published": "2026-12-06T13:37:40Z",
+      "sector": "Auto",
+      "sentiment": "Negative"
+    },
+    {
+      "headline": "SEBI eases voting norms as private InvITs look to tap public markets",
+      "source": "BusinessLine",
+      "published": "2026-12-06T13:31:23Z",
+      "sector": "Insurance",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Modify pricing mechanism to reduce gap between medicine procurement and MRP",
+      "source": "BusinessLine",
+      "published": "2026-12-06T13:29:20Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Mutual Funds raise banking bets as credit growth, asset quality improve",
+      "source": "BusinessLine",
+      "published": "2026-12-06T13:22:27Z",
+      "sector": "Banking",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Muthoot FinCorp to raise up to \u20b9700 crore through NCD Tranche II",
+      "source": "BusinessLine",
+      "published": "2026-12-06T13:15:12Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
     {
       "headline": "Gen Z-focused investment platform Trackk raises $8 million, led by Z47",
       "source": "BusinessLine",
@@ -294,153 +431,6 @@
       "source": "Livemint",
       "published": "2026-12-06T06:25:23Z",
       "sector": "Auto",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Seven IPOs to hit primary market next week to raise \u20b96,000 crore",
-      "source": "BusinessLine",
-      "published": "2026-12-06T06:21:29Z",
-      "sector": "Auto",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "FirstCry parent Brainbees Solutions says Swara Baby Products IPO cut from \u20b9800 crore to \u20b9631 crore \u2014 What we know",
-      "source": "Livemint",
-      "published": "2026-12-06T06:17:28Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Mumbai Airport to study phased terminal 1 redevelopment after CM\u2019s intervention",
-      "source": "BusinessLine",
-      "published": "2026-12-06T06:04:35Z",
-      "sector": "Auto",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "SpiceJet posts \u20b9705 crore net loss in March quarter",
-      "source": "BusinessLine",
-      "published": "2026-12-06T05:34:56Z",
-      "sector": "General",
-      "sentiment": "Negative"
-    },
-    {
-      "headline": "29-year-old man loses \u20b925 lakh in trading investment scam: 5 key lessons every stock market participant should learn",
-      "source": "Livemint",
-      "published": "2026-12-06T04:05:33Z",
-      "sector": "Auto",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "What will it take to build a sustainable FPO ecosystem for the future",
-      "source": "BusinessLine",
-      "published": "2026-12-06T03:51:47Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "From an alternative feedstock to a key contributor: How maize is reshaping India\u2019s ethanol industry",
-      "source": "BusinessLine",
-      "published": "2026-12-06T03:41:03Z",
-      "sector": "Sugar",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Gold, silver prices today, 6 December: Check retail rates of 24K, 22K, 18K gold, 999 fine silver\u2014Chennai, Mumbai, Delhi",
-      "source": "Livemint",
-      "published": "2026-12-06T03:11:08Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "What will Bumble CEO Whitney Wolfe Herd get after $1.3 billion Ithaca deal? Inside her $5.7 million exit payout",
-      "source": "Livemint",
-      "published": "2026-12-06T02:41:56Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Skilled tradespeople vs engineers: SpaceX President says specialised workers earning more as US faces labour shortage",
-      "source": "Livemint",
-      "published": "2026-12-06T02:36:59Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Great men, great businesses and the succession test",
-      "source": "Livemint",
-      "published": "2026-12-06T01:30:45Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Noida International Airport to anchor Uttar Pradesh\u2019s new services investment push: Here\u2019s why",
-      "source": "Livemint",
-      "published": "2026-12-05T17:56:36Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Nifty & Bank Nifty \u0b87\u0ba8\u0bcd\u0ba4 \u0bb5\u0bbe\u0bb0\u0bae\u0bcd (07 Dec\u201926 to 11 Dec\u201926)\u0b8e\u0ba9\u0bcd\u0ba9 \u0b86\u0b95\u0bc1\u0bae\u0bcd? \u0b8e\u0b99\u0bcd\u0b95\u0bc1 \u0b9a\u0bc6\u0bb2\u0bcd\u0bb2\u0bc1\u0bae\u0bcd?",
-      "source": "BusinessLine",
-      "published": "2026-12-05T16:58:17Z",
-      "sector": "Banking",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Holdco discounts: Indian market\u2019s unsolved puzzle",
-      "source": "BusinessLine",
-      "published": "2026-12-05T16:54:24Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Integris Medtech IPO: Acquisition-led growth",
-      "source": "BusinessLine",
-      "published": "2026-12-05T16:54:14Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Beware the global stock trap",
-      "source": "BusinessLine",
-      "published": "2026-12-05T16:21:48Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Short-term debt funds in the sweet spot",
-      "source": "BusinessLine",
-      "published": "2026-12-05T16:20:50Z",
-      "sector": "General",
-      "sentiment": "Negative"
-    },
-    {
-      "headline": "Bandu\u2019s Blockbusters for December 6, 2026",
-      "source": "BusinessLine",
-      "published": "2026-12-05T16:20:38Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Municipal bonds: Attractive yields, limited access",
-      "source": "BusinessLine",
-      "published": "2026-12-05T16:20:19Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Index Outlook: Uptrend holds",
-      "source": "BusinessLine",
-      "published": "2026-12-05T16:19:16Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "F&O Tracker:\u00a0Bulls retain their advantage",
-      "source": "BusinessLine",
-      "published": "2026-12-05T16:11:10Z",
-      "sector": "General",
       "sentiment": "Neutral"
     }
   ]
