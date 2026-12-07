@@ -1,9 +1,34 @@
 {
-  "lastUpdated": "2026-12-07 07:20 UTC",
+  "lastUpdated": "2026-12-07 13:01 UTC",
   "bullishSector": "Auto",
-  "riskSector": "Defence",
+  "riskSector": "Oil & Gas",
   "emergingTheme": "Auto",
   "opportunities": [
+    {
+      "headline": "Gen Z-focused investment platform Trackk raises $8 million, led by Z47",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "PNB ordered to refund \u20b974.5 lakh with interest if it fails to hand over auctioned property to successful bidder\u2014Details",
+      "sector": "General",
+      "source": "Livemint"
+    },
+    {
+      "headline": "New NFO: HDFC Mutual Fund launches H-SIF Equity Ex-Top 100 Long-Short Fund; know offer period, minimum investment amount",
+      "sector": "Banking",
+      "source": "Livemint"
+    },
+    {
+      "headline": "Income Tax: Delhi HC quashes reassessment notice over invalid Section 151 approval; Know why the right authority matters",
+      "sector": "General",
+      "source": "Livemint"
+    },
+    {
+      "headline": "Adani Ports acquires Karanja Terminal for \u20b9682 crore; plans \u20b92,000-crore investment over next decade | What we know",
+      "sector": "General",
+      "source": "Livemint"
+    },
     {
       "headline": "29-year-old man loses \u20b925 lakh in trading investment scam: 5 key lessons every stock market participant should learn",
       "sector": "Auto",
@@ -28,34 +53,19 @@
       "headline": "Private investment picking up; 2026-27 to see positive growth despite RBI hike, says FM",
       "sector": "General",
       "source": "BusinessLine"
-    },
-    {
-      "headline": "Govt considering industry demands on capital gains tax, STT: FM Sitharaman",
-      "sector": "General",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "Gold and silver allocation: How much should investors hold in precious metals? Experts explain the ideal portfolio mix",
-      "sector": "Metal",
-      "source": "Livemint"
-    },
-    {
-      "headline": "New NFO! Nuvama MF launches Numa SIF with Equity Long-Short Fund\u2014Offer period, minimum investment amount, other details",
-      "sector": "General",
-      "source": "Livemint"
-    },
-    {
-      "headline": "\u2018No more wafers\u2019: TSMC CEO's joking remark flags AI chip supply crunch as company adds $100 billion to US investments",
-      "sector": "General",
-      "source": "Livemint"
-    },
-    {
-      "headline": "Carl Icahns firm hits record low after report bondholders hire advisers amid debt selloff",
-      "sector": "General",
-      "source": "Livemint"
     }
   ],
   "risks": [
+    {
+      "headline": "India drops 10% green hydrogen mandate for oil refineries over concerns of higher petrol & diesel prices",
+      "sector": "Oil & Gas",
+      "source": "Livemint"
+    },
+    {
+      "headline": "Repo rate hike: Where debt investors should put their money",
+      "sector": "General",
+      "source": "Livemint"
+    },
     {
       "headline": "SpiceJet posts \u20b9705 crore net loss in March quarter",
       "sector": "General",
@@ -80,14 +90,198 @@
       "headline": "Google surpasses Nvidia in market cap as Jensen Huang's company delayed an SEC quarterly filing over \u2018material weakness\u2019",
       "sector": "General",
       "source": "Livemint"
-    },
-    {
-      "headline": "IRDAI slaps \u20b93 cr penalty on Cholamandalam MS General Insurance",
-      "sector": "Insurance",
-      "source": "BusinessLine"
     }
   ],
   "news": [
+    {
+      "headline": "Gen Z-focused investment platform Trackk raises $8 million, led by Z47",
+      "source": "BusinessLine",
+      "published": "2026-12-06T12:57:03Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "PNB ordered to refund \u20b974.5 lakh with interest if it fails to hand over auctioned property to successful bidder\u2014Details",
+      "source": "Livemint",
+      "published": "2026-12-06T12:44:39Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Southern Railway splits \u20b9757-crore Tambaram\u2013Chengalpattu fourth line project over land acquisition hurdles",
+      "source": "BusinessLine",
+      "published": "2026-12-06T12:42:43Z",
+      "sector": "Railways",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Energy Edits Newsletter for December 6, 2026",
+      "source": "BusinessLine",
+      "published": "2026-12-06T12:27:09Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "India drops 10% green hydrogen mandate for oil refineries over concerns of higher petrol & diesel prices",
+      "source": "Livemint",
+      "published": "2026-12-06T11:53:36Z",
+      "sector": "Oil & Gas",
+      "sentiment": "Negative"
+    },
+    {
+      "headline": "Nikhil Kamath's Goa startup city plan stalled after an 18-month land hunt. Can GIFT City help India build its own Dubai?",
+      "source": "Livemint",
+      "published": "2026-12-06T11:34:30Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "PM Modi arrives in Madurai, likely to shower flowers on pillar where Karthigai Deepam was lit",
+      "source": "BusinessLine",
+      "published": "2026-12-06T11:17:16Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Tata Sons prepares for IPO by August 2027, but Tata Trusts dispute could delay India's potential stock market listing",
+      "source": "Livemint",
+      "published": "2026-12-06T10:52:49Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Repo rate hike: Where debt investors should put their money",
+      "source": "Livemint",
+      "published": "2026-12-06T10:40:48Z",
+      "sector": "General",
+      "sentiment": "Negative"
+    },
+    {
+      "headline": "Nvidia made Jensen Huang a billionaire, but co-founder Curtis Priem missed a $450 billion fortune: Here's what happened",
+      "source": "Livemint",
+      "published": "2026-12-06T10:32:07Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Gen Z feels poor despite being richer than any generation before it at the same age\u2014for very real reasons",
+      "source": "Livemint",
+      "published": "2026-12-06T10:00:54Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Top Business & Market Headlines Today \u2014 BL Morning Report, December 07, 2026",
+      "source": "BusinessLine",
+      "published": "2026-12-06T09:57:10Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "New NFO: HDFC Mutual Fund launches H-SIF Equity Ex-Top 100 Long-Short Fund; know offer period, minimum investment amount",
+      "source": "Livemint",
+      "published": "2026-12-06T09:40:34Z",
+      "sector": "Banking",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Rupee recovery: Why India's exchange rate troubles are more than just a short-term balance-of-payments problem",
+      "source": "Livemint",
+      "published": "2026-12-06T09:30:53Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Invest Telagnana Global Summit 2026: Govt to unveil 13 policies, 51 industrial parks",
+      "source": "BusinessLine",
+      "published": "2026-12-06T09:15:31Z",
+      "sector": "Insurance",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "How fear is gripping crypto world as $1.2 bn worth of Bitcoins move from old, \u2018sleepy wallets\u2019 to new ones\u2014What happened",
+      "source": "Livemint",
+      "published": "2026-12-06T09:12:00Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Stay your course",
+      "source": "BusinessLine",
+      "published": "2026-12-06T09:11:13Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Got first salary? What to prioritise financially",
+      "source": "BusinessLine",
+      "published": "2026-12-06T09:06:41Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "US rate hike fear hits gold, silver prices",
+      "source": "BusinessLine",
+      "published": "2026-12-06T09:06:27Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "State-level curbs on non-subsidised fertilizers limit farmers\u2019 choices: FAI",
+      "source": "BusinessLine",
+      "published": "2026-12-06T08:47:23Z",
+      "sector": "Auto",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Switch Mobility plans \u20b9500 crore product push, eyes multi-city e-bus deployment, exports",
+      "source": "BusinessLine",
+      "published": "2026-12-06T08:35:08Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "FPIs invest \u20b912,733 crore in Indian equities in first four days of December",
+      "source": "BusinessLine",
+      "published": "2026-12-06T08:19:31Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Income Tax: Delhi HC quashes reassessment notice over invalid Section 151 approval; Know why the right authority matters",
+      "source": "Livemint",
+      "published": "2026-12-06T08:12:28Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "IOC plans India's first green ammonia plant by an oil company, approves \u20b916,649-cr projects",
+      "source": "BusinessLine",
+      "published": "2026-12-06T08:03:28Z",
+      "sector": "Oil & Gas",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Gold adulteration concerns: BIS moves to add Rhenium, Tungsten to list of banned alloys in gold jewellery manufacturing",
+      "source": "Livemint",
+      "published": "2026-12-06T07:44:03Z",
+      "sector": "Capital Goods",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Adani Ports acquires Karanja Terminal for \u20b9682 crore; plans \u20b92,000-crore investment over next decade | What we know",
+      "source": "Livemint",
+      "published": "2026-12-06T07:38:14Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Rajesh Shukla: How much room do India\u2019s urban consumers have to keep spending?",
+      "source": "Livemint",
+      "published": "2026-12-06T07:30:52Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
     {
       "headline": "Microdramas draw big studios, but bigger budgets aren't the answer",
       "source": "Livemint",
@@ -246,195 +440,6 @@
       "headline": "F&O Tracker:\u00a0Bulls retain their advantage",
       "source": "BusinessLine",
       "published": "2026-12-05T16:11:10Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Mastering Derivatives: Volatility explosion, yet rangebound movement?",
-      "source": "BusinessLine",
-      "published": "2026-12-05T16:10:27Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Bank of India Flexi Cap Fund: Making the most of flexibility",
-      "source": "BusinessLine",
-      "published": "2026-12-05T16:07:31Z",
-      "sector": "Banking",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "India has been a great story for the last few years: Coca-Cola Global CFO",
-      "source": "BusinessLine",
-      "published": "2026-12-05T16:00:55Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Tata Sons row: Nirmala Sitharaman urges Parsi elders to help resolve dispute, says prolonged feud could hurt brand",
-      "source": "Livemint",
-      "published": "2026-12-05T15:29:36Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "FM to nudge industry on salary hikes; says fiscal deficit target will be met",
-      "source": "BusinessLine",
-      "published": "2026-12-05T14:26:17Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Warren Buffett\u2019s wealth creation lessons for Indian investors: Why patience, discipline and compounding matter",
-      "source": "Livemint",
-      "published": "2026-12-05T14:18:55Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Post Office Monthly Income Scheme 2026: How can you earn \u20b95,550 a month? Check rate, limits, tax",
-      "source": "Livemint",
-      "published": "2026-12-05T13:42:19Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "IOC approves four projects worth \u20b916,659 crore",
-      "source": "BusinessLine",
-      "published": "2026-12-05T13:35:34Z",
-      "sector": "Oil & Gas",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Private investment picking up; 2026-27 to see positive growth despite RBI hike, says FM",
-      "source": "BusinessLine",
-      "published": "2026-12-05T13:32:11Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "LinkedIn, Cisco plan 252 layoffs in California: Which offices will be affected and when? What do WARN filings reveal?",
-      "source": "Livemint",
-      "published": "2026-12-05T13:00:07Z",
-      "sector": "Auto",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Govt considering industry demands on capital gains tax, STT: FM Sitharaman",
-      "source": "BusinessLine",
-      "published": "2026-12-05T12:41:15Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Cochin Shipyard to invest \u20b914.47 crore in three Keralam deep-tech start-ups",
-      "source": "BusinessLine",
-      "published": "2026-12-05T11:50:09Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Nifty and Nifty Bank Prediction for the week 07 Dec\u201926 to 11 Dec\u201926 by BL GURU",
-      "source": "BusinessLine",
-      "published": "2026-12-05T11:08:02Z",
-      "sector": "Banking",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Know Income tax DTAA rules as CBDT extends new tax residency checks to pending assessments for AY 2026\u201327, earlier years",
-      "source": "Livemint",
-      "published": "2026-12-05T09:39:31Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Gold and silver allocation: How much should investors hold in precious metals? Experts explain the ideal portfolio mix",
-      "source": "Livemint",
-      "published": "2026-12-05T09:19:47Z",
-      "sector": "Metal",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "IndusInd General Insurance launches \u2018Wedding Insurance\u2019: From expenses to damages \u2014 Here\u2019s what risks it covers",
-      "source": "Livemint",
-      "published": "2026-12-05T09:16:13Z",
-      "sector": "Insurance",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Who is investor Mohnish Pabrai? Here\u2019s why he called his $650,100 Warren Buffett lunch the \u2018bargain of the century\u2019",
-      "source": "Livemint",
-      "published": "2026-12-05T09:08:31Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Five-judge SC bench to hear on Dec 8 pleas challenging 2023 law on CEC, EC appointments",
-      "source": "BusinessLine",
-      "published": "2026-12-05T08:33:38Z",
-      "sector": "Defence",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Axis Direct simplifies NRI demat and trading account opening: Here\u2019s how eligible NRIs, OCIs can complete process online",
-      "source": "Livemint",
-      "published": "2026-12-05T08:30:26Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "IAI\u2013DCX radar plant in Shoolagiri in Tamil Nadu to begin production in 2027",
-      "source": "BusinessLine",
-      "published": "2026-12-05T08:23:56Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "PM Kisan 25th Instalment 2027: When will farmers receive the next \u20b92,000 payment? Check the expected date and status",
-      "source": "Livemint",
-      "published": "2026-12-05T07:42:47Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "New NFO! Nuvama MF launches Numa SIF with Equity Long-Short Fund\u2014Offer period, minimum investment amount, other details",
-      "source": "Livemint",
-      "published": "2026-12-05T07:28:11Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Gold ETFs vs Sovereign Gold Bonds: Where should investors put their money amid gold price volatility? Experts weigh in",
-      "source": "Livemint",
-      "published": "2026-12-05T06:42:31Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "PM Modi to visit Canada on Dec 11-12: Canadian PM Carney",
-      "source": "BusinessLine",
-      "published": "2026-12-05T06:22:44Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "NAMTECH empanelled as institutional partner under PM-SETU for transforming ITIs",
-      "source": "BusinessLine",
-      "published": "2026-12-05T05:26:16Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Rajnath invites countries to forge resilient partnerships at Aero India, for peaceful world",
-      "source": "BusinessLine",
-      "published": "2026-12-05T05:13:25Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Scale AI layoffs: Meta-backed startup cuts dozens of jobs in frontier data team amid restructuring",
-      "source": "Livemint",
-      "published": "2026-12-05T04:47:33Z",
       "sector": "General",
       "sentiment": "Neutral"
     }
