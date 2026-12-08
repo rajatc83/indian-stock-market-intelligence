@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07 18:58 UTC",
+  "lastUpdated": "2026-12-08 00:56 UTC",
   "bullishSector": "Banking",
   "riskSector": "Auto",
   "emergingTheme": "Banking",
@@ -83,6 +83,41 @@
     }
   ],
   "news": [
+    {
+      "headline": "Tamil Nadu emerges as FMCG battleground for new and premium products",
+      "source": "Livemint",
+      "published": "2026-12-07T00:45:33Z",
+      "sector": "FMCG",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Delimitation push marks a political comeback for the BJP",
+      "source": "Livemint",
+      "published": "2026-12-07T00:30:27Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Tenneco, Gabriel India step up fight for a bigger share of suspension market",
+      "source": "Livemint",
+      "published": "2026-12-07T00:20:27Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Corporate loan rates may rise as banks pass on higher deposit costs after RBI's jumbo hike",
+      "source": "Livemint",
+      "published": "2026-12-07T00:05:46Z",
+      "sector": "Banking",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Thiel-Backed $2 Billion Startup Bets AI Collars Can Rule Cattle",
+      "source": "Livemint",
+      "published": "2026-12-06T19:45:07Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
     {
       "headline": "Diving in at the deeptech end",
       "source": "BusinessLine",
@@ -396,41 +431,6 @@
       "source": "BusinessLine",
       "published": "2026-12-06T08:03:28Z",
       "sector": "Oil & Gas",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Gold adulteration concerns: BIS moves to add Rhenium, Tungsten to list of banned alloys in gold jewellery manufacturing",
-      "source": "Livemint",
-      "published": "2026-12-06T07:44:03Z",
-      "sector": "Capital Goods",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Adani Ports acquires Karanja Terminal for \u20b9682 crore; plans \u20b92,000-crore investment over next decade | What we know",
-      "source": "Livemint",
-      "published": "2026-12-06T07:38:14Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Rajesh Shukla: How much room do India\u2019s urban consumers have to keep spending?",
-      "source": "Livemint",
-      "published": "2026-12-06T07:30:52Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Microdramas draw big studios, but bigger budgets aren't the answer",
-      "source": "Livemint",
-      "published": "2026-12-06T06:52:08Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Maharashtra govt launches \u2018Devyaan\u2019 service: 340 km water taxi network with 44 routes across 27 locations | Details",
-      "source": "Livemint",
-      "published": "2026-12-06T06:25:23Z",
-      "sector": "Auto",
       "sentiment": "Neutral"
     }
   ]
