@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08 18:51 UTC",
+  "lastUpdated": "2026-12-09 01:03 UTC",
   "bullishSector": "Banking",
   "riskSector": "Insurance",
   "emergingTheme": "Banking",
@@ -83,6 +83,34 @@
     }
   ],
   "news": [
+    {
+      "headline": "Savings accrued due to low bid prices make MHI weigh new tender for 1,000 more e-buses under PM E-Drive scheme",
+      "source": "Livemint",
+      "published": "2026-12-08T01:00:16Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Scripbox engages IIFL, Nuvama to raise \u20b9700-800 crore via IPO",
+      "source": "Livemint",
+      "published": "2026-12-08T00:30:57Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Mela Ventures hits \u20b9440 crore first close for Fund II",
+      "source": "Livemint",
+      "published": "2026-12-08T00:30:54Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "New rules for tax treaty benefits: Foreign investors must submit TRC, disclose ownership; experts explain compliance",
+      "source": "Livemint",
+      "published": "2026-12-07T19:14:18Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
     {
       "headline": "EQB Targets a Million New Customers After PC Financial Takeover",
       "source": "Livemint",
@@ -403,34 +431,6 @@
       "source": "BusinessLine",
       "published": "2026-12-07T13:13:16Z",
       "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Gold ETFs vs Gold Mutual Funds: Which investment option should investors choose?",
-      "source": "Livemint",
-      "published": "2026-12-07T13:04:59Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Individual NRIs, overseas citizens can now invest in more categories of debt instruments",
-      "source": "BusinessLine",
-      "published": "2026-12-07T12:51:45Z",
-      "sector": "General",
-      "sentiment": "Negative"
-    },
-    {
-      "headline": "APL Apollo eyes 15.5 mt capacity with just \u20b91,500 cr investment",
-      "source": "BusinessLine",
-      "published": "2026-12-07T12:42:16Z",
-      "sector": "Healthcare",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Tata Sons IPO: Tata Steel, Tata Motors, Tata Power: Report reveals which companies could cash in on listing",
-      "source": "Livemint",
-      "published": "2026-12-07T12:38:13Z",
-      "sector": "Auto",
       "sentiment": "Neutral"
     }
   ]
