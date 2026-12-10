@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09 18:53 UTC",
+  "lastUpdated": "2026-12-10 01:19 UTC",
   "bullishSector": "Banking",
   "riskSector": "Banking",
   "emergingTheme": "Banking",
@@ -88,6 +88,41 @@
     }
   ],
   "news": [
+    {
+      "headline": "Sensex today | Stock Market Live Updates: Stock to buy today: Bharat Electronics\u00a0(\u20b9409)",
+      "source": "BusinessLine",
+      "published": "2026-12-09T01:05:34Z",
+      "sector": "Defence",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "JSW seeks up to $300 million for electric fleet business",
+      "source": "Livemint",
+      "published": "2026-12-09T00:31:01Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Telecom reform leaves a pile of pending licence proposals",
+      "source": "Livemint",
+      "published": "2026-12-09T00:00:40Z",
+      "sector": "Insurance",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Richemont is reviewing its involvement in\u00a0De Beers acquisition, source says",
+      "source": "Livemint",
+      "published": "2026-12-08T21:00:38Z",
+      "sector": "Auto",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Adani Enterprises NCD issue: Earn up to 9.25% interest, but should you invest?",
+      "source": "BusinessLine",
+      "published": "2026-12-08T20:14:36Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
     {
       "headline": "What is Relsym Solutions? IIT Bombay professor\u2019s startup to develop technology that can predict chip ageing",
       "source": "Livemint",
@@ -402,41 +437,6 @@
       "published": "2026-12-08T12:32:51Z",
       "sector": "General",
       "sentiment": "Neutral"
-    },
-    {
-      "headline": "SAHI launches free AI assistant Kyro for traders in ten Indian languages",
-      "source": "BusinessLine",
-      "published": "2026-12-08T12:31:45Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "India\u2019s GCCs to grow annual export value to about $255b by FY31: BCG Report",
-      "source": "BusinessLine",
-      "published": "2026-12-08T12:20:58Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Navi raises $100 million in Series B led by Elevation, Prosus",
-      "source": "BusinessLine",
-      "published": "2026-12-08T12:01:59Z",
-      "sector": "Auto",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "India-US ties experienced a period of strain since 2025: MEA to parliamentary panel",
-      "source": "BusinessLine",
-      "published": "2026-12-08T12:00:44Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Gold price drop in 2026: Prices fall 31% from January peak in India; should investors buy now or wait for a recovery?",
-      "source": "Livemint",
-      "published": "2026-12-08T11:46:23Z",
-      "sector": "General",
-      "sentiment": "Negative"
     }
   ]
 }
