@@ -1,9 +1,14 @@
 {
-  "lastUpdated": "2026-12-10 19:09 UTC",
+  "lastUpdated": "2026-12-11 01:13 UTC",
   "bullishSector": "Insurance",
   "riskSector": "Banking",
   "emergingTheme": "Insurance",
   "opportunities": [
+    {
+      "headline": "NFO alert: Abakkus Mutual Fund launches open-ended dynamic asset allocation fund \u2013 Check closing date, min investment",
+      "sector": "General",
+      "source": "Livemint"
+    },
     {
       "headline": "Sachin Tendulkar to increase investment in JetSynthesys to $5 million, takes on corporate brand ambassador role",
       "sector": "General",
@@ -48,11 +53,6 @@
       "headline": "Tata Sons to tell RBI it will list within six months of shareholder approval, sources say",
       "sector": "General",
       "source": "BusinessLine"
-    },
-    {
-      "headline": "Tablespace gets Sebi approval for IPO, plans \u20b9800 crore via fresh issue",
-      "sector": "General",
-      "source": "Business Standard"
     }
   ],
   "risks": [
@@ -83,6 +83,20 @@
     }
   ],
   "news": [
+    {
+      "headline": "US Federal Reserve raises rates by 25 bps, sees multiple hikes in 2027",
+      "source": "Business Standard",
+      "published": "2026-12-09T19:34:50Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "NFO alert: Abakkus Mutual Fund launches open-ended dynamic asset allocation fund \u2013 Check closing date, min investment",
+      "source": "Livemint",
+      "published": "2026-12-09T19:17:15Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
     {
       "headline": "Market radar - October 20, 2026 to November 20, 2026",
       "source": "Business Standard",
@@ -418,20 +432,6 @@
       "published": "2026-12-09T13:25:25Z",
       "sector": "Insurance",
       "sentiment": "Neutral"
-    },
-    {
-      "headline": "MEIL to invest \u20b910,000 crore in Telangana EV hub, create over 10,000 jobs",
-      "source": "Business Standard",
-      "published": "2026-12-09T13:23:46Z",
-      "sector": "Auto",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Tata Sons to tell RBI it plans to list shares within six months of approval",
-      "source": "Business Standard",
-      "published": "2026-12-09T13:16:34Z",
-      "sector": "General",
-      "sentiment": "Positive"
     }
   ]
 }
