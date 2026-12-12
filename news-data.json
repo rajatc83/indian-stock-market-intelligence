@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11 19:05 UTC",
+  "lastUpdated": "2026-12-12 01:13 UTC",
   "bullishSector": "Defence",
   "riskSector": "Under Analysis",
   "emergingTheme": "Defence",
@@ -73,6 +73,27 @@
     }
   ],
   "news": [
+    {
+      "headline": "Sensex today | Stock Market Live Updates: Stock to buy today: Poonawalla Fincorp\u00a0(\u20b9502.15)",
+      "source": "BusinessLine",
+      "published": "2026-12-11T01:09:48Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Bira eyes a quiet revival, minus the froth",
+      "source": "Livemint",
+      "published": "2026-12-11T00:30:59Z",
+      "sector": "Auto",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Reading, regrets, and contrarian bets: Market voices take on the rapid-fire",
+      "source": "Livemint",
+      "published": "2026-12-11T00:30:42Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
     {
       "headline": "Senator Blumenthal questions Hertzs use of AI",
       "source": "Livemint",
@@ -399,27 +420,6 @@
       "headline": "CGHS eligibility rules clarified: Can central govt employees living outside notified areas avoid mandatory enrolment?",
       "source": "Livemint",
       "published": "2026-12-10T14:54:35Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Intermediaries can now flag online child sexual abuse material through Sahyog portal, Centre tells SC",
-      "source": "BusinessLine",
-      "published": "2026-12-10T14:53:38Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Easing competition in quick commerce may boost Blinkit's profit margins",
-      "source": "Business Standard",
-      "published": "2026-12-10T14:49:23Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "SpiceJet\u2019s troubles deepen as BSE suspends share trading, flight restart remains uncertain",
-      "source": "BusinessLine",
-      "published": "2026-12-10T14:45:26Z",
       "sector": "General",
       "sentiment": "Neutral"
     }
