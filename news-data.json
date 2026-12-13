@@ -1,9 +1,19 @@
 {
-  "lastUpdated": "2026-12-12 18:56 UTC",
+  "lastUpdated": "2026-12-13 01:24 UTC",
   "bullishSector": "Defence",
   "riskSector": "Under Analysis",
   "emergingTheme": "Defence",
   "opportunities": [
+    {
+      "headline": "SAT order gives Jane Street fresh ammunition to challenge Sebi\u2019s manipulation case",
+      "sector": "Defence",
+      "source": "Livemint"
+    },
+    {
+      "headline": "S&P 500 bounces as tech drop spurs gains elsewhere",
+      "sector": "General",
+      "source": "Moneycontrol"
+    },
     {
       "headline": "India, Canada sign series of agreements ahead of Modi's visit",
       "sector": "General",
@@ -43,16 +53,6 @@
       "headline": "Strong AC demand, easing input costs to drive volume gains for Blue Star",
       "sector": "General",
       "source": "Business Standard"
-    },
-    {
-      "headline": "Bertelsmann India Investments looks to deepen bets on deep-tech startups",
-      "sector": "General",
-      "source": "Business Standard"
-    },
-    {
-      "headline": "NABARD, AIIB sign $200 million loan agreement for climate mitigation",
-      "sector": "General",
-      "source": "BusinessLine"
     }
   ],
   "risks": [
@@ -83,6 +83,27 @@
     }
   ],
   "news": [
+    {
+      "headline": "Gold, silver prices today, 12 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
+      "source": "Livemint",
+      "published": "2026-12-12T01:19:35Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "SAT order gives Jane Street fresh ammunition to challenge Sebi\u2019s manipulation case",
+      "source": "Livemint",
+      "published": "2026-12-12T00:00:57Z",
+      "sector": "Defence",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "S&P 500 bounces as tech drop spurs gains elsewhere",
+      "source": "Moneycontrol",
+      "published": "2026-12-11T20:19:17Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
     {
       "headline": "Vail Resorts Battles a Hedge Fund and Disgruntled Skiing Fans",
       "source": "Livemint",
@@ -410,27 +431,6 @@
       "source": "BusinessLine",
       "published": "2026-12-11T13:59:46Z",
       "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Pakistan, US hold bilateral talks after decade, focus on trade, security",
-      "source": "Business Standard",
-      "published": "2026-12-11T13:58:11Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Broker\u2019s call: Meesho (Buy)",
-      "source": "BusinessLine",
-      "published": "2026-12-11T13:49:49Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "India, Czech Republic elevate ties, aim to double trade by 2030 with FTA",
-      "source": "Business Standard",
-      "published": "2026-12-11T13:42:40Z",
-      "sector": "Insurance",
       "sentiment": "Neutral"
     }
   ]
