@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13 18:58 UTC",
+  "lastUpdated": "2026-12-14 01:16 UTC",
   "bullishSector": "Banking",
   "riskSector": "Under Analysis",
   "emergingTheme": "Banking",
@@ -73,6 +73,13 @@
     }
   ],
   "news": [
+    {
+      "headline": "Divi\u2019s Labs, Laurus Labs, Anthem Biosciences, Gland Pharma and Sai Life Sciences: CDMO sector in spotlight",
+      "source": "BusinessLine",
+      "published": "2026-12-12T19:09:06Z",
+      "sector": "Pharma",
+      "sentiment": "Neutral"
+    },
     {
       "headline": "Gold\u2019s structural bull run is intact, sans an unlikely \u2018Fed Shock\u2019",
       "source": "BusinessLine",
@@ -415,13 +422,6 @@
       "published": "2026-12-12T08:42:51Z",
       "sector": "NBFC",
       "sentiment": "Neutral"
-    },
-    {
-      "headline": "\u2018Retirees can\u2019t be treated as spent force\u2019: Supreme Court orders banks to revise pension per RBI staff formula\u2014Details",
-      "source": "Livemint",
-      "published": "2026-12-12T08:41:44Z",
-      "sector": "Banking",
-      "sentiment": "Positive"
     }
   ]
 }
