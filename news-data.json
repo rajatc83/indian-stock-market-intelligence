@@ -1,9 +1,14 @@
 {
-  "lastUpdated": "2026-12-14 19:14 UTC",
+  "lastUpdated": "2026-12-15 01:17 UTC",
   "bullishSector": "Auto",
   "riskSector": "Auto",
   "emergingTheme": "Auto",
   "opportunities": [
+    {
+      "headline": "Premji Invest gears up for next growth phase under new CEO",
+      "sector": "General",
+      "source": "Livemint"
+    },
     {
       "headline": "Cupid converts 84 lakh Baazar Style warrants, investment value rises to \u20b9520 crore",
       "sector": "General",
@@ -48,11 +53,6 @@
       "headline": "Gold faces its worst annual performance since 2013 as Bitcoin crashes 45%: What does this mean for your investments?",
       "sector": "General",
       "source": "Livemint"
-    },
-    {
-      "headline": "Tata\u2019s Iveco lands 280-truck fleet order from Bulgaria\u2019s PIMK",
-      "sector": "General",
-      "source": "BusinessLine"
     }
   ],
   "risks": [
@@ -83,6 +83,55 @@
     }
   ],
   "news": [
+    {
+      "headline": "Sensex today | Stock Market Live Updates: Stock to buy today: ITC\u00a0(\u20b9305)",
+      "source": "BusinessLine",
+      "published": "2026-12-14T01:09:38Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Modi meets German Chancellor Merz as India and Germany mark 75 years of diplomatic ties",
+      "source": "BusinessLine",
+      "published": "2026-12-14T00:40:50Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "AI's easy value has been captured: Premji Invest CEO Ravi Kiran Vadapally",
+      "source": "Business Standard",
+      "published": "2026-12-14T00:35:26Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Honda amasses decade-high $432 million cash war chest ahead of India offensive",
+      "source": "Livemint",
+      "published": "2026-12-14T00:30:28Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Premji Invest gears up for next growth phase under new CEO",
+      "source": "Livemint",
+      "published": "2026-12-14T00:30:25Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "India's startup lift-off hinges on scaling R&D spending to $100 billion",
+      "source": "Livemint",
+      "published": "2026-12-14T00:30:02Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "IndiGo says systems 'up and running' after Azure issues trigger outage; 200 flights cancelled - CNBC TV18",
+      "source": "CNBCTV18",
+      "published": "2026-12-13T23:42:49Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
     {
       "headline": "Cupid converts 84 lakh Baazar Style warrants, investment value rises to \u20b9520 crore",
       "source": "Livemint",
@@ -382,55 +431,6 @@
       "source": "Livemint",
       "published": "2026-12-13T11:28:55Z",
       "sector": "Banking",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "ARCs\u2019 recovery from Security Receipts outpaced issuances by a huge quantum in H1FY27",
-      "source": "BusinessLine",
-      "published": "2026-12-13T11:24:58Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Keep learning, transform every 2-3 years: AWS's VP Agentic AI to young engineers",
-      "source": "BusinessLine",
-      "published": "2026-12-13T11:13:55Z",
-      "sector": "Auto",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "RBI's rupee measures dominate Malhotra's 2-year governorship",
-      "source": "BusinessLine",
-      "published": "2026-12-13T11:09:26Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Disney wants Jimmy Kimmel back on ABC but plans to cut his show's $100 million budget by 20%: Here's why",
-      "source": "Livemint",
-      "published": "2026-12-13T11:02:32Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Tata\u2019s Iveco lands 280-truck fleet order from Bulgaria\u2019s PIMK",
-      "source": "BusinessLine",
-      "published": "2026-12-13T10:48:27Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "RBI's rupee measures dominate Sanjay Malhotra's 2-year governorship",
-      "source": "Business Standard",
-      "published": "2026-12-13T10:46:30Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Planning early retirement with two children? Here\u2019s how much FIRE corpus you need in a Tier-1 vs a Tier-3 city in India",
-      "source": "Livemint",
-      "published": "2026-12-13T10:44:59Z",
-      "sector": "General",
       "sentiment": "Neutral"
     }
   ]
