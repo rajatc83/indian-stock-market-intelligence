@@ -1,9 +1,24 @@
 {
-  "lastUpdated": "2026-12-15 19:09 UTC",
+  "lastUpdated": "2026-12-16 00:57 UTC",
   "bullishSector": "Auto",
   "riskSector": "Auto",
   "emergingTheme": "Auto",
   "opportunities": [
+    {
+      "headline": "Why raising Reit, InvIT cap may not spur more insurer investment",
+      "sector": "General",
+      "source": "Livemint"
+    },
+    {
+      "headline": "India-US trade deal is done, says Piyush Goyal",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "Donald Trump says US, India will sign trade deal at G20 Summit",
+      "sector": "General",
+      "source": "Business Standard"
+    },
     {
       "headline": "Why court ordered refund, \u20b946,984 payment after man buys sofa in Flipkart Big Billion Sale - Know what happened?",
       "sector": "General",
@@ -38,24 +53,14 @@
       "headline": "Macquarie reverses ESOP stance: What counted against Paytm in 2022 now being excluded for PhonePe",
       "sector": "Auto",
       "source": "BusinessLine"
-    },
-    {
-      "headline": "Skillmatics raises \u20b9600 crore investment led by Premji Invest",
-      "sector": "General",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "India's trade push: major deals sealed under Modi",
-      "sector": "General",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "Goldman Sachs sees upside in Paytm's valuation on strong earnings growth",
-      "sector": "General",
-      "source": "Business Standard"
     }
   ],
   "risks": [
+    {
+      "headline": "A small win and a big loss for two-wheeler makers in Centre's new safety push",
+      "sector": "General",
+      "source": "Livemint"
+    },
     {
       "headline": "States flag MMDR revenue loss, seek easier Sasci funding at Budget meet",
       "sector": "Auto",
@@ -83,6 +88,48 @@
     }
   ],
   "news": [
+    {
+      "headline": "Dessert brand Creme Castle raises $5 million to expand beyond north India",
+      "source": "Business Standard",
+      "published": "2026-12-15T00:35:09Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Why raising Reit, InvIT cap may not spur more insurer investment",
+      "source": "Livemint",
+      "published": "2026-12-15T00:30:53Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "India-US trade pact: A timeline of negotiations, tariff hikes and the final breakthrough",
+      "source": "BusinessLine",
+      "published": "2026-12-15T00:10:28Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "A small win and a big loss for two-wheeler makers in Centre's new safety push",
+      "source": "Livemint",
+      "published": "2026-12-15T00:00:12Z",
+      "sector": "General",
+      "sentiment": "Negative"
+    },
+    {
+      "headline": "India-US trade deal is done, says Piyush Goyal",
+      "source": "BusinessLine",
+      "published": "2026-12-14T23:00:43Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Donald Trump says US, India will sign trade deal at G20 Summit",
+      "source": "Business Standard",
+      "published": "2026-12-14T20:40:26Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
     {
       "headline": "Why court ordered refund, \u20b946,984 payment after man buys sofa in Flipkart Big Billion Sale - Know what happened?",
       "source": "Livemint",
@@ -389,48 +436,6 @@
       "source": "BusinessLine",
       "published": "2026-12-14T13:38:04Z",
       "sector": "Pharma",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "UltraTech Cement to invest \u20b913,779 crore to expand capacity by 30 mtpa",
-      "source": "Business Standard",
-      "published": "2026-12-14T13:37:24Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Broker\u2019s Call: Bharat Electronics (Buy)",
-      "source": "BusinessLine",
-      "published": "2026-12-14T13:33:58Z",
-      "sector": "Defence",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Bajaj Finance invests $1 mn in Vaani AI to scale multilingual voice tech",
-      "source": "Business Standard",
-      "published": "2026-12-14T13:32:44Z",
-      "sector": "NBFC",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "SC pulls up Tamil Nadu pollution board, orders closure of tanneries polluting Palar river",
-      "source": "BusinessLine",
-      "published": "2026-12-14T13:22:29Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "SC notice to Centre, Census Commissioner on caste menu for Census 2027",
-      "source": "BusinessLine",
-      "published": "2026-12-14T13:19:44Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "SS Innovations to invest \u20b91,000 crore in surgical robotics facility in UP",
-      "source": "Business Standard",
-      "published": "2026-12-14T13:17:16Z",
-      "sector": "General",
       "sentiment": "Neutral"
     }
   ]
