@@ -1,9 +1,29 @@
 {
-  "lastUpdated": "2026-12-16 18:32 UTC",
-  "bullishSector": "Banking",
-  "riskSector": "Banking",
-  "emergingTheme": "Banking",
+  "lastUpdated": "2026-12-17 00:41 UTC",
+  "bullishSector": "IT",
+  "riskSector": "Infrastructure",
+  "emergingTheme": "IT",
   "opportunities": [
+    {
+      "headline": "GrowthCap Ventures launches \u20b91,000 crore fund for deep tech, AI, fintech",
+      "sector": "General",
+      "source": "Business Standard"
+    },
+    {
+      "headline": "Blackstone\u2019s Mphasis stake sale comes amid a period of slower growth",
+      "sector": "General",
+      "source": "Livemint"
+    },
+    {
+      "headline": "Tesla wins EU approval for self-driving software in 27 countries",
+      "sector": "IT",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "G20 adopts Doral Declaration, takes firm stand against food weaponisation and forced labour",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
     {
       "headline": "Cognizant's large Rabobank deal comes with a twist",
       "sector": "Banking",
@@ -33,29 +53,14 @@
       "headline": "Tata MF bets on GIFT City, SIFs, passives to drive next phase of growth",
       "sector": "General",
       "source": "BusinessLine"
-    },
-    {
-      "headline": "Delhi HC asks Airtel to preserve call records of Sunjay Kapur, Priya Kapur in will dispute",
-      "sector": "Telecom",
-      "source": "Livemint"
-    },
-    {
-      "headline": "TVS Srichakra to invest \u20b981 crore in Madurai plant capacity expansion",
-      "sector": "General",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "Bengaluru woman wins \u20b91.12 lakh FD dues with 12% interest after society withholds money; what is the case?",
-      "sector": "General",
-      "source": "Livemint"
-    },
-    {
-      "headline": "Rupee settles at 92/$, highest since March 10, on India-US interim deal",
-      "sector": "General",
-      "source": "Business Standard"
     }
   ],
   "risks": [
+    {
+      "headline": "Stonebridge Targets C$1 Billion for Infrastructure Debt Fund",
+      "sector": "Infrastructure",
+      "source": "Livemint"
+    },
     {
       "headline": "How R&D spend of India Inc is falling short",
       "sector": "General",
@@ -70,14 +75,72 @@
       "headline": "SC declines MSA Global's plea for early hearing in arbitration dispute",
       "sector": "General",
       "source": "Business Standard"
-    },
-    {
-      "headline": "Family offices' appetite for debt fades across generations: Deutsche Bank",
-      "sector": "Banking",
-      "source": "Business Standard"
     }
   ],
   "news": [
+    {
+      "headline": "Centre weighs 40% import duty on electric trucks as Chinese rivals gain ground",
+      "source": "Livemint",
+      "published": "2026-12-16T00:39:35Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "GrowthCap Ventures launches \u20b91,000 crore fund for deep tech, AI, fintech",
+      "source": "Business Standard",
+      "published": "2026-12-16T00:35:39Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Blackstone\u2019s Mphasis stake sale comes amid a period of slower growth",
+      "source": "Livemint",
+      "published": "2026-12-16T00:30:20Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Ananya Birla-led Svatantra Microfin raises \u20b9631 crore from anchor investors ahead of IPO",
+      "source": "BusinessLine",
+      "published": "2026-12-15T23:57:39Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Tesla wins EU approval for self-driving software in 27 countries",
+      "source": "BusinessLine",
+      "published": "2026-12-15T23:53:32Z",
+      "sector": "IT",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "India, Australia, Canada join hands to deepen AI and semiconductor cooperation",
+      "source": "BusinessLine",
+      "published": "2026-12-15T23:27:45Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "G20 adopts Doral Declaration, takes firm stand against food weaponisation and forced labour",
+      "source": "BusinessLine",
+      "published": "2026-12-15T23:22:17Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "'Typing error' stalls production, sales at India's biggest power bank maker",
+      "source": "Business Standard",
+      "published": "2026-12-15T19:10:14Z",
+      "sector": "Banking",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Stonebridge Targets C$1 Billion for Infrastructure Debt Fund",
+      "source": "Livemint",
+      "published": "2026-12-15T18:36:51Z",
+      "sector": "Infrastructure",
+      "sentiment": "Negative"
+    },
     {
       "headline": "Principal Financial restores systems after nearly two-week cyber disruption",
       "source": "Livemint",
@@ -362,69 +425,6 @@
       "headline": "Corporate bond issuances set to surge in Q4 as firms seek cheaper funds",
       "source": "Business Standard",
       "published": "2026-12-15T13:44:08Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Maruti Suzuki announces fifth car price hike since May amid rising costs",
-      "source": "Business Standard",
-      "published": "2026-12-15T13:37:26Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Zee Entertainment to buy 51% stake in White Fox Labs for \u20b927 crore",
-      "source": "BusinessLine",
-      "published": "2026-12-15T13:32:49Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Bengaluru woman wins \u20b91.12 lakh FD dues with 12% interest after society withholds money; what is the case?",
-      "source": "Livemint",
-      "published": "2026-12-15T13:31:07Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "India\u2019s defence sector: From import dependence to emerging global export power",
-      "source": "BusinessLine",
-      "published": "2026-12-15T13:22:51Z",
-      "sector": "Defence",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Rupee settles at 92/$, highest since March 10, on India-US interim deal",
-      "source": "Business Standard",
-      "published": "2026-12-15T13:04:41Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Securities Appellate Tribunal rejects SpiceJet\u2019s plea to lift stock trading suspension",
-      "source": "BusinessLine",
-      "published": "2026-12-15T13:01:31Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "IPL 2027 auction: Scarcity of specialists to drive bidding wars on Dec 16",
-      "source": "Business Standard",
-      "published": "2026-12-15T12:25:41Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "From Innovation to Business Growth: How Pharmaceutical Companies Invest, Scale and Deliver",
-      "source": "Business Standard",
-      "published": "2026-12-15T12:18:38Z",
-      "sector": "Pharma",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Sebi eases executive pay disclosure norms for asset management companies",
-      "source": "Business Standard",
-      "published": "2026-12-15T12:14:40Z",
       "sector": "General",
       "sentiment": "Neutral"
     }
