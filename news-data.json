@@ -1,9 +1,19 @@
 {
-  "lastUpdated": "2026-12-17 18:30 UTC",
+  "lastUpdated": "2026-12-18 00:39 UTC",
   "bullishSector": "Auto",
   "riskSector": "Defence",
   "emergingTheme": "Auto",
   "opportunities": [
+    {
+      "headline": "US Backs Fervo\u2019s Geothermal Expansion With $4.3 Billion Loan",
+      "sector": "General",
+      "source": "Livemint"
+    },
+    {
+      "headline": "Apple, Micron announce $8.5 billion deal to develop memory for 5G modems",
+      "sector": "Auto",
+      "source": "Business Standard"
+    },
     {
       "headline": "Apple, Micron join hands in $8.5 billion deal to make advanced memory chips in US amid Trump's manufacturing push",
       "sector": "Capital Goods",
@@ -43,16 +53,6 @@
       "headline": "India-EU FTA: Who gets what from the 'mother of all deals'?",
       "sector": "General",
       "source": "Business Standard"
-    },
-    {
-      "headline": "Trade diplomacy on overdrive: PM Modi wraps 2026 with major deals",
-      "sector": "General",
-      "source": "Business Standard"
-    },
-    {
-      "headline": "India, Belgium upgrade ties to Strategic Partnership during Modi visit",
-      "sector": "Defence",
-      "source": "Business Standard"
     }
   ],
   "risks": [
@@ -73,6 +73,55 @@
     }
   ],
   "news": [
+    {
+      "headline": "Centre to appoint legal, market advisers for longer terms for PSU stake sales, IPOs",
+      "source": "Livemint",
+      "published": "2026-12-17T00:30:24Z",
+      "sector": "PSU",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Google says it will let schools turn off its AI features following a $1B settlement",
+      "source": "Livemint",
+      "published": "2026-12-16T21:32:38Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Carlsberg India IPO: A better bet than United Breweries?",
+      "source": "BusinessLine",
+      "published": "2026-12-16T20:43:20Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "US Backs Fervo\u2019s Geothermal Expansion With $4.3 Billion Loan",
+      "source": "Livemint",
+      "published": "2026-12-16T19:41:39Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Kwality Wall's India to buy 63.7% stake in Go Zero at \u20b9600 crore valuation",
+      "source": "Business Standard",
+      "published": "2026-12-16T19:33:38Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Apple, Micron announce $8.5 billion deal to develop memory for 5G modems",
+      "source": "Business Standard",
+      "published": "2026-12-16T18:43:28Z",
+      "sector": "Auto",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "G20 leaders diverge from Trump as US, China discuss trade and chips",
+      "source": "Business Standard",
+      "published": "2026-12-16T18:32:35Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
     {
       "headline": "Apple, Micron join hands in $8.5 billion deal to make advanced memory chips in US amid Trump's manufacturing push",
       "source": "Livemint",
@@ -372,55 +421,6 @@
       "source": "BusinessLine",
       "published": "2026-12-16T14:53:02Z",
       "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Delhi circle rate hike unlikely to raise costs for most homebuyers: Experts",
-      "source": "Business Standard",
-      "published": "2026-12-16T14:47:50Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Delhi circle rate hike unlikely to raise costs for most homebuyers: Experts",
-      "source": "Business Standard",
-      "published": "2026-12-16T14:47:50Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Delhi circle rate hike unlikely to raise costs for most homebuyers: Experts",
-      "source": "Business Standard",
-      "published": "2026-12-16T14:47:18Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Delhi circle rate hike unlikely to raise costs for most homebuyers: Experts",
-      "source": "Business Standard",
-      "published": "2026-12-16T14:47:08Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Auto components may face another 10% US tariff",
-      "source": "BusinessLine",
-      "published": "2026-12-16T14:44:46Z",
-      "sector": "Auto",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Grant infrastructure status to dredgers: NITI Aayog",
-      "source": "BusinessLine",
-      "published": "2026-12-16T14:43:57Z",
-      "sector": "Infrastructure",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "IndusInd Bank's growth roadmap fuels earnings optimism, brokerage upgrades",
-      "source": "Business Standard",
-      "published": "2026-12-16T14:38:07Z",
-      "sector": "Banking",
       "sentiment": "Positive"
     }
   ]
