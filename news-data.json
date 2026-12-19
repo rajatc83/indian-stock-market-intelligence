@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18 18:34 UTC",
+  "lastUpdated": "2026-12-19 00:38 UTC",
   "bullishSector": "NBFC",
   "riskSector": "NBFC",
   "emergingTheme": "NBFC",
@@ -83,6 +83,34 @@
     }
   ],
   "news": [
+    {
+      "headline": "Trade Setup for December 18: Top 15 things to know before the opening bell",
+      "source": "Moneycontrol",
+      "published": "2026-12-18T00:38:20Z",
+      "sector": "Defence",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "BIS turns up the heat on powerbank makers, Ambrane loses licence",
+      "source": "Livemint",
+      "published": "2026-12-18T00:30:46Z",
+      "sector": "Banking",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "New York City moves to regulate Amazon deliveries as company threatens new fees",
+      "source": "Livemint",
+      "published": "2026-12-17T19:42:17Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Anjali Labtech secures Rs 330 cr from anchor investors; Rs 1,100-cr IPO opens on Dec 18",
+      "source": "BusinessLine",
+      "published": "2026-12-17T18:54:18Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
     {
       "headline": "We don't want data exclusivity: IPA Secretary General Sudarshan Jain",
       "source": "Business Standard",
@@ -403,34 +431,6 @@
       "source": "Business Standard",
       "published": "2026-12-17T14:09:19Z",
       "sector": "Banking",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Vedanta in talks with Odisha for fresh bauxite supplies at current rates",
-      "source": "Business Standard",
-      "published": "2026-12-17T14:05:55Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "CIABC says tariff concessions must be accompanied with safeguards for India\u2019s alcobev industry",
-      "source": "BusinessLine",
-      "published": "2026-12-17T14:02:06Z",
-      "sector": "Auto",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "We want to grow alongside GIFT City: Moody\u2019s Wendy Cheong",
-      "source": "BusinessLine",
-      "published": "2026-12-17T13:57:52Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Founder mode on: Sergey Brin steps up on AI as Hassabis steps aside, top talent exits in Google\u2019s $205bn spending year",
-      "source": "Livemint",
-      "published": "2026-12-17T13:55:03Z",
-      "sector": "General",
       "sentiment": "Neutral"
     }
   ]
