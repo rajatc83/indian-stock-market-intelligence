@@ -1,9 +1,24 @@
 {
-  "lastUpdated": "2026-12-20 12:34 UTC",
-  "bullishSector": "Infrastructure",
+  "lastUpdated": "2026-12-20 18:39 UTC",
+  "bullishSector": "Auto",
   "riskSector": "Auto",
-  "emergingTheme": "Infrastructure",
+  "emergingTheme": "Auto",
   "opportunities": [
+    {
+      "headline": "PC Jeweller plans \u20b9750 crore investment to launch lightweight gold, lab-grown diamond products and expand its stores",
+      "sector": "General",
+      "source": "Livemint"
+    },
+    {
+      "headline": "Inside Sachin Tendulkar\u2019s 3 major property investment worth \u20b9116 crore: Dorab Villa, Rustomjee Seasons and Lonavala land",
+      "sector": "General",
+      "source": "Livemint"
+    },
+    {
+      "headline": "Essar Ports wins bid to develop \u20b98,000 crore India's largest multi-modal logistics hub in Greater Noida",
+      "sector": "Auto",
+      "source": "Livemint"
+    },
     {
       "headline": "Dividend yield funds: Chasing growth over yield",
       "sector": "General",
@@ -38,24 +53,14 @@
       "headline": "APSEZ wins NCLT approval for \u20b985 crore Tuticorin Coal Terminal acquisition",
       "sector": "General",
       "source": "BusinessLine"
-    },
-    {
-      "headline": "Court orders FIR against Sonia Gandhi over name in voter list prematurely",
-      "sector": "General",
-      "source": "Business Standard"
-    },
-    {
-      "headline": "India trade wrap 2026: Record exports, rising imports, and tariff changes",
-      "sector": "General",
-      "source": "Business Standard"
-    },
-    {
-      "headline": "RBI approves Kotak Mahindra Bank's proposal to acquire up to 9.99% stake in IndusInd Bank \u2014 All about the deal",
-      "sector": "Banking",
-      "source": "Livemint"
     }
   ],
   "risks": [
+    {
+      "headline": "\u2018On paper I earn well\u2019: Debt, medical bills leave 27-year-old earning \u20b925 LPA with zero savings amid wedding, AI fears",
+      "sector": "General",
+      "source": "Livemint"
+    },
     {
       "headline": "Mutual funds: The rise and fall of investor favourites",
       "sector": "General",
@@ -78,6 +83,160 @@
     }
   ],
   "news": [
+    {
+      "headline": "PC Jeweller plans \u20b9750 crore investment to launch lightweight gold, lab-grown diamond products and expand its stores",
+      "source": "Livemint",
+      "published": "2026-12-19T17:34:53Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "UAE-based PAPITA.co in India: Doorstep delivery with prepaid customs duties for consumer electronics- What all it offers",
+      "source": "Livemint",
+      "published": "2026-12-19T17:33:57Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Inside POWERGRID\u2019s \u20b9440 crore data centre: Why the 14 MW facility matters for India\u2019s digital infra push | Explained",
+      "source": "Livemint",
+      "published": "2026-12-19T17:17:35Z",
+      "sector": "Power",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Inside Sachin Tendulkar\u2019s 3 major property investment worth \u20b9116 crore: Dorab Villa, Rustomjee Seasons and Lonavala land",
+      "source": "Livemint",
+      "published": "2026-12-19T17:09:42Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "BJP credits Modi government with lifting 50 crore people out of poverty",
+      "source": "BusinessLine",
+      "published": "2026-12-19T16:41:09Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Year-end mutual fund portfolio review: 7 things DIY investors should check before 2027",
+      "source": "Livemint",
+      "published": "2026-12-19T16:39:30Z",
+      "sector": "Auto",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "IPOs in 2026: Bonanza, but for whom?",
+      "source": "BusinessLine",
+      "published": "2026-12-19T15:40:26Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "\u2018On paper I earn well\u2019: Debt, medical bills leave 27-year-old earning \u20b925 LPA with zero savings amid wedding, AI fears",
+      "source": "Livemint",
+      "published": "2026-12-19T15:39:48Z",
+      "sector": "General",
+      "sentiment": "Negative"
+    },
+    {
+      "headline": "NSE investor base crosses 14 crore as one crore join in eight months",
+      "source": "BusinessLine",
+      "published": "2026-12-19T15:25:30Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Mehul Choksi declared fugitive economic offender in \u20b96,097 crore PNB fraud",
+      "source": "Business Standard",
+      "published": "2026-12-19T15:19:04Z",
+      "sector": "FMCG",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Essar Ports wins bid to develop \u20b98,000 crore India's largest multi-modal logistics hub in Greater Noida",
+      "source": "Livemint",
+      "published": "2026-12-19T15:06:10Z",
+      "sector": "Auto",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Top 5 flexi-cap mutual funds reshuffle portfolios in November 2026: What they bought and sold",
+      "source": "Livemint",
+      "published": "2026-12-19T14:54:45Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "SBI\u2019s \u20b910,000 crore infrastructure bonds get AAA rating from ICRA, CARE",
+      "source": "BusinessLine",
+      "published": "2026-12-19T14:08:06Z",
+      "sector": "Banking",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Sonia Gandhi booked over alleged illegal inclusion in 1980 electoral roll",
+      "source": "Business Standard",
+      "published": "2026-12-19T13:36:17Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Index Outlook: Stuck inside a range",
+      "source": "BusinessLine",
+      "published": "2026-12-19T13:09:41Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Bandu\u2019s Blockbusters for December 20, 2026",
+      "source": "BusinessLine",
+      "published": "2026-12-19T13:09:08Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Safeguarding the big fat Indian wedding",
+      "source": "BusinessLine",
+      "published": "2026-12-19T13:08:29Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "F&O Tracker:\u00a0Bulls on the defensive",
+      "source": "BusinessLine",
+      "published": "2026-12-19T13:06:10Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Nvidia: An epicentre of contradictions",
+      "source": "BusinessLine",
+      "published": "2026-12-19T13:05:31Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Battery Smart files DRHP with SEBI for \u20b91,650 Crore IPO",
+      "source": "BusinessLine",
+      "published": "2026-12-19T13:03:31Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Who is Bhavesh Gupta, banking veteran who led Paytm and is now appointed as Rishihood Univ's Innovation Council chief?",
+      "source": "Livemint",
+      "published": "2026-12-19T12:45:12Z",
+      "sector": "Banking",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Bombay HC adds three oncologists to panel examining Datar Cancer Genetics\u2019 cancer vaccine",
+      "source": "BusinessLine",
+      "published": "2026-12-19T12:37:45Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
     {
       "headline": "Businessline Cerebration moves to Hyderabad for its next regional round",
       "source": "BusinessLine",
@@ -273,160 +432,6 @@
       "published": "2026-12-19T08:55:33Z",
       "sector": "General",
       "sentiment": "Negative"
-    },
-    {
-      "headline": "Deloitte India launches Nvidia-powered digital twin for AI data centres",
-      "source": "Business Standard",
-      "published": "2026-12-19T08:46:48Z",
-      "sector": "Power",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "India rides out Hormuz oil shock through diplomacy, but pays $41 bn price",
-      "source": "Business Standard",
-      "published": "2026-12-19T08:42:08Z",
-      "sector": "Oil & Gas",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "A fractured world, a shifting India and a weakening Trump",
-      "source": "Livemint",
-      "published": "2026-12-19T08:30:50Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Silver market is 15 times smaller than gold: IIT Madras professor explains why retail investors should avoid silver",
-      "source": "Livemint",
-      "published": "2026-12-19T08:14:03Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "MA Siddique to be Tamil Nadu\u2019s next Chief Secretary",
-      "source": "BusinessLine",
-      "published": "2026-12-19T08:07:27Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Tamil Nadu seeks reduction in 12-stage wage verification under Centre's VB-G RAM G scheme",
-      "source": "BusinessLine",
-      "published": "2026-12-19T07:48:22Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Patanjali Foods to revisit \u20b9965 cr share buyback terms after stock decline",
-      "source": "Business Standard",
-      "published": "2026-12-19T07:39:08Z",
-      "sector": "Auto",
-      "sentiment": "Negative"
-    },
-    {
-      "headline": "NHAI can\u2019t charge full toll if highway is incomplete or poorly maintained: What Supreme Court said",
-      "source": "Livemint",
-      "published": "2026-12-19T07:26:54Z",
-      "sector": "Infrastructure",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Trump says a meeting with North Korean leader will be arranged next year",
-      "source": "BusinessLine",
-      "published": "2026-12-19T07:16:02Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Ashwini Vaishnaw launches Design Pillar under Semicon 2.0 to boost indigenous chip design",
-      "source": "BusinessLine",
-      "published": "2026-12-19T06:44:40Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "RBI approves Kotak Mahindra Bank's proposal to acquire up to 9.99% stake in IndusInd Bank \u2014 All about the deal",
-      "source": "Livemint",
-      "published": "2026-12-19T06:42:16Z",
-      "sector": "Banking",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Patanjali Foods to revisit terms of \u20b9965-cr worth share buyback plan due to fall in share price",
-      "source": "BusinessLine",
-      "published": "2026-12-19T06:33:09Z",
-      "sector": "Auto",
-      "sentiment": "Negative"
-    },
-    {
-      "headline": "You pay 3% GST, face buy-sell price gap and have no SEBI protection | Is buying digital gold via UPI really worth it?",
-      "source": "Livemint",
-      "published": "2026-12-19T06:32:58Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Modi, new Israel PM talk over phone, reaffirm commitment to stronger ties",
-      "source": "BusinessLine",
-      "published": "2026-12-19T06:32:34Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Battery Smart files draft papers for \u20b91,650-cr IPO",
-      "source": "BusinessLine",
-      "published": "2026-12-19T06:09:49Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Mutual fund scorecard 2026: Pharma sectoral funds lead with over 32% gains; check top schemes by 1-, 3-, 5-year returns",
-      "source": "Livemint",
-      "published": "2026-12-19T05:43:06Z",
-      "sector": "Pharma",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Aurobindo Pharma buys 70% stake in US-based Lightning Intermediate for $115 mn",
-      "source": "BusinessLine",
-      "published": "2026-12-19T05:18:25Z",
-      "sector": "Pharma",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "BL Explainer: Chinakuri No.3 mine blast",
-      "source": "BusinessLine",
-      "published": "2026-12-19T03:59:46Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "8th Pay Commission: Pensioners group seeks changes to terms of reference; pension parity, unfunded cost \u2014 Check demands",
-      "source": "Livemint",
-      "published": "2026-12-19T03:57:33Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Gold rates in Bengaluru on 19 December: Check 24K, 22K and 18K prices per 10g as MCX trading remains closed today",
-      "source": "Livemint",
-      "published": "2026-12-19T03:47:23Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Foreign investors shift focus to 'new India' in search of growth beyond AI",
-      "source": "Business Standard",
-      "published": "2026-12-19T03:36:54Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "India\u2019s instant coffee runs on imported beans, but Europe will ask where they grew",
-      "source": "BusinessLine",
-      "published": "2026-12-19T03:36:22Z",
-      "sector": "General",
-      "sentiment": "Neutral"
     }
   ]
 }
