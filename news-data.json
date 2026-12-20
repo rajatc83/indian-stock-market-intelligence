@@ -1,9 +1,14 @@
 {
-  "lastUpdated": "2026-12-19 18:27 UTC",
+  "lastUpdated": "2026-12-20 00:30 UTC",
   "bullishSector": "Banking",
   "riskSector": "Auto",
   "emergingTheme": "Banking",
   "opportunities": [
+    {
+      "headline": "Couple pays \u20b95.2 lakh for a \u20b926 lakh bungalow in 2018, finds no construction after 4 years, wins refund with interest",
+      "sector": "Infrastructure",
+      "source": "Livemint"
+    },
     {
       "headline": "What is PM-SETU? Govt clears \u20b9200 cr plan for Gujarat ITI cluster led by Borosil; what will the investment focus on?",
       "sector": "General",
@@ -48,11 +53,6 @@
       "headline": "PSU banks lead late rally as Nifty ends above 25,700",
       "sector": "Banking",
       "source": "BusinessLine"
-    },
-    {
-      "headline": "Haryana man spends nearly \u20b94 lakh on granite flooring; it turns rough, consumer court orders refund with 9% interest",
-      "sector": "General",
-      "source": "Livemint"
     }
   ],
   "risks": [
@@ -73,6 +73,20 @@
     }
   ],
   "news": [
+    {
+      "headline": "Takeover target Imperial should seek \u00a352 a share or walk away, investor says",
+      "source": "Livemint",
+      "published": "2026-12-18T18:55:27Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Couple pays \u20b95.2 lakh for a \u20b926 lakh bungalow in 2018, finds no construction after 4 years, wins refund with interest",
+      "source": "Livemint",
+      "published": "2026-12-18T18:51:56Z",
+      "sector": "Infrastructure",
+      "sentiment": "Positive"
+    },
     {
       "headline": "What is PM-SETU? Govt clears \u20b9200 cr plan for Gujarat ITI cluster led by Borosil; what will the investment focus on?",
       "source": "Livemint",
@@ -406,20 +420,6 @@
       "headline": "Lakshmi Venu must establish legal basis for claim over family assets, says Madras HC",
       "source": "BusinessLine",
       "published": "2026-12-18T12:52:46Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Haryana man spends nearly \u20b94 lakh on granite flooring; it turns rough, consumer court orders refund with 9% interest",
-      "source": "Livemint",
-      "published": "2026-12-18T12:46:46Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "105 storeys tall, 2,000MW capacity! China's mega dam set to become world's tallest; 10 key details to know",
-      "source": "Livemint",
-      "published": "2026-12-18T12:33:00Z",
       "sector": "General",
       "sentiment": "Neutral"
     }
