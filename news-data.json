@@ -1,9 +1,14 @@
 {
-  "lastUpdated": "2026-12-21 18:36 UTC",
-  "bullishSector": "Auto",
+  "lastUpdated": "2026-12-22 00:40 UTC",
+  "bullishSector": "Banking",
   "riskSector": "Defence",
-  "emergingTheme": "Auto",
+  "emergingTheme": "Banking",
   "opportunities": [
+    {
+      "headline": "Gurgaon bride loses \u20b92.4 lakh to makeup artists; consumer court orders refund with 9% interest- Here\u2019s what happened",
+      "sector": "General",
+      "source": "Livemint"
+    },
     {
       "headline": "Exim Matters: Assessing the gains from bilateral trade agreements",
       "sector": "General",
@@ -48,14 +53,19 @@
       "headline": "IndiGo\u2019s board clears deal for 1,000 engines",
       "sector": "General",
       "source": "BusinessLine"
-    },
-    {
-      "headline": "Vedanta chairman announces \u20b91 trn Bihar investment plan, backs IPL team",
-      "sector": "General",
-      "source": "Business Standard"
     }
   ],
   "risks": [
+    {
+      "headline": "Prime Focus eyes \u20b92,000 crore equity raise as forex swings swell debt",
+      "sector": "General",
+      "source": "Livemint"
+    },
+    {
+      "headline": "Sagar Defence IPO: Fund managers\u2019 personal bets turn into multi-crore windfalls",
+      "sector": "Defence",
+      "source": "Moneycontrol"
+    },
     {
       "headline": "Carl Icahn's fortune falls below $1 bn as his empire faces collapse",
       "sector": "Defence",
@@ -83,6 +93,62 @@
     }
   ],
   "news": [
+    {
+      "headline": "Tata Trusts to seek trustee, charity commissioner nod before backing Tata Sons buyback of SP Group\u2019s part stake",
+      "source": "Livemint",
+      "published": "2026-12-21T00:35:32Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "New World Sells $28 Million Penthouses in Hong Kong Luxury Boom",
+      "source": "Livemint",
+      "published": "2026-12-21T00:33:23Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "UpGrad enters venture street, and its first stop is Lymph Labs",
+      "source": "Livemint",
+      "published": "2026-12-21T00:30:58Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Prime Focus eyes \u20b92,000 crore equity raise as forex swings swell debt",
+      "source": "Livemint",
+      "published": "2026-12-21T00:30:36Z",
+      "sector": "General",
+      "sentiment": "Negative"
+    },
+    {
+      "headline": "Jungle Ventures sees Atomberg's $1 billion IPO as blueprint for AI startups",
+      "source": "Business Standard",
+      "published": "2026-12-21T00:30:15Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Luxury brands are now following the Indian shopper home",
+      "source": "Livemint",
+      "published": "2026-12-21T00:05:49Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Sagar Defence IPO: Fund managers\u2019 personal bets turn into multi-crore windfalls",
+      "source": "Moneycontrol",
+      "published": "2026-12-20T20:41:13Z",
+      "sector": "Defence",
+      "sentiment": "Negative"
+    },
+    {
+      "headline": "Gurgaon bride loses \u20b92.4 lakh to makeup artists; consumer court orders refund with 9% interest- Here\u2019s what happened",
+      "source": "Livemint",
+      "published": "2026-12-20T18:38:45Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
     {
       "headline": "From April 1, India Inc's P&L statements need a fresh accounting lens",
       "source": "Business Standard",
@@ -376,62 +442,6 @@
       "published": "2026-12-20T11:15:28Z",
       "sector": "General",
       "sentiment": "Negative"
-    },
-    {
-      "headline": "Suryoday Small Finance Bank FD rates: Earn up to 8.25% on 5-year deposits; Here\u2019s how much \u20b91 lakh grows to",
-      "source": "Livemint",
-      "published": "2026-12-20T10:59:50Z",
-      "sector": "Banking",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "AP CM Naidu to unveil indigenous 10-qubit quantum processor",
-      "source": "BusinessLine",
-      "published": "2026-12-20T10:54:54Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "NIA court orders fresh warrants against 7 accused in Nagrota terror case",
-      "source": "Business Standard",
-      "published": "2026-12-20T10:32:21Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Consumer forum settles \u20b99.78 lakh health claim after 12 years; policyholder dies awaiting relief",
-      "source": "BusinessLine",
-      "published": "2026-12-20T10:30:51Z",
-      "sector": "Insurance",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "The climate agenda demands coordinated responses\u2014here's how to make that happen",
-      "source": "Livemint",
-      "published": "2026-12-20T10:30:36Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Godrej Agrovet passes 70% of cost rise to consumers, keeps capex plans: CEO",
-      "source": "Business Standard",
-      "published": "2026-12-20T10:27:42Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Mutual funds add \u20b98.65 lakh cr in 2026, eye \u20b9100 lakh cr AUM in next year",
-      "source": "BusinessLine",
-      "published": "2026-12-20T10:11:51Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Mutual funds add \u20b98.65 trn in 2026, eye \u20b9100 trn in assets next year",
-      "source": "Business Standard",
-      "published": "2026-12-20T10:08:51Z",
-      "sector": "General",
-      "sentiment": "Neutral"
     }
   ]
 }
