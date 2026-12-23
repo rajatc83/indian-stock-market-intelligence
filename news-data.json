@@ -1,442 +1,452 @@
 {
-  "lastUpdated": "2026-12-23 00:40 UTC",
-  "bullishSector": "Auto",
-  "riskSector": "NBFC",
-  "emergingTheme": "Auto",
+  "lastUpdated": "2026-12-23 06:48 UTC",
+  "bullishSector": "Insurance",
+  "riskSector": "Banking",
+  "emergingTheme": "Insurance",
   "opportunities": [
     {
-      "headline": "Samriddhi 2026: Policymakers to deliberate on UP's next growth phase",
+      "headline": "Shyam Metalics to expand presence in higher-value steel with \u20b91,800 cr investment in pipe, cold rolling facilities",
       "sector": "Insurance",
+      "source": "Livemint"
+    },
+    {
+      "headline": "Tonbo Imaging surges 12%; zooms 176% against issue price in two months",
+      "sector": "General",
       "source": "Business Standard"
     },
     {
-      "headline": "106.8 million biryanis, 74.5 lakh gulab jamuns, 350 samosas in one go: Swiggy reveals what India ordered in 2026",
+      "headline": "Triton Investment Advisors announces final close of Triton Fund II at \u20b9275 crore",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "Traya raises \u20b9500 crore from Verlinvest to drive offline expansion",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "Trade deals give India access to markets it has long wanted\u2014making the most of them is a job for policy at home",
+      "sector": "Insurance",
+      "source": "Livemint"
+    },
+    {
+      "headline": "India's corporate year in review: The big deals, battles and controversies",
       "sector": "Auto",
-      "source": "Livemint"
-    },
-    {
-      "headline": "\u20b95,500 crore investment, 29 companies, 18,000 jobs: Gwalior telecom hub to begin production in 2028",
-      "sector": "Telecom",
-      "source": "Livemint"
-    },
-    {
-      "headline": "SEBI warns investors against unregulated fractional real estate platforms: What you should know",
-      "sector": "General",
-      "source": "Livemint"
-    },
-    {
-      "headline": "CaixaBank\u2019s \u20ac620 million Portugal deal: Five things to know about its BNP Paribas acquisition",
-      "sector": "Banking",
-      "source": "Livemint"
-    },
-    {
-      "headline": "Cholamandalam Investment and Finance launches QIP to raise \u20b95,000 crore",
-      "sector": "NBFC",
       "source": "Business Standard"
     },
     {
-      "headline": "Largecap funds: Will recovering earnings pave way for a stronger 2027?",
+      "headline": "Rupee falls 14 paise to 92.54 against US dollar during early trade",
       "sector": "General",
       "source": "Business Standard"
     },
     {
-      "headline": "SC refuses to interfere with Karnataka HC order denying termination of 32-week pregnancy",
+      "headline": "Laurus Labs rallies 5% in weak market; Jefferies upgrades stock to 'BUY'",
       "sector": "General",
-      "source": "BusinessLine"
+      "source": "Business Standard"
     },
     {
-      "headline": "Foreign-held PMS assets rise \u20b917,604 crore in November amid market rally",
+      "headline": "UK faces growing calls to tax AI before profits shift from workers to bots",
       "sector": "General",
-      "source": "BusinessLine"
+      "source": "Business Standard"
     },
     {
-      "headline": "BEML bags Rs 284-crore order for all-terrain military vehicles",
-      "sector": "Auto",
-      "source": "BusinessLine"
+      "headline": "Vijay Kedia-owned Zaggle snaps 6-day losing run, jumps 8% on order win",
+      "sector": "General",
+      "source": "Business Standard"
     }
   ],
   "risks": [
     {
-      "headline": "Unpaid dues, angst and a protest: SpiceJet employees demonstrate at HQ",
-      "sector": "General",
-      "source": "Livemint"
-    },
-    {
-      "headline": "IIFL Finance shares plunge 12.3% amid \u20b99,292 crore tax penalty concerns",
-      "sector": "NBFC",
-      "source": "Business Standard"
-    },
-    {
-      "headline": "SpiceJet employees protest over unpaid dues; pilots\u2019 body seeks DGCA intervention",
-      "sector": "General",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "PSU banks sink 4% as markets fall",
+      "headline": "Inflation, AI and debt will test central bankers' mettle in 2027",
       "sector": "Banking",
       "source": "BusinessLine"
     },
     {
-      "headline": "Air India crash report to be made public after investigation is complete, government tells Parliament - CNBC TV18",
-      "sector": "Insurance",
-      "source": "CNBCTV18"
-    },
-    {
-      "headline": "Sensex today | Stock Market Highlights: Sensex shed 376.58 pts or 0.45% to 83,277.82, and Nifty 50 declined 166 pts or 0.65% to end at 25,562.55.",
+      "headline": "Tamil Nadu formally informs Centre of dropping Parandur project",
       "sector": "General",
       "source": "BusinessLine"
+    },
+    {
+      "headline": "Oracle's $263 billion AI bet raises debt, execution risks for Larry Ellison",
+      "sector": "General",
+      "source": "Business Standard"
+    },
+    {
+      "headline": "New immigration rules: OCI cardholders cannot join protests in India",
+      "sector": "General",
+      "source": "Business Standard"
+    },
+    {
+      "headline": "Welspun Living shares fall 5% after company reports cybersecurity incident",
+      "sector": "General",
+      "source": "Business Standard"
+    },
+    {
+      "headline": "Sensex falls 426 points, Nifty slips below 25,500",
+      "sector": "Defence",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "Centre bars foreigners, OCI cardholders from protests: What has changed?",
+      "sector": "General",
+      "source": "Business Standard"
+    },
+    {
+      "headline": "Centre bars foreigners, OCI cardholders from taking part in protests",
+      "sector": "General",
+      "source": "Business Standard"
     }
   ],
   "news": [
     {
-      "headline": "No time for a health check-up? This startup wants to bring the clinic to your office - CNBC TV18",
-      "source": "CNBCTV18",
-      "published": "2026-12-21T23:31:50Z",
+      "headline": "Yellow number plates for delivery bikes? What Maharashtra's plan could mean",
+      "source": "Business Standard",
+      "published": "2026-12-22T06:38:05Z",
       "sector": "General",
       "sentiment": "Neutral"
     },
     {
-      "headline": "OpenAI Expands in Manhattan With New Downtown Office Lease",
+      "headline": "Shyam Metalics to expand presence in higher-value steel with \u20b91,800 cr investment in pipe, cold rolling facilities",
       "source": "Livemint",
-      "published": "2026-12-21T19:10:42Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Govt eyes \u20b91,000 crore plan to expand container scanning at seaports",
-      "source": "Business Standard",
-      "published": "2026-12-21T18:51:55Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Samriddhi 2026: Policymakers to deliberate on UP's next growth phase",
-      "source": "Business Standard",
-      "published": "2026-12-21T18:42:57Z",
+      "published": "2026-12-22T06:33:07Z",
       "sector": "Insurance",
       "sentiment": "Positive"
     },
     {
-      "headline": "106.8 million biryanis, 74.5 lakh gulab jamuns, 350 samosas in one go: Swiggy reveals what India ordered in 2026",
+      "headline": "Why India should make its care economy a priority to achieve the Viksit Bharat goal",
       "source": "Livemint",
-      "published": "2026-12-21T18:41:47Z",
-      "sector": "Auto",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Prism to focus on deleveraging post IPO, will steer clear of luxury hotels",
-      "source": "Business Standard",
-      "published": "2026-12-21T18:36:27Z",
+      "published": "2026-12-22T06:30:36Z",
       "sector": "Auto",
       "sentiment": "Neutral"
     },
     {
-      "headline": "PNB's 444-day FD: Who is eligible? What are withdrawal rules; check interest offered as new rates take effect",
-      "source": "Livemint",
-      "published": "2026-12-21T18:29:54Z",
+      "headline": "Small is beautiful, but big is necessary: Chandra Shekhar Ghosh of Bandhan",
+      "source": "BusinessLine",
+      "published": "2026-12-22T06:27:10Z",
       "sector": "General",
       "sentiment": "Neutral"
     },
     {
-      "headline": "\u20b95,500 crore investment, 29 companies, 18,000 jobs: Gwalior telecom hub to begin production in 2028",
+      "headline": "The rising cost of running: where to spend and what to skip",
       "source": "Livemint",
-      "published": "2026-12-21T18:23:19Z",
-      "sector": "Telecom",
-      "sentiment": "Positive"
+      "published": "2026-12-22T06:22:22Z",
+      "sector": "General",
+      "sentiment": "Neutral"
     },
     {
-      "headline": "BlueGreen Ventures makes Battery Smart Fund I's first bet ahead of IPO",
+      "headline": "Tonbo Imaging surges 12%; zooms 176% against issue price in two months",
       "source": "Business Standard",
-      "published": "2026-12-21T18:18:03Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Mutual funds in 2026: Which category emerged as the biggest winner for investors this year? Check top-performing funds",
-      "source": "Livemint",
-      "published": "2026-12-21T18:07:06Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "US court rejects Zoho co-founder Sridhar Vembu\u2019s appeal, upholds $1.7 billion bond in divorce case",
-      "source": "Livemint",
-      "published": "2026-12-21T18:02:39Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "SEBI warns investors against unregulated fractional real estate platforms: What you should know",
-      "source": "Livemint",
-      "published": "2026-12-21T17:55:27Z",
+      "published": "2026-12-22T06:22:13Z",
       "sector": "General",
       "sentiment": "Positive"
     },
     {
-      "headline": "CBI books suspended SEBI official, two others over 'multi-crore bribery'",
+      "headline": "What does a likely \u20b99292-cr tax demand mean for IIFL Finance? MOFSL decodes",
       "source": "Business Standard",
-      "published": "2026-12-21T17:28:00Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "FMCG sector loses its defensive edge as volumes, valuations slide",
-      "source": "Business Standard",
-      "published": "2026-12-21T17:24:27Z",
-      "sector": "FMCG",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Aditya Birla SL Pension Fund launches NPS Swasthya with \u20b930 lakh health cover; eligibility and benefits explained",
-      "source": "Livemint",
-      "published": "2026-12-21T16:57:05Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "CaixaBank\u2019s \u20ac620 million Portugal deal: Five things to know about its BNP Paribas acquisition",
-      "source": "Livemint",
-      "published": "2026-12-21T16:56:32Z",
-      "sector": "Banking",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Cholamandalam Investment and Finance launches QIP to raise \u20b95,000 crore",
-      "source": "Business Standard",
-      "published": "2026-12-21T16:55:09Z",
+      "published": "2026-12-22T06:16:43Z",
       "sector": "NBFC",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Largecap funds: Will recovering earnings pave way for a stronger 2027?",
-      "source": "Business Standard",
-      "published": "2026-12-21T16:55:07Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "GQG Partners sells 2.27% stake in Adani Enterprises for \u20b96,702 crore",
-      "source": "BusinessLine",
-      "published": "2026-12-21T16:36:19Z",
-      "sector": "General",
       "sentiment": "Neutral"
     },
     {
-      "headline": "SC refuses to interfere with Karnataka HC order denying termination of 32-week pregnancy",
-      "source": "BusinessLine",
-      "published": "2026-12-21T16:07:18Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Foreign-held PMS assets rise \u20b917,604 crore in November amid market rally",
-      "source": "BusinessLine",
-      "published": "2026-12-21T16:05:26Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "BEML bags Rs 284-crore order for all-terrain military vehicles",
-      "source": "BusinessLine",
-      "published": "2026-12-21T16:01:16Z",
-      "sector": "Auto",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Asian Tigers\u2019 fragile growth spike",
-      "source": "BusinessLine",
-      "published": "2026-12-21T15:58:41Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Sterling and Wilson Renewable Energy bags Rs 2,520-crore solar and battery storage orders",
-      "source": "BusinessLine",
-      "published": "2026-12-21T15:57:18Z",
-      "sector": "Renewables",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "FSDC-SC reviews financial stability risks, flags weather and geopolitical uncertainties",
-      "source": "BusinessLine",
-      "published": "2026-12-21T15:52:33Z",
-      "sector": "Auto",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "AP begins exports of indigenous quantum hardware to US, EU",
-      "source": "BusinessLine",
-      "published": "2026-12-21T15:51:40Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Domestic solar cell mandate from January to raise costs for smaller firms",
-      "source": "Business Standard",
-      "published": "2026-12-21T15:51:22Z",
-      "sector": "Renewables",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "CLSA India begins single-stock futures trading on NSE IX in GIFT City",
-      "source": "Business Standard",
-      "published": "2026-12-21T15:48:36Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Small-cap mutual funds: Bandhan, Invesco and Nippon India attract \u20b92,448 crore in November. How do portfolios compare?",
+      "headline": "Liquor makers likely to get until March end to meet FSSAI's flavour labelling norms",
       "source": "Livemint",
-      "published": "2026-12-21T15:47:09Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Karanataka\u2019s Vijayapura Airport going for DGCA inspection on Jan 5-6",
-      "source": "BusinessLine",
-      "published": "2026-12-21T15:46:57Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "From houseboats to river cruises, Kashmir seeks to widen its tourism appeal",
-      "source": "BusinessLine",
-      "published": "2026-12-21T15:45:16Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Trust is conferred, not claimed",
-      "source": "BusinessLine",
-      "published": "2026-12-21T15:44:33Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "India\u2019s triple FTA: Time to seize the opportunities",
-      "source": "BusinessLine",
-      "published": "2026-12-21T15:35:08Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Top Business & Market Headlines Today \u2014 BL Morning Report, December 22, 2026",
-      "source": "BusinessLine",
-      "published": "2026-12-21T15:28:42Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Two big foreign funds sell Adani Enterprises shares worth \u20b96,703 crore",
-      "source": "Livemint",
-      "published": "2026-12-21T15:26:37Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Delhi HC stays CLAT UG 2027 counselling till next hearing on January 7",
-      "source": "Business Standard",
-      "published": "2026-12-21T15:16:41Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Dutch Court to hear activist\u2019s plea for probe into Iveco\u2019s conduct during Tata takeover",
-      "source": "BusinessLine",
-      "published": "2026-12-21T15:14:21Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "GIC-backed Bandhan Financial Services explores 2027 IPO after shelving stake sale",
-      "source": "BusinessLine",
-      "published": "2026-12-21T15:02:22Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Unpaid dues, angst and a protest: SpiceJet employees demonstrate at HQ",
-      "source": "Livemint",
-      "published": "2026-12-21T14:59:10Z",
-      "sector": "General",
-      "sentiment": "Negative"
-    },
-    {
-      "headline": "upGrad invests \u20b938-crore in healthcare AI startup Lymph Labs",
-      "source": "BusinessLine",
-      "published": "2026-12-21T14:53:46Z",
-      "sector": "Pharma",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "ED searches Zee Entertainment's registered office in promoter-linked probe",
-      "source": "Business Standard",
-      "published": "2026-12-21T14:41:38Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "RBI tightens rules for government securities trading, mandates T+1 settlement",
-      "source": "BusinessLine",
-      "published": "2026-12-21T14:36:49Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Higher pace of aircraft deliveries to drive further upgrades for HAL",
-      "source": "Business Standard",
-      "published": "2026-12-21T14:33:21Z",
+      "published": "2026-12-22T06:15:23Z",
       "sector": "Defence",
-      "sentiment": "Positive"
+      "sentiment": "Neutral"
     },
     {
-      "headline": "IIFL Finance shares plunge 12.3% amid \u20b99,292 crore tax penalty concerns",
-      "source": "Business Standard",
-      "published": "2026-12-21T14:15:25Z",
-      "sector": "NBFC",
+      "headline": "Inflation, AI and debt will test central bankers' mettle in 2027",
+      "source": "BusinessLine",
+      "published": "2026-12-22T06:14:47Z",
+      "sector": "Banking",
       "sentiment": "Negative"
     },
     {
-      "headline": "Tata Motors is waging a two-front war to protect its SUV designs",
+      "headline": "Tamil Nadu formally informs Centre of dropping Parandur project",
       "source": "BusinessLine",
-      "published": "2026-12-21T14:15:18Z",
-      "sector": "Auto",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Maharashtra\u2019s \u20b93,000-crore autorickshaw scheme may favour large manufacturers, raising industry concerns",
-      "source": "BusinessLine",
-      "published": "2026-12-21T14:11:44Z",
-      "sector": "Auto",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "CLSA executes first single-stock futures trade on NSEIX, begins GIFT City operations",
-      "source": "BusinessLine",
-      "published": "2026-12-21T14:07:27Z",
+      "published": "2026-12-22T06:12:47Z",
       "sector": "General",
-      "sentiment": "Neutral"
+      "sentiment": "Negative"
     },
     {
-      "headline": "Bangladesh grants magistracy powers to army officers amid rising unrest",
+      "headline": "Delhi Police files FIR, compliance report in Sonia Gandhi voter list case",
       "source": "Business Standard",
-      "published": "2026-12-21T14:05:58Z",
-      "sector": "Power",
+      "published": "2026-12-22T06:10:14Z",
+      "sector": "Insurance",
       "sentiment": "Neutral"
     },
     {
-      "headline": "IIT Madras researchers build compact desalination technology",
+      "headline": "Triton Investment Advisors announces final close of Triton Fund II at \u20b9275 crore",
       "source": "BusinessLine",
-      "published": "2026-12-21T14:05:19Z",
-      "sector": "IT",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Skipper bags orders worth \u20b91,520 crore",
-      "source": "BusinessLine",
-      "published": "2026-12-21T13:47:12Z",
+      "published": "2026-12-22T06:07:34Z",
       "sector": "General",
       "sentiment": "Positive"
+    },
+    {
+      "headline": "APPL Containers IPO allotment today: Check status, refund timeline and listing date",
+      "source": "Moneycontrol",
+      "published": "2026-12-22T06:05:57Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Mt K Kapital, Japan's Marubeni to set up $450 mn India housing fund",
+      "source": "Business Standard",
+      "published": "2026-12-22T06:03:23Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Section 80C Is Now Section 123: What Taxpayers Should Know Before Investing",
+      "source": "Business Standard",
+      "published": "2026-12-22T06:01:57Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Oracle's $263 billion AI bet raises debt, execution risks for Larry Ellison",
+      "source": "Business Standard",
+      "published": "2026-12-22T05:58:57Z",
+      "sector": "General",
+      "sentiment": "Negative"
+    },
+    {
+      "headline": "MoRTH overhauls bus-body rules; Tata Motors, Ashok Leyland gain greater oversight",
+      "source": "BusinessLine",
+      "published": "2026-12-22T05:55:12Z",
+      "sector": "Auto",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "D2C insurer ACKO files DRHP, eyes \u20b91,250 crore in fresh capital",
+      "source": "BusinessLine",
+      "published": "2026-12-22T05:43:22Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Unmarried daughter can get family pension despite siblings' objections: HC",
+      "source": "Business Standard",
+      "published": "2026-12-22T05:43:14Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Traya raises \u20b9500 crore from Verlinvest to drive offline expansion",
+      "source": "BusinessLine",
+      "published": "2026-12-22T05:40:59Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Trade deals give India access to markets it has long wanted\u2014making the most of them is a job for policy at home",
+      "source": "Livemint",
+      "published": "2026-12-22T05:31:51Z",
+      "sector": "Insurance",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Cement stocks ACC, Ambuja, HeidelbergCement, India Cements hit 52-week lows",
+      "source": "Business Standard",
+      "published": "2026-12-22T05:29:14Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Nifty Prediction Today \u2013 December 22, 2026: Nifty 50 Futures: Key support ahead; Go short on a break below it",
+      "source": "BusinessLine",
+      "published": "2026-12-22T05:26:46Z",
+      "sector": "Defence",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Viren Shetty wants to step out of his father\u2019s shadow, not into his business",
+      "source": "BusinessLine",
+      "published": "2026-12-22T05:23:53Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "New immigration rules: OCI cardholders cannot join protests in India",
+      "source": "Business Standard",
+      "published": "2026-12-22T05:22:38Z",
+      "sector": "General",
+      "sentiment": "Negative"
+    },
+    {
+      "headline": "Sheikh Hasina announces possible return to Bangladesh between Dec 25 and 27",
+      "source": "Business Standard",
+      "published": "2026-12-22T05:18:25Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Here's how China can hit back at US over new AI chip restrictions",
+      "source": "Business Standard",
+      "published": "2026-12-22T05:18:10Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Gold price in Bangalore today, 22 December Tuesday: Check latest 24K, 22K and 18K gold rates in Silicon Valley of India",
+      "source": "Livemint",
+      "published": "2026-12-22T05:15:15Z",
+      "sector": "Insurance",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "India's corporate year in review: The big deals, battles and controversies",
+      "source": "Business Standard",
+      "published": "2026-12-22T05:14:20Z",
+      "sector": "Auto",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Hyundai India arm gets 408 acres in Telangana for an estimated \u20b961.16 cr",
+      "source": "Business Standard",
+      "published": "2026-12-22T05:08:17Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Bandhan Financial Services eyes IPO in 2027 after shelving stake sale plans",
+      "source": "Business Standard",
+      "published": "2026-12-22T05:04:48Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "In 2027, India\u2019s fintech hopefuls must prove they\u2019re worth backing",
+      "source": "Livemint",
+      "published": "2026-12-22T05:00:13Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Japan\u2019s Marubeni, Mt K Kapital launch $450 million India real estate fund",
+      "source": "Livemint",
+      "published": "2026-12-22T04:58:09Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "What is Gold-Silver ratio, how it impacts prices, why investors must check it for buying? Rates formula, logic explained",
+      "source": "Livemint",
+      "published": "2026-12-22T04:53:35Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Oswal Cables to launch \u20b9435 crore IPO on December 28",
+      "source": "BusinessLine",
+      "published": "2026-12-22T04:52:54Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Rupee falls 14 paise to 92.54 against US dollar during early trade",
+      "source": "Business Standard",
+      "published": "2026-12-22T04:50:32Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Centre revises list of protected areas for foreign nationals in J-K, Ladakh and Uttarakhand",
+      "source": "BusinessLine",
+      "published": "2026-12-22T04:50:29Z",
+      "sector": "Auto",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Akasa Air considering adding widebody aircraft to its fleet, CEO says India\u2019s youngest airline could IPO before 2030",
+      "source": "Livemint",
+      "published": "2026-12-22T04:40:50Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Welspun Living shares fall 5% after company reports cybersecurity incident",
+      "source": "Business Standard",
+      "published": "2026-12-22T04:39:06Z",
+      "sector": "General",
+      "sentiment": "Negative"
+    },
+    {
+      "headline": "Laurus Labs rallies 5% in weak market; Jefferies upgrades stock to 'BUY'",
+      "source": "Business Standard",
+      "published": "2026-12-22T04:37:44Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Musk, SpaceX begin giving shares to US children through Trump Accounts",
+      "source": "Business Standard",
+      "published": "2026-12-22T04:35:37Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "UK faces growing calls to tax AI before profits shift from workers to bots",
+      "source": "Business Standard",
+      "published": "2026-12-22T04:35:35Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Vijay Kedia-owned Zaggle snaps 6-day losing run, jumps 8% on order win",
+      "source": "Business Standard",
+      "published": "2026-12-22T04:34:15Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Seed funding gets bigger as deeptech startups demand more capital",
+      "source": "Livemint",
+      "published": "2026-12-22T04:30:12Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Rupee falls 14 paise to 92.54 against US dollar in early trade",
+      "source": "BusinessLine",
+      "published": "2026-12-22T04:26:38Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Sensex falls 426 points, Nifty slips below 25,500",
+      "source": "BusinessLine",
+      "published": "2026-12-22T04:23:46Z",
+      "sector": "Defence",
+      "sentiment": "Negative"
+    },
+    {
+      "headline": "Akasa Air plans to order more aircrafts within two years, IPO by 2030",
+      "source": "Business Standard",
+      "published": "2026-12-22T04:12:07Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Traya raises \u20b9500 crore from Verlinvest at \u20b93,200 crore valuation",
+      "source": "Livemint",
+      "published": "2026-12-22T04:10:55Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Sagar Defence Engineering IPO: Why are brokerages mixed on \u20b93,409-cr offer?",
+      "source": "Business Standard",
+      "published": "2026-12-22T04:10:09Z",
+      "sector": "Defence",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Supreet Chemicals IPO opens today: Should investors subscribe?",
+      "source": "Business Standard",
+      "published": "2026-12-22T04:02:33Z",
+      "sector": "Chemicals",
+      "sentiment": "Neutral"
     }
   ]
 }
