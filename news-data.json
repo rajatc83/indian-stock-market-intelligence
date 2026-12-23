@@ -1,9 +1,19 @@
 {
-  "lastUpdated": "2026-12-22 18:37 UTC",
+  "lastUpdated": "2026-12-23 00:40 UTC",
   "bullishSector": "Auto",
   "riskSector": "NBFC",
   "emergingTheme": "Auto",
   "opportunities": [
+    {
+      "headline": "Samriddhi 2026: Policymakers to deliberate on UP's next growth phase",
+      "sector": "Insurance",
+      "source": "Business Standard"
+    },
+    {
+      "headline": "106.8 million biryanis, 74.5 lakh gulab jamuns, 350 samosas in one go: Swiggy reveals what India ordered in 2026",
+      "sector": "Auto",
+      "source": "Livemint"
+    },
     {
       "headline": "\u20b95,500 crore investment, 29 companies, 18,000 jobs: Gwalior telecom hub to begin production in 2028",
       "sector": "Telecom",
@@ -43,16 +53,6 @@
       "headline": "BEML bags Rs 284-crore order for all-terrain military vehicles",
       "sector": "Auto",
       "source": "BusinessLine"
-    },
-    {
-      "headline": "Asian Tigers\u2019 fragile growth spike",
-      "sector": "General",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "Sterling and Wilson Renewable Energy bags Rs 2,520-crore solar and battery storage orders",
-      "sector": "Renewables",
-      "source": "BusinessLine"
     }
   ],
   "risks": [
@@ -88,6 +88,41 @@
     }
   ],
   "news": [
+    {
+      "headline": "No time for a health check-up? This startup wants to bring the clinic to your office - CNBC TV18",
+      "source": "CNBCTV18",
+      "published": "2026-12-21T23:31:50Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "OpenAI Expands in Manhattan With New Downtown Office Lease",
+      "source": "Livemint",
+      "published": "2026-12-21T19:10:42Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Govt eyes \u20b91,000 crore plan to expand container scanning at seaports",
+      "source": "Business Standard",
+      "published": "2026-12-21T18:51:55Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Samriddhi 2026: Policymakers to deliberate on UP's next growth phase",
+      "source": "Business Standard",
+      "published": "2026-12-21T18:42:57Z",
+      "sector": "Insurance",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "106.8 million biryanis, 74.5 lakh gulab jamuns, 350 samosas in one go: Swiggy reveals what India ordered in 2026",
+      "source": "Livemint",
+      "published": "2026-12-21T18:41:47Z",
+      "sector": "Auto",
+      "sentiment": "Positive"
+    },
     {
       "headline": "Prism to focus on deleveraging post IPO, will steer clear of luxury hotels",
       "source": "Business Standard",
@@ -402,41 +437,6 @@
       "published": "2026-12-21T13:47:12Z",
       "sector": "General",
       "sentiment": "Positive"
-    },
-    {
-      "headline": "SpiceJet employees protest over unpaid dues; pilots\u2019 body seeks DGCA intervention",
-      "source": "BusinessLine",
-      "published": "2026-12-21T13:43:16Z",
-      "sector": "General",
-      "sentiment": "Negative"
-    },
-    {
-      "headline": "PC Jeweller approves \u20b9750 cr investment in new lightweight gold, lab-grown diamond business: Inside the expansion plan",
-      "source": "Livemint",
-      "published": "2026-12-21T13:42:11Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Bajaj AMC joins ONDC to widen fund reach",
-      "source": "BusinessLine",
-      "published": "2026-12-21T13:39:30Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Nifty PSU Bank index tumbles 4.3% as cyberattack fears add to sector woes",
-      "source": "Business Standard",
-      "published": "2026-12-21T13:38:21Z",
-      "sector": "Banking",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Union Budget 2027: Higher standard deduction, FD tax relief, NPS benefits among 7 income tax proposals taxpayers want",
-      "source": "Livemint",
-      "published": "2026-12-21T13:33:28Z",
-      "sector": "General",
-      "sentiment": "Neutral"
     }
   ]
 }
