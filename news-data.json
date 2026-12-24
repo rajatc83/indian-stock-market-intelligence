@@ -1,9 +1,14 @@
 {
-  "lastUpdated": "2026-12-23 18:39 UTC",
+  "lastUpdated": "2026-12-24 00:40 UTC",
   "bullishSector": "Auto",
   "riskSector": "NBFC",
   "emergingTheme": "Auto",
   "opportunities": [
+    {
+      "headline": "Odisha clears 37 investment proposals worth \u20b984,614 crore, expects 39,095 jobs",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
     {
       "headline": "Banking Bill 2026: From 49% foreign investment cap to removal of employee directors, why signatories want it withdrawn",
       "sector": "Banking",
@@ -48,11 +53,6 @@
       "headline": "Sagar Defence IPO: Autonomous growth, at premium valuations",
       "sector": "Defence",
       "source": "BusinessLine"
-    },
-    {
-      "headline": "Delhi HC asks Excitel, former CEO Raina to amicably settle contract dispute",
-      "sector": "General",
-      "source": "Business Standard"
     }
   ],
   "risks": [
@@ -83,6 +83,48 @@
     }
   ],
   "news": [
+    {
+      "headline": "Hocco raises \u20b9460 crore from Sofina, targets pan-India presence by 2028",
+      "source": "Business Standard",
+      "published": "2026-12-23T00:35:47Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "India\u2019s electronics production touches \u20b913.11 lakh crore, exports reach \u20b94.24 lakh crore",
+      "source": "BusinessLine",
+      "published": "2026-12-22T23:10:48Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Odisha clears 37 investment proposals worth \u20b984,614 crore, expects 39,095 jobs",
+      "source": "BusinessLine",
+      "published": "2026-12-22T23:00:40Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "S&P cuts Nvidia\u2019s credit rating to AA- over management oversight failures",
+      "source": "BusinessLine",
+      "published": "2026-12-22T22:26:09Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Feds, 2 states sue Roblox and accuse the popular game of deceiving parents that it is safe for kids",
+      "source": "Livemint",
+      "published": "2026-12-22T19:49:53Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Electronics production rises sevenfold to \u20b913.11 trn in FY26: Meity",
+      "source": "Business Standard",
+      "published": "2026-12-22T18:46:36Z",
+      "sector": "Auto",
+      "sentiment": "Neutral"
+    },
     {
       "headline": "Banking Bill 2026: From 49% foreign investment cap to removal of employee directors, why signatories want it withdrawn",
       "source": "Livemint",
@@ -389,48 +431,6 @@
       "source": "BusinessLine",
       "published": "2026-12-22T14:43:34Z",
       "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "SEBI scraps additional FPI disclosures, shifts focus to promoters",
-      "source": "BusinessLine",
-      "published": "2026-12-22T14:40:41Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "HOCCO bags \u20b9460 cr from Sofina to expand manufacturing, target pan- India presence by 2028",
-      "source": "BusinessLine",
-      "published": "2026-12-22T14:38:08Z",
-      "sector": "Capital Goods",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "PNB revises FD rates: New 680-day fixed deposit offers 7% interest, up to 7.5% for senior citizens",
-      "source": "Livemint",
-      "published": "2026-12-22T14:36:36Z",
-      "sector": "Auto",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Trai scraps price caps on enterprise connectivity, shifts to market pricing",
-      "source": "Livemint",
-      "published": "2026-12-22T14:33:15Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Sebi scraps additional FPI disclosures, shifts compliance onus to promoters",
-      "source": "Business Standard",
-      "published": "2026-12-22T14:32:49Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "SEBI halves SME IPO entry size, allows trading in single shares",
-      "source": "BusinessLine",
-      "published": "2026-12-22T14:32:43Z",
-      "sector": "Defence",
       "sentiment": "Neutral"
     }
   ]
