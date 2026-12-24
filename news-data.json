@@ -1,435 +1,435 @@
 {
-  "lastUpdated": "2026-12-24 00:40 UTC",
+  "lastUpdated": "2026-12-24 06:49 UTC",
   "bullishSector": "Auto",
-  "riskSector": "NBFC",
+  "riskSector": "Power",
   "emergingTheme": "Auto",
   "opportunities": [
     {
-      "headline": "Odisha clears 37 investment proposals worth \u20b984,614 crore, expects 39,095 jobs",
+      "headline": "NBCC share price gains nearly 3% on multiple project wins, MoU with Mizoram government",
+      "sector": "General",
+      "source": "Moneycontrol"
+    },
+    {
+      "headline": "Honasa Consumer surges over 129% in 2026: Why Elara still sees more upside",
+      "sector": "General",
+      "source": "Business Standard"
+    },
+    {
+      "headline": "ONGC to appeal against \u20b97.60 crore GST demand from Tamil Nadu for FY23",
+      "sector": "Oil & Gas",
+      "source": "Business Standard"
+    },
+    {
+      "headline": "Paytm parent clears \u20b911 crore investment plan for financial services arm",
+      "sector": "General",
+      "source": "Business Standard"
+    },
+    {
+      "headline": "Gold, silver ETFs: Where is physical metal backing your investment stored? SEBI changes vaulting rules",
+      "sector": "Metal",
+      "source": "Livemint"
+    },
+    {
+      "headline": "Aditya Mittal's Westview closes Rajasthan Royals deal, Poonawalla takes 19%",
+      "sector": "General",
+      "source": "Business Standard"
+    },
+    {
+      "headline": "Rupee falls 13 paise to 92.95 against US dollar during early trade",
+      "sector": "General",
+      "source": "Business Standard"
+    },
+    {
+      "headline": "Trump backs Israel against Hamas, expects Israeli pullback from Syria",
+      "sector": "General",
+      "source": "Business Standard"
+    },
+    {
+      "headline": "Rupee falls 13 paise to 92.95 against US dollar in early trade",
       "sector": "General",
       "source": "BusinessLine"
     },
     {
-      "headline": "Banking Bill 2026: From 49% foreign investment cap to removal of employee directors, why signatories want it withdrawn",
-      "sector": "Banking",
-      "source": "Livemint"
-    },
-    {
-      "headline": "Samriddhi 2026: 'UP best-suited state to cash in on recent trade deals'",
+      "headline": "Trump says he and Israel's Eisenkot have no immediate plan' for new military action against Iran",
       "sector": "General",
-      "source": "Business Standard"
-    },
-    {
-      "headline": "Gold price fall may slow Muthoot, Manappuram, IIFL Finance loan growth to 13-15% in FY27: Jefferies",
-      "sector": "NBFC",
-      "source": "Livemint"
-    },
-    {
-      "headline": "'Infra expansion, robust law & order prerequisites for development'",
-      "sector": "Auto",
-      "source": "Business Standard"
-    },
-    {
-      "headline": "Sebi examining mutual fund managers' investments in Sagar Defence IPO",
-      "sector": "Defence",
-      "source": "Business Standard"
-    },
-    {
-      "headline": "Growing CDMO business may drive healthy earnings growth for Laurus Labs",
-      "sector": "General",
-      "source": "Business Standard"
-    },
-    {
-      "headline": "Wow! Momo enters India's burger market with Drip Burger; mulls \u20b950 crore investment to take on McDonald's, Burger King",
-      "sector": "General",
-      "source": "Livemint"
-    },
-    {
-      "headline": "JSW Group proposes EV manufacturing hub in Singur, plans \u20b945,000 crore investment",
-      "sector": "Auto",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "Sagar Defence IPO: Autonomous growth, at premium valuations",
-      "sector": "Defence",
       "source": "BusinessLine"
     }
   ],
   "risks": [
     {
-      "headline": "Weekly Rupee view: More weakness on the cards",
-      "sector": "General",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "IIFL Finance shares shed 15% in two days; JPMorgan downgrades the stock",
-      "sector": "NBFC",
+      "headline": "India targets 24x7 affordable power but \u20b97 trn discoms' losses pose hurdle",
+      "sector": "Power",
       "source": "Business Standard"
     },
     {
-      "headline": "Crude surge, elevated US yields and rupee weakness deepen sell-off in Indian equities",
-      "sector": "Auto",
+      "headline": "India targets 24x7 affordable power in 2027, but \u20b97 lakh cr discoms' losses pose hurdle",
+      "sector": "Power",
       "source": "BusinessLine"
     },
     {
-      "headline": "Can foreigners and OCI cardholders protest in India? What the law says",
+      "headline": "12 killed, 20 injured after Pakistan strikes civilian homes in Afghanistan",
       "sector": "General",
       "source": "Business Standard"
     },
     {
-      "headline": "Sensex today | Stock Market Highlights: Sensex falls 446 points, Nifty closes below 25,500; broader market weakens",
-      "sector": "Defence",
+      "headline": "Tata Capital eyes dollar debt sale in 2027, bankers say",
+      "sector": "Banking",
       "source": "BusinessLine"
+    },
+    {
+      "headline": "Oyo parent Prism moves to repay \u20b92,500 crore debt using IPO proceeds",
+      "sector": "General",
+      "source": "Business Standard"
     }
   ],
   "news": [
     {
-      "headline": "Hocco raises \u20b9460 crore from Sofina, targets pan-India presence by 2028",
+      "headline": "India targets 24x7 affordable power but \u20b97 trn discoms' losses pose hurdle",
       "source": "Business Standard",
-      "published": "2026-12-23T00:35:47Z",
-      "sector": "General",
-      "sentiment": "Neutral"
+      "published": "2026-12-23T06:47:35Z",
+      "sector": "Power",
+      "sentiment": "Negative"
     },
     {
-      "headline": "India\u2019s electronics production touches \u20b913.11 lakh crore, exports reach \u20b94.24 lakh crore",
-      "source": "BusinessLine",
-      "published": "2026-12-22T23:10:48Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Odisha clears 37 investment proposals worth \u20b984,614 crore, expects 39,095 jobs",
-      "source": "BusinessLine",
-      "published": "2026-12-22T23:00:40Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "S&P cuts Nvidia\u2019s credit rating to AA- over management oversight failures",
-      "source": "BusinessLine",
-      "published": "2026-12-22T22:26:09Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Feds, 2 states sue Roblox and accuse the popular game of deceiving parents that it is safe for kids",
+      "headline": "BharatPe gets RBI nod for offline and online payments: What it means for its 2 crore merchants",
       "source": "Livemint",
-      "published": "2026-12-22T19:49:53Z",
+      "published": "2026-12-23T06:44:12Z",
       "sector": "General",
       "sentiment": "Neutral"
     },
     {
-      "headline": "Electronics production rises sevenfold to \u20b913.11 trn in FY26: Meity",
-      "source": "Business Standard",
-      "published": "2026-12-22T18:46:36Z",
-      "sector": "Auto",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Banking Bill 2026: From 49% foreign investment cap to removal of employee directors, why signatories want it withdrawn",
+      "headline": "CM Kamal Yojana: How to check application, payment status online - Step by step guide for \u20b910000 amount",
       "source": "Livemint",
-      "published": "2026-12-22T18:19:59Z",
-      "sector": "Banking",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Samriddhi 2026: 'UP best-suited state to cash in on recent trade deals'",
-      "source": "Business Standard",
-      "published": "2026-12-22T18:18:25Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Dubai's residential property market retains sheen; buyers more choosy",
-      "source": "Business Standard",
-      "published": "2026-12-22T18:15:11Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "How charging \u20b930 for a carry bag cost Red Tape \u20b915,000, plus \u20b911,000 in consumer court litigation expenses - know case",
-      "source": "Livemint",
-      "published": "2026-12-22T17:51:08Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Gold price fall may slow Muthoot, Manappuram, IIFL Finance loan growth to 13-15% in FY27: Jefferies",
-      "source": "Livemint",
-      "published": "2026-12-22T17:50:20Z",
-      "sector": "NBFC",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "'Infra expansion, robust law & order prerequisites for development'",
-      "source": "Business Standard",
-      "published": "2026-12-22T17:38:51Z",
-      "sector": "Auto",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Sebi examining mutual fund managers' investments in Sagar Defence IPO",
-      "source": "Business Standard",
-      "published": "2026-12-22T17:36:35Z",
-      "sector": "Defence",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "FTAs will open up new global mkts for MSMEs: Deputy CM Keshav Prasad Maurya",
-      "source": "Business Standard",
-      "published": "2026-12-22T17:35:59Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Fintech funding finds a new route: The public markets gain traction",
-      "source": "Business Standard",
-      "published": "2026-12-22T17:31:42Z",
+      "published": "2026-12-23T06:41:52Z",
       "sector": "Insurance",
       "sentiment": "Neutral"
     },
     {
-      "headline": "Sheikh Hasina announces possible return to Bangladesh between Dec 25 and 27",
-      "source": "Business Standard",
-      "published": "2026-12-22T17:27:38Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Odisha clears 37 projects worth \u20b984,614 crore, bets big on emerging sectors",
-      "source": "Business Standard",
-      "published": "2026-12-22T17:26:21Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Trump, Israel's Eisenkot to meet for first time, with Iran, Gaza on agenda",
-      "source": "Business Standard",
-      "published": "2026-12-22T17:10:04Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Silver outlook for 2027: What existing and new investors should know",
-      "source": "Business Standard",
-      "published": "2026-12-22T16:47:55Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "CFO Story Club puts tough financial questions to India\u2019s finance leaders",
-      "source": "BusinessLine",
-      "published": "2026-12-22T16:44:39Z",
-      "sector": "NBFC",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Growing CDMO business may drive healthy earnings growth for Laurus Labs",
-      "source": "Business Standard",
-      "published": "2026-12-22T16:40:21Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "US recession risk rises in 2027, though economic fundamentals remain sound",
-      "source": "Business Standard",
-      "published": "2026-12-22T16:38:03Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "India's climate finance taxonomy needs banks to turn standards into funding",
-      "source": "Business Standard",
-      "published": "2026-12-22T16:34:13Z",
+      "headline": "Gold price forecast 2027: Can bullion rebound to $5,000? What UBS, Morgan Stanley, Goldman, World Bank and others expect",
+      "source": "Livemint",
+      "published": "2026-12-23T06:39:12Z",
       "sector": "Banking",
       "sentiment": "Neutral"
     },
     {
-      "headline": "Wow! Momo enters India's burger market with Drip Burger; mulls \u20b950 crore investment to take on McDonald's, Burger King",
-      "source": "Livemint",
-      "published": "2026-12-22T16:31:08Z",
+      "headline": "NBCC share price gains nearly 3% on multiple project wins, MoU with Mizoram government",
+      "source": "Moneycontrol",
+      "published": "2026-12-23T06:32:36Z",
       "sector": "General",
       "sentiment": "Positive"
     },
     {
-      "headline": "A91 Partners invests \u20b9250 crore in premium kitchenware maker Bergner India",
+      "headline": "Honasa Consumer surges over 129% in 2026: Why Elara still sees more upside",
       "source": "Business Standard",
-      "published": "2026-12-22T16:25:31Z",
+      "published": "2026-12-23T06:31:46Z",
       "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Where did mutual fund, SIP investors invest in 2026? How flexi, small and mid-cap funds attracted equity inflows",
-      "source": "Livemint",
-      "published": "2026-12-22T16:24:33Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Top Business & Market Headlines Today \u2014 BL Morning Report, December 23, 2026",
-      "source": "BusinessLine",
-      "published": "2026-12-22T16:07:51Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Needed, one closing price for both markets",
-      "source": "BusinessLine",
-      "published": "2026-12-22T16:05:56Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "JSW Group proposes EV manufacturing hub in Singur, plans \u20b945,000 crore investment",
-      "source": "BusinessLine",
-      "published": "2026-12-22T16:02:10Z",
-      "sector": "Auto",
       "sentiment": "Positive"
     },
     {
-      "headline": "SEBI probes SpiceJet auditor\u2019s resignation amid financial troubles",
+      "headline": "J&K\u2019s new business reforms expected to ease operations for existing industries",
       "source": "BusinessLine",
-      "published": "2026-12-22T15:59:03Z",
+      "published": "2026-12-23T06:27:27Z",
       "sector": "General",
       "sentiment": "Neutral"
     },
     {
-      "headline": "Budget should deliver booster shot to R&D",
-      "source": "BusinessLine",
-      "published": "2026-12-22T15:45:57Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Turn BRO into defence PSU to improve efficiency, says parliamentary panel",
+      "headline": "ONGC to appeal against \u20b97.60 crore GST demand from Tamil Nadu for FY23",
       "source": "Business Standard",
-      "published": "2026-12-22T15:44:59Z",
-      "sector": "Defence",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "\u2018Onus is on Indian industry to take advantage of the FTAs\u2019",
-      "source": "BusinessLine",
-      "published": "2026-12-22T15:44:47Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "SEBI scraps additional FPI disclosures, overhauls SME IPO norms",
-      "source": "BusinessLine",
-      "published": "2026-12-22T15:41:33Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Mainrose raises \u20b915 crore in seed funding round led by Unilever Ventures",
-      "source": "Business Standard",
-      "published": "2026-12-22T15:39:22Z",
-      "sector": "Auto",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "India-Canada CEPA to boost seafood exports, open up value-added market opportunities: MPEDA",
-      "source": "BusinessLine",
-      "published": "2026-12-22T15:38:44Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "ICAI suggests joint return for married couples, parabolic rate structure for HNIs",
-      "source": "BusinessLine",
-      "published": "2026-12-22T15:33:12Z",
-      "sector": "Insurance",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Commerce and diplomacy in oil",
-      "source": "BusinessLine",
-      "published": "2026-12-22T15:18:43Z",
+      "published": "2026-12-23T06:24:54Z",
       "sector": "Oil & Gas",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Allianz Jio Reinsurance raises \u20b9200 crore from JV partners via rights issue",
-      "source": "Business Standard",
-      "published": "2026-12-22T15:16:51Z",
-      "sector": "Insurance",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "PSB Reform Bill: Higher FDI, unchanged voting rights dampen investor interest",
-      "source": "BusinessLine",
-      "published": "2026-12-22T15:14:06Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Oswal Cables to launch \u20b9435-crore IPO on December 28, sets price band",
-      "source": "Business Standard",
-      "published": "2026-12-22T15:03:28Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Sagar Defence IPO: Autonomous growth, at premium valuations",
-      "source": "BusinessLine",
-      "published": "2026-12-22T14:57:52Z",
-      "sector": "Defence",
       "sentiment": "Positive"
     },
     {
-      "headline": "India recognises 2.65 lakh startups across 55-plus industries till November 2026",
+      "headline": "India targets 24x7 affordable power in 2027, but \u20b97 lakh cr discoms' losses pose hurdle",
       "source": "BusinessLine",
-      "published": "2026-12-22T14:57:38Z",
-      "sector": "General",
+      "published": "2026-12-23T06:16:27Z",
+      "sector": "Power",
+      "sentiment": "Negative"
+    },
+    {
+      "headline": "Force Motors zooms 35% in one month; stock hits new high in tepid market",
+      "source": "Business Standard",
+      "published": "2026-12-23T06:11:41Z",
+      "sector": "Auto",
       "sentiment": "Neutral"
     },
     {
-      "headline": "Delhi HC asks Excitel, former CEO Raina to amicably settle contract dispute",
+      "headline": "Paytm parent clears \u20b911 crore investment plan for financial services arm",
       "source": "Business Standard",
-      "published": "2026-12-22T14:57:34Z",
+      "published": "2026-12-23T05:54:22Z",
       "sector": "General",
       "sentiment": "Positive"
     },
     {
-      "headline": "Bima Sugam to roll out health, life policies before focusing on servicing,claims",
-      "source": "Livemint",
-      "published": "2026-12-22T14:53:38Z",
-      "sector": "Insurance",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Scaler plans \u20b93,000-crore investment in AI education infrastructure over 30 years",
-      "source": "BusinessLine",
-      "published": "2026-12-22T14:50:15Z",
-      "sector": "Infrastructure",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "TRAI puts all domestic leased circuit rates under forbearance",
-      "source": "BusinessLine",
-      "published": "2026-12-22T14:49:18Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Mt K Kapital, Marubeni launch $450 million fund for residential real estate",
+      "headline": "Vedanta Aluminium shares surge nearly 3% on \u20b93,400-crore buyback bonanza",
       "source": "Business Standard",
-      "published": "2026-12-22T14:46:28Z",
+      "published": "2026-12-23T05:42:18Z",
       "sector": "General",
       "sentiment": "Neutral"
     },
     {
-      "headline": "Weekly Rupee view: More weakness on the cards",
-      "source": "BusinessLine",
-      "published": "2026-12-22T14:44:42Z",
+      "headline": "12 killed, 20 injured after Pakistan strikes civilian homes in Afghanistan",
+      "source": "Business Standard",
+      "published": "2026-12-23T05:35:42Z",
       "sector": "General",
       "sentiment": "Negative"
     },
     {
-      "headline": "Aditya Birla Group completes Rs 17,200-cr Sprng Energy acquisition from Shell",
+      "headline": "H-1B visa: US firms face $55,000 hiring cost per worker, before salary",
+      "source": "Business Standard",
+      "published": "2026-12-23T05:34:54Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Madras HC restrains Foxconn over alleged Tata Sierra design copy: What the court said about striking similarities",
+      "source": "Livemint",
+      "published": "2026-12-23T05:33:49Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "National Farmers' Day 2026: Date, history, importance and significance",
+      "source": "Business Standard",
+      "published": "2026-12-23T05:32:12Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Poly Medicure rallies 28% in 9 days; Motilal Oswal initiates 'buy' rating",
+      "source": "Business Standard",
+      "published": "2026-12-23T05:28:09Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Gujarat to host Global Drone Summit alongside Vibrant Gujarat on Jan 11-12, 2027",
       "source": "BusinessLine",
-      "published": "2026-12-22T14:43:34Z",
+      "published": "2026-12-23T05:26:25Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Nifty Prediction Today \u2013 December 23, 2026: Nifty futures: Bears gain strength",
+      "source": "BusinessLine",
+      "published": "2026-12-23T05:23:51Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Gold, silver ETFs: Where is physical metal backing your investment stored? SEBI changes vaulting rules",
+      "source": "Livemint",
+      "published": "2026-12-23T05:23:13Z",
+      "sector": "Metal",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Svatantra Microfin lists at 2% premium, Sillverton Industries sees tepid start",
+      "source": "BusinessLine",
+      "published": "2026-12-23T05:18:35Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "8th Pay Commission salary hike: Employees may get arrears in two parts, but not on allowances, says Axis Bank report",
+      "source": "Livemint",
+      "published": "2026-12-23T05:15:02Z",
+      "sector": "Banking",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "'We'll see': Trump on bill seeking curbs on AI chip exports to China",
+      "source": "Business Standard",
+      "published": "2026-12-23T05:07:35Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Bengaluru gold rate today, 23 December: Check 24K, 22K and 18K prices per 10 grams and the latest weekly price change!",
+      "source": "Livemint",
+      "published": "2026-12-23T04:56:41Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Maruti Suzuki shares dip as fire incident may hurt production by 35k units",
+      "source": "Business Standard",
+      "published": "2026-12-23T04:50:15Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Ratnaveer, Hubtown, AGI Infra, Motisons tank 20% for second straight day",
+      "source": "Business Standard",
+      "published": "2026-12-23T04:45:20Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Tata Capital eyes dollar debt sale in 2027, bankers say",
+      "source": "BusinessLine",
+      "published": "2026-12-23T04:38:28Z",
+      "sector": "Banking",
+      "sentiment": "Negative"
+    },
+    {
+      "headline": "Aditya Mittal's Westview closes Rajasthan Royals deal, Poonawalla takes 19%",
+      "source": "Business Standard",
+      "published": "2026-12-23T04:35:54Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Tepid debut! Sillverton Industries shares list at 1% discount to IPO price",
+      "source": "Business Standard",
+      "published": "2026-12-23T04:32:23Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Svatantra Microfin shares see muted debut, list at nearly 2% premium",
+      "source": "Business Standard",
+      "published": "2026-12-23T04:31:55Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Rupee falls 13 paise to 92.95 against US dollar during early trade",
+      "source": "Business Standard",
+      "published": "2026-12-23T04:27:54Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Oyo parent Prism moves to repay \u20b92,500 crore debt using IPO proceeds",
+      "source": "Business Standard",
+      "published": "2026-12-23T04:25:23Z",
+      "sector": "General",
+      "sentiment": "Negative"
+    },
+    {
+      "headline": "Sebi to probe SpiceJet auditors resignation: Chairman Tuhin Kanta Pandey",
+      "source": "Business Standard",
+      "published": "2026-12-23T04:18:13Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Trump backs Israel against Hamas, expects Israeli pullback from Syria",
+      "source": "Business Standard",
+      "published": "2026-12-23T04:18:07Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Craftsman Automation to sell identified manufacturing assets of Sunbeam subsidiary to Global Autotech for \u20b955 crore",
+      "source": "BusinessLine",
+      "published": "2026-12-23T04:16:30Z",
+      "sector": "Auto",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Rupee falls 13 paise to 92.95 against US dollar in early trade",
+      "source": "BusinessLine",
+      "published": "2026-12-23T04:16:02Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Bosch shares jump 5% after 1:5 stock split, 3:1 bonus issue adjustment",
+      "source": "Business Standard",
+      "published": "2026-12-23T04:08:20Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Sensex, Nifty slip as Tech Mahindra drags",
+      "source": "BusinessLine",
+      "published": "2026-12-23T04:03:44Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Gold, silver prices today, 23 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
+      "source": "Livemint",
+      "published": "2026-12-23T03:55:36Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "IPO Listing LIVE Updates: Svatantra Microfin, Sillverton Industries debut on NSE, BSE today",
+      "source": "BusinessLine",
+      "published": "2026-12-23T03:45:50Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "US spy agencies share intelligence with rop AI firms in race with China",
+      "source": "Business Standard",
+      "published": "2026-12-23T03:43:03Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "S&P cuts Nvidia's credit rating by one notch on management 'failure'",
+      "source": "Business Standard",
+      "published": "2026-12-23T03:43:00Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "China's scrappy AI industry rewires for a world without Nvidia chips",
+      "source": "Business Standard",
+      "published": "2026-12-23T03:31:30Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Trump says he and Israel's Eisenkot have no immediate plan' for new military action against Iran",
+      "source": "BusinessLine",
+      "published": "2026-12-23T03:12:09Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "India\u2019s creators may face a tougher fight for attention in 2027",
+      "source": "Livemint",
+      "published": "2026-12-23T03:00:59Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Chhattisgarh rejigs panel to address 15-point demands of tribal community",
+      "source": "Business Standard",
+      "published": "2026-12-23T02:47:08Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Divi's Labs, Acutaas, Data Patterns: Chadan Taparia is bullish on 3 stocks",
+      "source": "Business Standard",
+      "published": "2026-12-23T02:43:31Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Sensex, Nifty seen opening flat; crude oil at $94 dents sentiment",
+      "source": "BusinessLine",
+      "published": "2026-12-23T02:34:14Z",
+      "sector": "Oil & Gas",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Stocks to watch: NBCC, L&T, BLS International, Vedanta Aluminium, Cupid",
+      "source": "Business Standard",
+      "published": "2026-12-23T02:33:32Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Some investors are taking more risk than they realise: Swarup Mohanty",
+      "source": "Business Standard",
+      "published": "2026-12-23T02:31:15Z",
       "sector": "General",
       "sentiment": "Neutral"
     }
