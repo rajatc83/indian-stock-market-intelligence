@@ -1,61 +1,66 @@
 {
-  "lastUpdated": "2026-12-26 00:39 UTC",
+  "lastUpdated": "2026-12-26 06:37 UTC",
   "bullishSector": "Auto",
-  "riskSector": "FMCG",
+  "riskSector": "Renewables",
   "emergingTheme": "Auto",
   "opportunities": [
     {
-      "headline": "Charter Sues LA Lakers to Get Out of Local TV Broadcast Deal",
-      "sector": "Infrastructure",
+      "headline": "India-US trade deal: IIFT chief seeks 10% tariff parity for labour-intensive sectors",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "Greaves Cotton targets \u20b95,000 crore \u2018core\u2019 revenue by 2030 with 16-18% annual growth",
+      "sector": "Auto",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "India needs \u20b92.5 trn annual investment in renewables to meet 500-GW target",
+      "sector": "Renewables",
+      "source": "Business Standard"
+    },
+    {
+      "headline": "India needs \u20b92.5 lakh cr annual investment in renewables from 2027 to meet 500-GW target",
+      "sector": "Renewables",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "Retail sector eyes 10% growth in 2027 as smaller cities, AI and quick commerce drive expansion",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "Indian retail sector eyes 10% growth in 2027 as smaller cities drive demand",
+      "sector": "General",
+      "source": "Business Standard"
+    },
+    {
+      "headline": "5 money things to do at right time: Buying gold, term insurance, health insurance, SIP investment, credit card shopping",
+      "sector": "Insurance",
       "source": "Livemint"
     },
     {
-      "headline": "Gwalior telecom hub to create 20,000 jobs, attract \u20b95,000 crore investment",
+      "headline": "Kamarajar Port Ltd signs 30-year pact with Bothra Shipping to upgrade and operate general cargo berth-1",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "Rupee may trade at 92-94 per dollar as strong dollar, year-end demand weigh: UBI",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "Telecom firms plan investments, over 900 jobs at Gwalior manufacturing zone",
       "sector": "Telecom",
-      "source": "Business Standard"
-    },
-    {
-      "headline": "India's $6.6 trn trade gateway: Turning deals into domestic resilience",
-      "sector": "General",
-      "source": "Business Standard"
-    },
-    {
-      "headline": "SC orders no coercive steps against Kolathur residents",
-      "sector": "General",
       "source": "BusinessLine"
-    },
-    {
-      "headline": "Centre explores patent regime changes to speed up approvals and protection",
-      "sector": "General",
-      "source": "Business Standard"
-    },
-    {
-      "headline": "India\u2019s EU trade deal risks undoing its \u20b94,150-crore EV manufacturing pitch",
-      "sector": "Auto",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "Madras HC orders forensic audit of seven TN temples",
-      "sector": "Auto",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "India approves new bilateral investment treaty model, cuts arbitration wait to one year",
-      "sector": "General",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "Private capex poised to gain momentum on strong corporate balance sheets: RBI Bulletin",
-      "sector": "General",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "Worried about rising abuse, Meity takes biggest step yet against online bullies",
-      "sector": "General",
-      "source": "Livemint"
     }
   ],
   "risks": [
+    {
+      "headline": "Oil industry seeks removal of windfall tax on fuel exports",
+      "sector": "Renewables",
+      "source": "BusinessLine"
+    },
     {
       "headline": "Markets fall nearly 2% this week as global cues sour investor sentiment",
       "sector": "General",
@@ -75,29 +80,198 @@
       "headline": "Shapoorji Pallonji repays \u20b91,800 crore debt using fresh bond proceeds",
       "sector": "General",
       "source": "BusinessLine"
-    },
-    {
-      "headline": "Sarvam AI loss widens to \u20b9366 cr in FY26; GPU, infra spend at \u20b9340 crore",
-      "sector": "General",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "Nifty, Sensex fall 1% as selling hits IT, FMCG before Christmas",
-      "sector": "FMCG",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "Foreign tourist arrivals in India slip below 2024 peak; tourism forex earnings also decline",
-      "sector": "Defence",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "RBI repo rate may rise to 6.5% in 2027: Axis MF shares how mutual fund investors should position their debt portfolios",
-      "sector": "General",
-      "source": "Livemint"
     }
   ],
   "news": [
+    {
+      "headline": "India-US trade deal: IIFT chief seeks 10% tariff parity for labour-intensive sectors",
+      "source": "BusinessLine",
+      "published": "2026-12-25T06:33:02Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Greaves Cotton targets \u20b95,000 crore \u2018core\u2019 revenue by 2030 with 16-18% annual growth",
+      "source": "BusinessLine",
+      "published": "2026-12-25T06:32:46Z",
+      "sector": "Auto",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Can Trump stop American companies from moving white-collar jobs abroad?",
+      "source": "Business Standard",
+      "published": "2026-12-25T06:30:27Z",
+      "sector": "Infrastructure",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Cars24 eyes \u20b940,000 crore revenue by FY31 as India\u2019s used-car market accelerates",
+      "source": "BusinessLine",
+      "published": "2026-12-25T06:14:23Z",
+      "sector": "Auto",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Fuel retailers face \u20b91.4 trillion funding needs in FY27 as costs rise",
+      "source": "Business Standard",
+      "published": "2026-12-25T06:12:51Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Skyroot Aerospace\u2019s manufacturing facility takes root",
+      "source": "BusinessLine",
+      "published": "2026-12-25T06:03:29Z",
+      "sector": "Capital Goods",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "India needs \u20b92.5 trn annual investment in renewables to meet 500-GW target",
+      "source": "Business Standard",
+      "published": "2026-12-25T06:00:59Z",
+      "sector": "Renewables",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Oil industry seeks tax relief on fuel exports ahead of Budget 2027-28",
+      "source": "Business Standard",
+      "published": "2026-12-25T06:00:20Z",
+      "sector": "Oil & Gas",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "India needs \u20b92.5 lakh cr annual investment in renewables from 2027 to meet 500-GW target",
+      "source": "BusinessLine",
+      "published": "2026-12-25T05:42:04Z",
+      "sector": "Renewables",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Oil industry seeks removal of windfall tax on fuel exports",
+      "source": "BusinessLine",
+      "published": "2026-12-25T05:26:19Z",
+      "sector": "Renewables",
+      "sentiment": "Negative"
+    },
+    {
+      "headline": "Retail sector eyes 10% growth in 2027 as smaller cities, AI and quick commerce drive expansion",
+      "source": "BusinessLine",
+      "published": "2026-12-25T05:24:40Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Indian retail sector eyes 10% growth in 2027 as smaller cities drive demand",
+      "source": "Business Standard",
+      "published": "2026-12-25T05:12:26Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "5 money things to do at right time: Buying gold, term insurance, health insurance, SIP investment, credit card shopping",
+      "source": "Livemint",
+      "published": "2026-12-25T05:09:43Z",
+      "sector": "Insurance",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Bank of India cyber incident: What should you do if your account is hit by cyberattack? Know RBI's rules on refunds",
+      "source": "Livemint",
+      "published": "2026-12-25T05:05:22Z",
+      "sector": "Banking",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Trump's offshoring review puts India's fast-growing GCC industry in focus",
+      "source": "Business Standard",
+      "published": "2026-12-25T04:58:17Z",
+      "sector": "Auto",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Over a quarter of global sectors face worsening credit outlook in 2027: Fitch",
+      "source": "BusinessLine",
+      "published": "2026-12-25T04:55:39Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Trump targets white-collar job offshoring: What does it mean for India?",
+      "source": "Business Standard",
+      "published": "2026-12-25T04:24:35Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Does your child qualify for free Anthropic share? Check Trump Account eligibility, birth years and $1,000 federal grant",
+      "source": "Livemint",
+      "published": "2026-12-25T04:15:37Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Kamarajar Port Ltd signs 30-year pact with Bothra Shipping to upgrade and operate general cargo berth-1",
+      "source": "BusinessLine",
+      "published": "2026-12-25T04:10:35Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Telangana to showcase 13 new industrial policies at Davos to attract global investors",
+      "source": "BusinessLine",
+      "published": "2026-12-25T03:59:37Z",
+      "sector": "Insurance",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Govt weighs easing pilot, fleet and route rules to attract new airlines",
+      "source": "Business Standard",
+      "published": "2026-12-25T03:29:13Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Rupee may trade at 92-94 per dollar as strong dollar, year-end demand weigh: UBI",
+      "source": "BusinessLine",
+      "published": "2026-12-25T03:07:44Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Zouk raises Rs 135 crore led by Tata Capital to expand offline retail",
+      "source": "BusinessLine",
+      "published": "2026-12-25T02:41:53Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Telecom firms plan investments, over 900 jobs at Gwalior manufacturing zone",
+      "source": "BusinessLine",
+      "published": "2026-12-25T02:30:46Z",
+      "sector": "Telecom",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Trump says he'll sign Bill tightening China's access to advanced AI chips",
+      "source": "Business Standard",
+      "published": "2026-12-25T01:59:21Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Stock market holiday: Are NSE, BSE closed on December 25 for Christmas?",
+      "source": "Business Standard",
+      "published": "2026-12-25T01:47:03Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Mint Quick Edit | The capital market regulator's demat account inactivity proposal will add to investment friction",
+      "source": "Livemint",
+      "published": "2026-12-25T01:30:16Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
     {
       "headline": "Charter Sues LA Lakers to Get Out of Local TV Broadcast Deal",
       "source": "Livemint",
@@ -257,195 +431,6 @@
       "source": "BusinessLine",
       "published": "2026-12-24T16:25:11Z",
       "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Madras HC orders forensic audit of seven TN temples",
-      "source": "BusinessLine",
-      "published": "2026-12-24T16:20:32Z",
-      "sector": "Auto",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "India approves new bilateral investment treaty model, cuts arbitration wait to one year",
-      "source": "BusinessLine",
-      "published": "2026-12-24T16:14:01Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Bank of India suspends fund transfers, QR payments after suspected cyber attack: Which services are hit?",
-      "source": "Livemint",
-      "published": "2026-12-24T16:12:15Z",
-      "sector": "Banking",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Making India globally competitive",
-      "source": "BusinessLine",
-      "published": "2026-12-24T16:08:24Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Going overboard",
-      "source": "BusinessLine",
-      "published": "2026-12-24T16:00:06Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Private capex poised to gain momentum on strong corporate balance sheets: RBI Bulletin",
-      "source": "BusinessLine",
-      "published": "2026-12-24T15:51:12Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Centre\u2019s fiscal deficit widens on higher subsidy spending in H1 FY27: RBI",
-      "source": "BusinessLine",
-      "published": "2026-12-24T15:46:06Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Worried about rising abuse, Meity takes biggest step yet against online bullies",
-      "source": "Livemint",
-      "published": "2026-12-24T15:44:54Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Swan Defence bags \u20b9750 crore order to build four ships for Wilson ASA",
-      "source": "Business Standard",
-      "published": "2026-12-24T15:40:04Z",
-      "sector": "Defence",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Metal company stocks outperform Nifty on better prospects",
-      "source": "BusinessLine",
-      "published": "2026-12-24T15:34:14Z",
-      "sector": "Metal",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Did BYD\u2019s Ti7 copy the Land Rover Defender? Dutch court dismisses JLR lawsuit \u2014 what is the case?",
-      "source": "Livemint",
-      "published": "2026-12-24T15:29:58Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Inflationary pressures becoming entrenched and broad-based: RBI Bulletin",
-      "source": "Business Standard",
-      "published": "2026-12-24T15:29:50Z",
-      "sector": "Infrastructure",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "India's net FDI inflows recover to $42 mn in October on lower outflows",
-      "source": "Business Standard",
-      "published": "2026-12-24T15:13:46Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "OMCs incur \u20b988,153 cr loss on petrol, diesel sales in April-November",
-      "source": "Business Standard",
-      "published": "2026-12-24T15:10:47Z",
-      "sector": "General",
-      "sentiment": "Negative"
-    },
-    {
-      "headline": "Competitiveness, not tariffs alone, to drive gains from India's FTAs",
-      "source": "Business Standard",
-      "published": "2026-12-24T14:54:03Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "ER&D firm Quest Global files papers for \u20b910,766-crore IPO",
-      "source": "BusinessLine",
-      "published": "2026-12-24T14:52:13Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Four new six-lane elevated corridors proposed around Chennai at \u20b98,385 crore: Gadkari",
-      "source": "BusinessLine",
-      "published": "2026-12-24T14:51:28Z",
-      "sector": "Auto",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Crypto Safety in India: 7 Things Every Investor Should Check Before Trading in 2027",
-      "source": "Business Standard",
-      "published": "2026-12-24T14:51:06Z",
-      "sector": "Auto",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Gold prices face fresh pressure as Fed rate hike bets rise: Should Indian investors buy, hold or wait?",
-      "source": "Livemint",
-      "published": "2026-12-24T14:50:53Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Mahogany Singapore sells \u20b9186-crore stake in TVS Supply Chain Solutions through bulk deal",
-      "source": "BusinessLine",
-      "published": "2026-12-24T14:49:16Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Yes Bank shares jump nearly 7% as SMFG keeps door open to higher stake",
-      "source": "Business Standard",
-      "published": "2026-12-24T14:43:45Z",
-      "sector": "Banking",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "December trade deals",
-      "source": "BusinessLine",
-      "published": "2026-12-24T14:42:12Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Shapoorji Pallonji repays \u20b91,800 crore debt using fresh bond proceeds",
-      "source": "BusinessLine",
-      "published": "2026-12-24T14:38:22Z",
-      "sector": "General",
-      "sentiment": "Negative"
-    },
-    {
-      "headline": "From Japani balm to pickleball: What India shopped for on Flipkart in 2026",
-      "source": "Business Standard",
-      "published": "2026-12-24T14:35:51Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "SEBI proposes wider automated trading curbs to prevent insider trading",
-      "source": "BusinessLine",
-      "published": "2026-12-24T14:34:58Z",
-      "sector": "Auto",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Baanganga Gold, Vardaan Biotech secure SEBI's nod to launch IPOs",
-      "source": "BusinessLine",
-      "published": "2026-12-24T14:26:03Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Govt sets 35-50% localization bar for \u20b911,000 cr construction equipment scheme",
-      "source": "Livemint",
-      "published": "2026-12-24T14:25:02Z",
-      "sector": "Infrastructure",
       "sentiment": "Neutral"
     }
   ]
