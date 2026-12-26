@@ -1,9 +1,19 @@
 {
-  "lastUpdated": "2026-12-25 18:34 UTC",
+  "lastUpdated": "2026-12-26 00:39 UTC",
   "bullishSector": "Auto",
   "riskSector": "FMCG",
   "emergingTheme": "Auto",
   "opportunities": [
+    {
+      "headline": "Charter Sues LA Lakers to Get Out of Local TV Broadcast Deal",
+      "sector": "Infrastructure",
+      "source": "Livemint"
+    },
+    {
+      "headline": "Gwalior telecom hub to create 20,000 jobs, attract \u20b95,000 crore investment",
+      "sector": "Telecom",
+      "source": "Business Standard"
+    },
     {
       "headline": "India's $6.6 trn trade gateway: Turning deals into domestic resilience",
       "sector": "General",
@@ -43,16 +53,6 @@
       "headline": "Worried about rising abuse, Meity takes biggest step yet against online bullies",
       "sector": "General",
       "source": "Livemint"
-    },
-    {
-      "headline": "Swan Defence bags \u20b9750 crore order to build four ships for Wilson ASA",
-      "sector": "Defence",
-      "source": "Business Standard"
-    },
-    {
-      "headline": "Competitiveness, not tariffs alone, to drive gains from India's FTAs",
-      "sector": "General",
-      "source": "Business Standard"
     }
   ],
   "risks": [
@@ -95,14 +95,37 @@
       "headline": "RBI repo rate may rise to 6.5% in 2027: Axis MF shares how mutual fund investors should position their debt portfolios",
       "sector": "General",
       "source": "Livemint"
-    },
-    {
-      "headline": "Sarvam AI loss widens to \u20b9366 cr in FY26; GPU, infra spend at \u20b9340 cr",
-      "sector": "General",
-      "source": "Business Standard"
     }
   ],
   "news": [
+    {
+      "headline": "Charter Sues LA Lakers to Get Out of Local TV Broadcast Deal",
+      "source": "Livemint",
+      "published": "2026-12-24T23:47:31Z",
+      "sector": "Infrastructure",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Oswal Cables raises Rs 130.5 crore from Carnelian, Bandhan MF, Aditya Birla Sun Life AMC ahead of IPO",
+      "source": "Moneycontrol",
+      "published": "2026-12-24T20:44:57Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Large real estate projects may soon transform Kolkata's city skyline",
+      "source": "Business Standard",
+      "published": "2026-12-24T19:07:03Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Gwalior telecom hub to create 20,000 jobs, attract \u20b95,000 crore investment",
+      "source": "Business Standard",
+      "published": "2026-12-24T18:55:13Z",
+      "sector": "Telecom",
+      "sentiment": "Positive"
+    },
     {
       "headline": "Chatroom: Drawback on exports, refunds on defective imports and AROs",
       "source": "Business Standard",
@@ -423,34 +446,6 @@
       "source": "Livemint",
       "published": "2026-12-24T14:25:02Z",
       "sector": "Infrastructure",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Delhi Police steps up security across capital ahead of Christmas, New Year",
-      "source": "Business Standard",
-      "published": "2026-12-24T14:24:56Z",
-      "sector": "Insurance",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "WhatsApp-Arattai interoperability should be mandatory for Made-in-India platforms: Vaishnaw",
-      "source": "Moneycontrol",
-      "published": "2026-12-24T14:24:27Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "SEBI proposes wider trading restrictions ahead of mergers, acquisitions, fundraising",
-      "source": "BusinessLine",
-      "published": "2026-12-24T14:21:30Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Government says Starlink entry into India faces no regulatory discrimination",
-      "source": "BusinessLine",
-      "published": "2026-12-24T14:16:43Z",
-      "sector": "General",
       "sentiment": "Neutral"
     }
   ]
