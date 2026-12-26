@@ -1,9 +1,24 @@
 {
-  "lastUpdated": "2026-12-26 12:34 UTC",
-  "bullishSector": "Auto",
+  "lastUpdated": "2026-12-26 18:29 UTC",
+  "bullishSector": "Renewables",
   "riskSector": "NBFC",
-  "emergingTheme": "Auto",
+  "emergingTheme": "Renewables",
   "opportunities": [
+    {
+      "headline": "The case against listing of Tata Sons in the interest of India's future",
+      "sector": "General",
+      "source": "Business Standard"
+    },
+    {
+      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
+      "sector": "Infrastructure",
+      "source": "Livemint"
+    },
+    {
+      "headline": "DRDO asks Bharat Forge-led consortium to form SPV for \u20b915,000 cr AMCA prototype deal",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
     {
       "headline": "Aditya Birla Group completes Sprng Energy acquisition from Shell: Inside the \u20b917,200 cr deal; what did leadership say?",
       "sector": "General",
@@ -38,24 +53,14 @@
       "headline": "Govt extends Tata Power's Mundra plant full-capacity order until May 2027",
       "sector": "Power",
       "source": "Business Standard"
-    },
-    {
-      "headline": "Data centres, nuclear projects drive nearly half of India's capex pipeline, raise concentration risks: UBI",
-      "sector": "Defence",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "India-US trade deal: IIFT chief seeks 10% tariff parity for labour-intensive sectors",
-      "sector": "General",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "Greaves Cotton targets \u20b95,000 crore \u2018core\u2019 revenue by 2030 with 16-18% annual growth",
-      "sector": "Auto",
-      "source": "BusinessLine"
     }
   ],
   "risks": [
+    {
+      "headline": "Why Nvidia\u2019s $70 billion AI spending spree could slow in 2027 after S&P downgrade, chip probe",
+      "sector": "General",
+      "source": "Livemint"
+    },
     {
       "headline": "Gold price fall raises risks for NBFCs with exposure to gold loans",
       "sector": "NBFC",
@@ -80,24 +85,275 @@
       "headline": "Oil industry seeks removal of windfall tax on fuel exports",
       "sector": "Renewables",
       "source": "BusinessLine"
-    },
-    {
-      "headline": "Markets fall nearly 2% this week as global cues sour investor sentiment",
-      "sector": "General",
-      "source": "Business Standard"
-    },
-    {
-      "headline": "OMCs face \u20b91.4 trn funding need in FY27; debt may rise:CareEdge",
-      "sector": "General",
-      "source": "Business Standard"
-    },
-    {
-      "headline": "OMCs incur \u20b988,153 cr loss on petrol, diesel sales in April-November",
-      "sector": "General",
-      "source": "Business Standard"
     }
   ],
   "news": [
+    {
+      "headline": "Telecom: Amit Shah lays foundation stone for Asia\u2019s first TMZ in Gwalior, project expected to create up to 19,000 jobs",
+      "source": "Livemint",
+      "published": "2026-12-25T18:26:47Z",
+      "sector": "Telecom",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Andhra Pradesh CM launches Red Balloon's near-space tech projects",
+      "source": "Business Standard",
+      "published": "2026-12-25T18:05:47Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Top Stocks for 2027: Ten value picks to consider in the new year",
+      "source": "Business Standard",
+      "published": "2026-12-25T18:03:01Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "The case against listing of Tata Sons in the interest of India's future",
+      "source": "Business Standard",
+      "published": "2026-12-25T17:42:02Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "AI's growing power: Why humanity has no precedent for what comes next",
+      "source": "Business Standard",
+      "published": "2026-12-25T17:37:26Z",
+      "sector": "Power",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "China puts economic stability ahead of much-needed structural reforms",
+      "source": "Business Standard",
+      "published": "2026-12-25T17:31:09Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Indian Railways turns to private funding for first time under HAM model for \u20b911,220 cr Odisha projects- What it means",
+      "source": "Livemint",
+      "published": "2026-12-25T17:13:18Z",
+      "sector": "Railways",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Indian Railways' first PPP-HAM projects: Two new Odisha rail corridors get Cabinet nod, to connect 32 coal blocks",
+      "source": "Livemint",
+      "published": "2026-12-25T17:01:39Z",
+      "sector": "Railways",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Finance minister outlines five markers for India's 2047 development goal",
+      "source": "Business Standard",
+      "published": "2026-12-25T16:57:10Z",
+      "sector": "NBFC",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Straive files papers for \u20b93,000 cr IPO; Vertis Infra Trust seeks nod",
+      "source": "Business Standard",
+      "published": "2026-12-25T16:53:12Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Carlyle-backed Quest Global files draft papers for \u20b910.7K crore listing",
+      "source": "Business Standard",
+      "published": "2026-12-25T16:48:48Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Sebi's certification reset gives SIF distribution a boost, enrolments rise",
+      "source": "Business Standard",
+      "published": "2026-12-25T16:42:58Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "India's premium over emerging-market peers widens despite valuation dip",
+      "source": "Business Standard",
+      "published": "2026-12-25T16:39:58Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Why is UAE's \u2018Spy Sheikh\u2019 giving up 49% stake in Trump's proposed crypto bank? Here's what changed",
+      "source": "Livemint",
+      "published": "2026-12-25T16:09:09Z",
+      "sector": "Banking",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "\u20b92.59 lakh rent, \u20b91.09 lakh for domestic help: Indian couple in Barcelona spends \u20b96 lakh a month\u2014still invests \u20b97.8 lakh",
+      "source": "Livemint",
+      "published": "2026-12-25T15:12:42Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "With failed monsoons, Tamil Nadu Inc braces for water stress ahead of summer",
+      "source": "BusinessLine",
+      "published": "2026-12-25T15:12:12Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Implications of Himachal\u2019s pharma setback",
+      "source": "BusinessLine",
+      "published": "2026-12-25T15:06:26Z",
+      "sector": "Defence",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Ionic Wealth sees big opportunity in \u20b91\u201325 crore investor segment",
+      "source": "BusinessLine",
+      "published": "2026-12-25T15:04:38Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "SEBI\u2019s SME IPO overhaul to ease fundraising, but liquidity concerns remain",
+      "source": "BusinessLine",
+      "published": "2026-12-25T15:03:50Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Atmanirbhar Bharat must extend beyond food, energy security: FM Nirmala Sitharaman",
+      "source": "BusinessLine",
+      "published": "2026-12-25T14:57:09Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Why CSR must go beyond monuments",
+      "source": "BusinessLine",
+      "published": "2026-12-25T14:47:43Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "India could rank among the top five global gin markets: William Grant & Sons\u2019 Kartik Mohindra",
+      "source": "BusinessLine",
+      "published": "2026-12-25T14:43:51Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
+      "source": "Livemint",
+      "published": "2026-12-25T14:34:35Z",
+      "sector": "Infrastructure",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Two ECL officials suspended over Chinakuri blast; rescue at crucial stage",
+      "source": "Business Standard",
+      "published": "2026-12-25T14:15:47Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "India\u2019s oil demand likely to grow by 410,000 barrels/day in 2027: OPEC",
+      "source": "BusinessLine",
+      "published": "2026-12-25T14:05:25Z",
+      "sector": "Oil & Gas",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "DRDO asks Bharat Forge-led consortium to form SPV for \u20b915,000 cr AMCA prototype deal",
+      "source": "BusinessLine",
+      "published": "2026-12-25T13:44:48Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Unacademy co-founders Roman Saini, Sumit Jain launch Longshot Capital; \u20b9700 cr fund to back AI and deeptech startups",
+      "source": "Livemint",
+      "published": "2026-12-25T13:35:50Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Punjab and Haryana HC stays Bhagwant Mann's cash scheme: Why did court put \u20b99,300 crore plan on hold? What did CM say?",
+      "source": "Livemint",
+      "published": "2026-12-25T13:32:02Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Ionic Wealth sees big opportunity in \u20b91\u201325 crore investor segment",
+      "source": "BusinessLine",
+      "published": "2026-12-25T13:28:15Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "ICAI suggests concessional tax regime for partnership firms, LLPs in Union Budget",
+      "source": "BusinessLine",
+      "published": "2026-12-25T13:21:47Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "EQT-backed Straive files DRHP for \u20b93,000 crore IPO; entire issue to be OFS \u2014 check details",
+      "source": "Livemint",
+      "published": "2026-12-25T13:20:54Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Why Nvidia\u2019s $70 billion AI spending spree could slow in 2027 after S&P downgrade, chip probe",
+      "source": "Livemint",
+      "published": "2026-12-25T13:17:38Z",
+      "sector": "General",
+      "sentiment": "Negative"
+    },
+    {
+      "headline": "Google\u2019s Vizag bet, A third subsea gateway for India, built on green power and local talent",
+      "source": "BusinessLine",
+      "published": "2026-12-25T13:04:54Z",
+      "sector": "Power",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Skyroot begins work on \u20b9400 crore rocket campus in Tirupati",
+      "source": "BusinessLine",
+      "published": "2026-12-25T12:54:09Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Nifty likely to end 2026 in the red, for the first time since 2015",
+      "source": "BusinessLine",
+      "published": "2026-12-25T12:52:38Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "He chose Himachal over Germany: How an architect turned a \u20b915,000 salary into a \u20b93 crore business",
+      "source": "Livemint",
+      "published": "2026-12-25T12:45:16Z",
+      "sector": "Defence",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Skyroot to build \u20b9400 crore Tirupati campus to scale up rocket production",
+      "source": "Business Standard",
+      "published": "2026-12-25T12:36:31Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "GTRI says India should stay out of US offshoring debate, let American firms defend their interests",
+      "source": "BusinessLine",
+      "published": "2026-12-25T12:36:02Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
     {
       "headline": "Gold price fall raises risks for NBFCs with exposure to gold loans",
       "source": "Business Standard",
@@ -179,272 +435,6 @@
       "headline": "RBI turns net seller of dollars in October, sells $23.84 billion",
       "source": "BusinessLine",
       "published": "2026-12-25T11:03:22Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "China urges Trump to block US chip bill, warns of 'resolute' countermeasures",
-      "source": "BusinessLine",
-      "published": "2026-12-25T10:52:56Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Indian CEOs upbeat on growth, 92% expect to increase hiring: KPMG survey",
-      "source": "Business Standard",
-      "published": "2026-12-25T10:40:18Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Air-cooled, clean-powered is how Google plans to build its 1-GW Vizag AI hub",
-      "source": "BusinessLine",
-      "published": "2026-12-25T10:31:09Z",
-      "sector": "Power",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Corporate bond issuances may not be met with adequate demand",
-      "source": "BusinessLine",
-      "published": "2026-12-25T10:29:28Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Flipkart Minutes orders surge 4x, crosses 1,300 dark stores: interim CEO",
-      "source": "Livemint",
-      "published": "2026-12-25T10:06:46Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Tiruppur exports to US, EU markets may grow 15-20% in three years: TEA President KM Subramanian",
-      "source": "BusinessLine",
-      "published": "2026-12-25T10:04:30Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "From political leaders to cultural icons: Notable deaths worldwide in 2026",
-      "source": "Business Standard",
-      "published": "2026-12-25T09:27:29Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Notable Indians who died in 2026: Asha Bhosle, Ajit Pawar and A M Naik",
-      "source": "Business Standard",
-      "published": "2026-12-25T09:01:33Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Merger synergies, bed additions to drive growth at Aster DM Quality Care",
-      "source": "Business Standard",
-      "published": "2026-12-25T09:01:11Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "How to organise your bank accounts to limit risk of cyber fraud, losses",
-      "source": "Business Standard",
-      "published": "2026-12-25T09:00:35Z",
-      "sector": "Banking",
-      "sentiment": "Negative"
-    },
-    {
-      "headline": "Gold, silver forecast 2027: Government debt, not US Fed rate moves, could become bigger price driver for yellow metal",
-      "source": "Livemint",
-      "published": "2026-12-25T08:19:27Z",
-      "sector": "Metal",
-      "sentiment": "Negative"
-    },
-    {
-      "headline": "Straive files draft papers for \u20b93,000-cr IPO",
-      "source": "BusinessLine",
-      "published": "2026-12-25T08:17:16Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "TCS, TPG step up data centre bet with fresh \u20b9850 crore investment",
-      "source": "Livemint",
-      "published": "2026-12-25T08:10:04Z",
-      "sector": "IT",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "AI boom could raise demand for skilled mathematicians, researchers say",
-      "source": "Business Standard",
-      "published": "2026-12-25T08:07:41Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "AI boom could increase demand for skilled mathematicians, researchers say",
-      "source": "BusinessLine",
-      "published": "2026-12-25T07:51:02Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "HCC bags \u20b9234-crore contract from IRCON for Sivok-Rangpo railway project",
-      "source": "BusinessLine",
-      "published": "2026-12-25T07:44:55Z",
-      "sector": "Railways",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Govt extends Tata Power's Mundra plant full-capacity order until May 2027",
-      "source": "Business Standard",
-      "published": "2026-12-25T07:28:46Z",
-      "sector": "Power",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Maruti Suzuki sees production impact of up to 35,000 units in FY27 due to a fire at its supplier's facility",
-      "source": "Livemint",
-      "published": "2026-12-25T07:21:12Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Data centres, nuclear projects drive nearly half of India's capex pipeline, raise concentration risks: UBI",
-      "source": "BusinessLine",
-      "published": "2026-12-25T07:15:26Z",
-      "sector": "Defence",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "EQT-backed AI services firm Straive files for \u20b93,000 crore IPO in India",
-      "source": "Business Standard",
-      "published": "2026-12-25T07:09:58Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Sebi invites applications for 184 Assistant Manager posts across 7 streams",
-      "source": "Business Standard",
-      "published": "2026-12-25T07:05:48Z",
-      "sector": "Insurance",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "SEBI recruitment 2027: Regulator invites applications for 184 Officer Grade A posts",
-      "source": "BusinessLine",
-      "published": "2026-12-25T07:02:54Z",
-      "sector": "Insurance",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "India-US trade deal: IIFT chief seeks 10% tariff parity for labour-intensive sectors",
-      "source": "BusinessLine",
-      "published": "2026-12-25T06:33:02Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Greaves Cotton targets \u20b95,000 crore \u2018core\u2019 revenue by 2030 with 16-18% annual growth",
-      "source": "BusinessLine",
-      "published": "2026-12-25T06:32:46Z",
-      "sector": "Auto",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Can Trump stop American companies from moving white-collar jobs abroad?",
-      "source": "Business Standard",
-      "published": "2026-12-25T06:30:27Z",
-      "sector": "Infrastructure",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Cars24 eyes \u20b940,000 crore revenue by FY31 as India\u2019s used-car market accelerates",
-      "source": "BusinessLine",
-      "published": "2026-12-25T06:14:23Z",
-      "sector": "Auto",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Fuel retailers face \u20b91.4 trillion funding needs in FY27 as costs rise",
-      "source": "Business Standard",
-      "published": "2026-12-25T06:12:51Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Skyroot Aerospace\u2019s manufacturing facility takes root",
-      "source": "BusinessLine",
-      "published": "2026-12-25T06:03:29Z",
-      "sector": "Capital Goods",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "India needs \u20b92.5 trn annual investment in renewables to meet 500-GW target",
-      "source": "Business Standard",
-      "published": "2026-12-25T06:00:59Z",
-      "sector": "Renewables",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Oil industry seeks tax relief on fuel exports ahead of Budget 2027-28",
-      "source": "Business Standard",
-      "published": "2026-12-25T06:00:20Z",
-      "sector": "Oil & Gas",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "India needs \u20b92.5 lakh cr annual investment in renewables from 2027 to meet 500-GW target",
-      "source": "BusinessLine",
-      "published": "2026-12-25T05:42:04Z",
-      "sector": "Renewables",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Oil industry seeks removal of windfall tax on fuel exports",
-      "source": "BusinessLine",
-      "published": "2026-12-25T05:26:19Z",
-      "sector": "Renewables",
-      "sentiment": "Negative"
-    },
-    {
-      "headline": "Retail sector eyes 10% growth in 2027 as smaller cities, AI and quick commerce drive expansion",
-      "source": "BusinessLine",
-      "published": "2026-12-25T05:24:40Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Indian retail sector eyes 10% growth in 2027 as smaller cities drive demand",
-      "source": "Business Standard",
-      "published": "2026-12-25T05:12:26Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "5 money things to do at right time: Buying gold, term insurance, health insurance, SIP investment, credit card shopping",
-      "source": "Livemint",
-      "published": "2026-12-25T05:09:43Z",
-      "sector": "Insurance",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Bank of India cyber incident: What should you do if your account is hit by cyberattack? Know RBI's rules on refunds",
-      "source": "Livemint",
-      "published": "2026-12-25T05:05:22Z",
-      "sector": "Banking",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Trump's offshoring review puts India's fast-growing GCC industry in focus",
-      "source": "Business Standard",
-      "published": "2026-12-25T04:58:17Z",
-      "sector": "Auto",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Over a quarter of global sectors face worsening credit outlook in 2027: Fitch",
-      "source": "BusinessLine",
-      "published": "2026-12-25T04:55:39Z",
       "sector": "General",
       "sentiment": "Neutral"
     }
