@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26 18:29 UTC",
+  "lastUpdated": "2026-12-27 00:37 UTC",
   "bullishSector": "Renewables",
   "riskSector": "NBFC",
   "emergingTheme": "Renewables",
@@ -88,6 +88,34 @@
     }
   ],
   "news": [
+    {
+      "headline": "Lights, camera, comeback - and the great attention scramble of 2026",
+      "source": "Business Standard",
+      "published": "2026-12-25T18:59:06Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "GTRI says India should stay out of US debate on offshoring of jobs",
+      "source": "Business Standard",
+      "published": "2026-12-25T18:56:57Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Rahman eyes Delhi visit to mend ties; Hasina plans return to Bangladesh",
+      "source": "Business Standard",
+      "published": "2026-12-25T18:54:22Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Bengaluru Shoffr shutdown: What is Karnataka's EV road tax policy that CEO cites as trigger in cab startup\u2019s collapse?",
+      "source": "Livemint",
+      "published": "2026-12-25T18:41:44Z",
+      "sector": "Insurance",
+      "sentiment": "Neutral"
+    },
     {
       "headline": "Telecom: Amit Shah lays foundation stone for Asia\u2019s first TMZ in Gwalior, project expected to create up to 19,000 jobs",
       "source": "Livemint",
@@ -407,34 +435,6 @@
       "headline": "Samsonite to ramp up exports from India as FTAs open up new opportunities",
       "source": "BusinessLine",
       "published": "2026-12-25T11:22:02Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Vertis Infrastructure Trust files draft papers with SEBI for public InvIT IPO",
-      "source": "BusinessLine",
-      "published": "2026-12-25T11:20:02Z",
-      "sector": "Insurance",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Aditya Birla Group completes Sprng Energy acquisition from Shell: Inside the \u20b917,200 cr deal; what did leadership say?",
-      "source": "Livemint",
-      "published": "2026-12-25T11:06:56Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Cyber fraud in 2026: New tricks, rising losses and lessons for 2027",
-      "source": "Business Standard",
-      "published": "2026-12-25T11:05:06Z",
-      "sector": "General",
-      "sentiment": "Negative"
-    },
-    {
-      "headline": "RBI turns net seller of dollars in October, sells $23.84 billion",
-      "source": "BusinessLine",
-      "published": "2026-12-25T11:03:22Z",
       "sector": "General",
       "sentiment": "Neutral"
     }
