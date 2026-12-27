@@ -1,9 +1,24 @@
 {
-  "lastUpdated": "2026-12-27 00:37 UTC",
-  "bullishSector": "Renewables",
-  "riskSector": "NBFC",
-  "emergingTheme": "Renewables",
+  "lastUpdated": "2026-12-27 06:39 UTC",
+  "bullishSector": "Defence",
+  "riskSector": "Banking",
+  "emergingTheme": "Defence",
   "opportunities": [
+    {
+      "headline": "Kavach, signalling upgrades help cut consequential train accidents by 95% in a decade",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "Japan residents sue GLP to halt data centre project, first suit against developer",
+      "sector": "Defence",
+      "source": "Livemint"
+    },
+    {
+      "headline": "The good climate news of 2026: Emissions dip, clean energy gains momentum",
+      "sector": "General",
+      "source": "Business Standard"
+    },
     {
       "headline": "The case against listing of Tata Sons in the interest of India's future",
       "sector": "General",
@@ -38,24 +53,19 @@
       "headline": "Merger synergies, bed additions to drive growth at Aster DM Quality Care",
       "sector": "General",
       "source": "Business Standard"
-    },
-    {
-      "headline": "TCS, TPG step up data centre bet with fresh \u20b9850 crore investment",
-      "sector": "IT",
-      "source": "Livemint"
-    },
-    {
-      "headline": "HCC bags \u20b9234-crore contract from IRCON for Sivok-Rangpo railway project",
-      "sector": "Railways",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "Govt extends Tata Power's Mundra plant full-capacity order until May 2027",
-      "sector": "Power",
-      "source": "Business Standard"
     }
   ],
   "risks": [
+    {
+      "headline": "UltraTech Cement gets \u20b942 crore GST relief, but faces \u20b93.33 crore interest and penalty | Here is why",
+      "sector": "General",
+      "source": "Livemint"
+    },
+    {
+      "headline": "Why India's latest banking reform falls short of meaningful change",
+      "sector": "Banking",
+      "source": "Business Standard"
+    },
     {
       "headline": "Why Nvidia\u2019s $70 billion AI spending spree could slow in 2027 after S&P downgrade, chip probe",
       "sector": "General",
@@ -80,14 +90,135 @@
       "headline": "Gold, silver forecast 2027: Government debt, not US Fed rate moves, could become bigger price driver for yellow metal",
       "sector": "Metal",
       "source": "Livemint"
-    },
-    {
-      "headline": "Oil industry seeks removal of windfall tax on fuel exports",
-      "sector": "Renewables",
-      "source": "BusinessLine"
     }
   ],
   "news": [
+    {
+      "headline": "Looking to invest in company FDs? Check interest rates across 10 companies, with returns of up to 8.95%",
+      "source": "Livemint",
+      "published": "2026-12-26T06:31:22Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "UltraTech Cement gets \u20b942 crore GST relief, but faces \u20b93.33 crore interest and penalty | Here is why",
+      "source": "Livemint",
+      "published": "2026-12-26T06:17:11Z",
+      "sector": "General",
+      "sentiment": "Negative"
+    },
+    {
+      "headline": "Gold rate today Noida, Greater Noida: 24 carat, 22 carat, 18 carat, 14 carat per 10 grams",
+      "source": "Livemint",
+      "published": "2026-12-26T06:17:00Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Safety concerns shadow India's 1,100-MT coal production target for 2027",
+      "source": "Business Standard",
+      "published": "2026-12-26T06:10:00Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Kavach, signalling upgrades help cut consequential train accidents by 95% in a decade",
+      "source": "BusinessLine",
+      "published": "2026-12-26T05:55:03Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Gold rate in Bengaluru today, 26 December: Check 24K, 22K and 18K prices per 10 grams, plus weekly trend for gold buyers",
+      "source": "Livemint",
+      "published": "2026-12-26T05:01:36Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "AI girlfriends vs Sophie Rain: After earning $121m, OnlyFans creator blames artificial intelligence for losing revenue",
+      "source": "Livemint",
+      "published": "2026-12-26T04:49:54Z",
+      "sector": "Auto",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "How gold and silver performed in 2026 and what will shape demand in 2027",
+      "source": "BusinessLine",
+      "published": "2026-12-26T04:29:40Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Indian animal agriculture in 2026: Key trends, challenges, and the road ahead for 2027",
+      "source": "BusinessLine",
+      "published": "2026-12-26T04:19:37Z",
+      "sector": "Defence",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Why India's latest banking reform falls short of meaningful change",
+      "source": "Business Standard",
+      "published": "2026-12-26T04:00:34Z",
+      "sector": "Banking",
+      "sentiment": "Negative"
+    },
+    {
+      "headline": "2026: A review of India\u2019s agricultural achievements, key industry developments, challenges and priorities for 2027",
+      "source": "BusinessLine",
+      "published": "2026-12-26T03:51:14Z",
+      "sector": "Defence",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Andhra CM N Chandrababu Naidu inaugurates Bengaluru-based Ethereal's \u20b9578 crore rocket testing facility | Details",
+      "source": "Livemint",
+      "published": "2026-12-26T03:39:27Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Japan residents sue GLP to halt data centre project, first suit against developer",
+      "source": "Livemint",
+      "published": "2026-12-26T03:35:46Z",
+      "sector": "Defence",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "The good climate news of 2026: Emissions dip, clean energy gains momentum",
+      "source": "Business Standard",
+      "published": "2026-12-26T02:57:57Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "One Pensioner, One Portal: Centre's \u20b983-crore plan to combine pension services \u2014 Features, rollout timeline and benefits",
+      "source": "Livemint",
+      "published": "2026-12-26T02:44:44Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Bombay HC crackdown on 100 entities selling fake Purplle cosmetics on Amazon, Flipkart, Meesho \u2014 what's the case?",
+      "source": "Livemint",
+      "published": "2026-12-26T02:43:55Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Pakistan closes Al Jazeera's Islamabad bureau over regulatory issues",
+      "source": "Business Standard",
+      "published": "2026-12-26T02:24:50Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Gold, silver prices today, 26 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
+      "source": "Livemint",
+      "published": "2026-12-26T02:21:48Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
     {
       "headline": "Lights, camera, comeback - and the great attention scramble of 2026",
       "source": "Business Standard",
@@ -309,132 +440,6 @@
       "headline": "Punjab and Haryana HC stays Bhagwant Mann's cash scheme: Why did court put \u20b99,300 crore plan on hold? What did CM say?",
       "source": "Livemint",
       "published": "2026-12-25T13:32:02Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Ionic Wealth sees big opportunity in \u20b91\u201325 crore investor segment",
-      "source": "BusinessLine",
-      "published": "2026-12-25T13:28:15Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "ICAI suggests concessional tax regime for partnership firms, LLPs in Union Budget",
-      "source": "BusinessLine",
-      "published": "2026-12-25T13:21:47Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "EQT-backed Straive files DRHP for \u20b93,000 crore IPO; entire issue to be OFS \u2014 check details",
-      "source": "Livemint",
-      "published": "2026-12-25T13:20:54Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Why Nvidia\u2019s $70 billion AI spending spree could slow in 2027 after S&P downgrade, chip probe",
-      "source": "Livemint",
-      "published": "2026-12-25T13:17:38Z",
-      "sector": "General",
-      "sentiment": "Negative"
-    },
-    {
-      "headline": "Google\u2019s Vizag bet, A third subsea gateway for India, built on green power and local talent",
-      "source": "BusinessLine",
-      "published": "2026-12-25T13:04:54Z",
-      "sector": "Power",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Skyroot begins work on \u20b9400 crore rocket campus in Tirupati",
-      "source": "BusinessLine",
-      "published": "2026-12-25T12:54:09Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Nifty likely to end 2026 in the red, for the first time since 2015",
-      "source": "BusinessLine",
-      "published": "2026-12-25T12:52:38Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "He chose Himachal over Germany: How an architect turned a \u20b915,000 salary into a \u20b93 crore business",
-      "source": "Livemint",
-      "published": "2026-12-25T12:45:16Z",
-      "sector": "Defence",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Skyroot to build \u20b9400 crore Tirupati campus to scale up rocket production",
-      "source": "Business Standard",
-      "published": "2026-12-25T12:36:31Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "GTRI says India should stay out of US offshoring debate, let American firms defend their interests",
-      "source": "BusinessLine",
-      "published": "2026-12-25T12:36:02Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Gold price fall raises risks for NBFCs with exposure to gold loans",
-      "source": "Business Standard",
-      "published": "2026-12-25T12:33:39Z",
-      "sector": "NBFC",
-      "sentiment": "Negative"
-    },
-    {
-      "headline": "Pharma mutual funds performance: SBI Healthcare, HDFC Pharma, Nippon India Pharma and more | Returns comparison",
-      "source": "Livemint",
-      "published": "2026-12-25T12:33:31Z",
-      "sector": "Banking",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Indo-Finnish firm takes on Instagram with 70% creator revenue share, privacy-focused, and \u20b9150 crore data centre plans",
-      "source": "Livemint",
-      "published": "2026-12-25T12:23:51Z",
-      "sector": "Auto",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Who is Vinayak Pai? Meet the former Tata Projects CEO at the centre of \u20b920.54-crore exit payout controversy",
-      "source": "Livemint",
-      "published": "2026-12-25T12:17:33Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Hyderabad to Vijayawada in 3 hrs? Highway six-laning gets Centre's nod; Chandrababu Naidu, Pawan Kalyan cheer plan",
-      "source": "Livemint",
-      "published": "2026-12-25T11:52:00Z",
-      "sector": "Infrastructure",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "AI disruption dents Shiv Nadar, Azim Premji, Narayana Murthy\u2019s fortunes; Nandan Nilekani off Forbes India Rich List",
-      "source": "Livemint",
-      "published": "2026-12-25T11:49:42Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Sahara refund update: \u20b910,700 crore repaid to over 48 lakh depositors. Have you received yours? Here\u2019s how to check",
-      "source": "Livemint",
-      "published": "2026-12-25T11:25:22Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Samsonite to ramp up exports from India as FTAs open up new opportunities",
-      "source": "BusinessLine",
-      "published": "2026-12-25T11:22:02Z",
       "sector": "General",
       "sentiment": "Neutral"
     }
