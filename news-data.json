@@ -1,9 +1,39 @@
 {
-  "lastUpdated": "2026-12-27 06:39 UTC",
-  "bullishSector": "Defence",
+  "lastUpdated": "2026-12-27 12:35 UTC",
+  "bullishSector": "Oil & Gas",
   "riskSector": "Banking",
-  "emergingTheme": "Defence",
+  "emergingTheme": "Oil & Gas",
   "opportunities": [
+    {
+      "headline": "AI pushes global 2026 venture capital mega rounds to record $410 billion: S&P Global",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "Ambuja Cements gets GST orders involving \u20b9102 cr in tax & penalty, plans to file appeal",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "Gwalior consumer court: Flipkart, dealer told to pay \u20b910,000 over wrong-colour electric scooter booking dispute: Details",
+      "sector": "General",
+      "source": "Livemint"
+    },
+    {
+      "headline": "India-UK free trade deal implementation propels ties in 2026",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "Listed REITs vs real estate mutual funds explained: Key differences, 2026 returns and which investment came out on top",
+      "sector": "General",
+      "source": "Livemint"
+    },
+    {
+      "headline": "Indian oil companies face rising debt risks in FY27 as crude costs, LPG losses and capex pile up",
+      "sector": "Oil & Gas",
+      "source": "Livemint"
+    },
     {
       "headline": "Kavach, signalling upgrades help cut consequential train accidents by 95% in a decade",
       "sector": "General",
@@ -23,39 +53,19 @@
       "headline": "The case against listing of Tata Sons in the interest of India's future",
       "sector": "General",
       "source": "Business Standard"
-    },
-    {
-      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
-      "sector": "Infrastructure",
-      "source": "Livemint"
-    },
-    {
-      "headline": "DRDO asks Bharat Forge-led consortium to form SPV for \u20b915,000 cr AMCA prototype deal",
-      "sector": "General",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "Aditya Birla Group completes Sprng Energy acquisition from Shell: Inside the \u20b917,200 cr deal; what did leadership say?",
-      "sector": "General",
-      "source": "Livemint"
-    },
-    {
-      "headline": "Indian CEOs upbeat on growth, 92% expect to increase hiring: KPMG survey",
-      "sector": "General",
-      "source": "Business Standard"
-    },
-    {
-      "headline": "Flipkart Minutes orders surge 4x, crosses 1,300 dark stores: interim CEO",
-      "sector": "General",
-      "source": "Livemint"
-    },
-    {
-      "headline": "Merger synergies, bed additions to drive growth at Aster DM Quality Care",
-      "sector": "General",
-      "source": "Business Standard"
     }
   ],
   "risks": [
+    {
+      "headline": "Nepal imposes 2-month protest restrictions in sensitive areas of Kathmandu",
+      "sector": "General",
+      "source": "Business Standard"
+    },
+    {
+      "headline": "India's fiscal deficit seen narrowing to 4-4.1% in FY28, debt ratio to fall",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
     {
       "headline": "UltraTech Cement gets \u20b942 crore GST relief, but faces \u20b93.33 crore interest and penalty | Here is why",
       "sector": "General",
@@ -80,19 +90,177 @@
       "headline": "Cyber fraud in 2026: New tricks, rising losses and lessons for 2027",
       "sector": "General",
       "source": "Business Standard"
-    },
-    {
-      "headline": "How to organise your bank accounts to limit risk of cyber fraud, losses",
-      "sector": "Banking",
-      "source": "Business Standard"
-    },
-    {
-      "headline": "Gold, silver forecast 2027: Government debt, not US Fed rate moves, could become bigger price driver for yellow metal",
-      "sector": "Metal",
-      "source": "Livemint"
     }
   ],
   "news": [
+    {
+      "headline": "SpiceJet denies fund diversion, says Ajay Singh invested over \u20b9500 crore",
+      "source": "Business Standard",
+      "published": "2026-12-26T12:23:27Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "SpiceJet denies fund diversion allegations, says efforts underway to revive airline",
+      "source": "BusinessLine",
+      "published": "2026-12-26T12:18:12Z",
+      "sector": "Auto",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "SpiceJet denies fund diversion, calls Ajay Singh property claims false; what about pending salaries and flights?",
+      "source": "Livemint",
+      "published": "2026-12-26T12:14:30Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "AI pushes global 2026 venture capital mega rounds to record $410 billion: S&P Global",
+      "source": "BusinessLine",
+      "published": "2026-12-26T11:57:27Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "SoftBank hits pause on SB Energy IPO as Masayoshi Son\u2019s $500 billion AI dream runs into a funding hurdle",
+      "source": "Livemint",
+      "published": "2026-12-26T11:36:50Z",
+      "sector": "Banking",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "State, central disaster response teams deployed at Meghalaya mine blast site, search underway",
+      "source": "BusinessLine",
+      "published": "2026-12-26T11:20:06Z",
+      "sector": "Defence",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Ambuja Cements gets GST orders involving \u20b9102 cr in tax & penalty, plans to file appeal",
+      "source": "BusinessLine",
+      "published": "2026-12-26T10:48:40Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Nepal imposes 2-month protest restrictions in sensitive areas of Kathmandu",
+      "source": "Business Standard",
+      "published": "2026-12-26T10:28:49Z",
+      "sector": "General",
+      "sentiment": "Negative"
+    },
+    {
+      "headline": "Winter gridlock in Kashmir turns police into first responders",
+      "source": "BusinessLine",
+      "published": "2026-12-26T10:17:22Z",
+      "sector": "Insurance",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Gujarat reclaims 4,830 hectares of encroached government land, pegs value at \u20b94,102 crore",
+      "source": "BusinessLine",
+      "published": "2026-12-26T10:11:16Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Safety concerns shadow over 1,100-MT coal production target for 2027 after West Bengal mine blast",
+      "source": "BusinessLine",
+      "published": "2026-12-26T09:58:20Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Lakshadweep cargo row: Congress alleges supply disruption, Centre responds",
+      "source": "Business Standard",
+      "published": "2026-12-26T09:55:21Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Tamil Nadu raises permissible paddy stock limit to 6 months for millers",
+      "source": "Business Standard",
+      "published": "2026-12-26T09:53:48Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "India's fiscal deficit seen narrowing to 4-4.1% in FY28, debt ratio to fall",
+      "source": "BusinessLine",
+      "published": "2026-12-26T09:42:14Z",
+      "sector": "General",
+      "sentiment": "Negative"
+    },
+    {
+      "headline": "14 years after booking a flat in Kolkata, woman still awaits possession: What National Consumer Commission ruled in 2026",
+      "source": "Livemint",
+      "published": "2026-12-26T09:28:33Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Gwalior consumer court: Flipkart, dealer told to pay \u20b910,000 over wrong-colour electric scooter booking dispute: Details",
+      "source": "Livemint",
+      "published": "2026-12-26T09:17:07Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Bharat Forge beats Tata and L&T to build India\u2019s fifth-generation fighter; Baba Kalyani calls it \u2018defining moment\u2019",
+      "source": "Livemint",
+      "published": "2026-12-26T08:33:09Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "India-UK free trade deal implementation propels ties in 2026",
+      "source": "BusinessLine",
+      "published": "2026-12-26T08:26:43Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Nifty and Nifty Bank Prediction for the week 28 Dec\u201926 to 01 Jan\u201927 by BL GURU",
+      "source": "BusinessLine",
+      "published": "2026-12-26T08:16:51Z",
+      "sector": "Banking",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Nifty & Bank Nifty \u0b87\u0ba8\u0bcd\u0ba4 \u0bb5\u0bbe\u0bb0\u0bae\u0bcd (28 Dec\u201926 to 01 Jan\u201927)\n\u0b8e\u0ba9\u0bcd\u0ba9 \u0b86\u0b95\u0bc1\u0bae\u0bcd? \u0b8e\u0b99\u0bcd\u0b95\u0bc1 \u0b9a\u0bc6\u0bb2\u0bcd\u0bb2\u0bc1\u0bae\u0bcd?",
+      "source": "BusinessLine",
+      "published": "2026-12-26T08:11:48Z",
+      "sector": "Banking",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Income tax case: ITAT Bangalore deletes \u20b921.08 lakh expense addition for Bengaluru petrol pump owner after appeal",
+      "source": "Livemint",
+      "published": "2026-12-26T07:51:24Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Listed REITs vs real estate mutual funds explained: Key differences, 2026 returns and which investment came out on top",
+      "source": "Livemint",
+      "published": "2026-12-26T07:29:20Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Indian oil companies face rising debt risks in FY27 as crude costs, LPG losses and capex pile up",
+      "source": "Livemint",
+      "published": "2026-12-26T07:14:20Z",
+      "sector": "Oil & Gas",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "SpiceJet crisis: Why cash-trapped airline has been asked to vacate office space at some airports \u2014 What we know so far",
+      "source": "Livemint",
+      "published": "2026-12-26T06:56:28Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
     {
       "headline": "Looking to invest in company FDs? Check interest rates across 10 companies, with returns of up to 8.95%",
       "source": "Livemint",
@@ -274,174 +442,6 @@
       "published": "2026-12-25T17:42:02Z",
       "sector": "General",
       "sentiment": "Positive"
-    },
-    {
-      "headline": "AI's growing power: Why humanity has no precedent for what comes next",
-      "source": "Business Standard",
-      "published": "2026-12-25T17:37:26Z",
-      "sector": "Power",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "China puts economic stability ahead of much-needed structural reforms",
-      "source": "Business Standard",
-      "published": "2026-12-25T17:31:09Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Indian Railways turns to private funding for first time under HAM model for \u20b911,220 cr Odisha projects- What it means",
-      "source": "Livemint",
-      "published": "2026-12-25T17:13:18Z",
-      "sector": "Railways",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Indian Railways' first PPP-HAM projects: Two new Odisha rail corridors get Cabinet nod, to connect 32 coal blocks",
-      "source": "Livemint",
-      "published": "2026-12-25T17:01:39Z",
-      "sector": "Railways",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Finance minister outlines five markers for India's 2047 development goal",
-      "source": "Business Standard",
-      "published": "2026-12-25T16:57:10Z",
-      "sector": "NBFC",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Straive files papers for \u20b93,000 cr IPO; Vertis Infra Trust seeks nod",
-      "source": "Business Standard",
-      "published": "2026-12-25T16:53:12Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Carlyle-backed Quest Global files draft papers for \u20b910.7K crore listing",
-      "source": "Business Standard",
-      "published": "2026-12-25T16:48:48Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Sebi's certification reset gives SIF distribution a boost, enrolments rise",
-      "source": "Business Standard",
-      "published": "2026-12-25T16:42:58Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "India's premium over emerging-market peers widens despite valuation dip",
-      "source": "Business Standard",
-      "published": "2026-12-25T16:39:58Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Why is UAE's \u2018Spy Sheikh\u2019 giving up 49% stake in Trump's proposed crypto bank? Here's what changed",
-      "source": "Livemint",
-      "published": "2026-12-25T16:09:09Z",
-      "sector": "Banking",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "\u20b92.59 lakh rent, \u20b91.09 lakh for domestic help: Indian couple in Barcelona spends \u20b96 lakh a month\u2014still invests \u20b97.8 lakh",
-      "source": "Livemint",
-      "published": "2026-12-25T15:12:42Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "With failed monsoons, Tamil Nadu Inc braces for water stress ahead of summer",
-      "source": "BusinessLine",
-      "published": "2026-12-25T15:12:12Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Implications of Himachal\u2019s pharma setback",
-      "source": "BusinessLine",
-      "published": "2026-12-25T15:06:26Z",
-      "sector": "Defence",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Ionic Wealth sees big opportunity in \u20b91\u201325 crore investor segment",
-      "source": "BusinessLine",
-      "published": "2026-12-25T15:04:38Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "SEBI\u2019s SME IPO overhaul to ease fundraising, but liquidity concerns remain",
-      "source": "BusinessLine",
-      "published": "2026-12-25T15:03:50Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Atmanirbhar Bharat must extend beyond food, energy security: FM Nirmala Sitharaman",
-      "source": "BusinessLine",
-      "published": "2026-12-25T14:57:09Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Why CSR must go beyond monuments",
-      "source": "BusinessLine",
-      "published": "2026-12-25T14:47:43Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "India could rank among the top five global gin markets: William Grant & Sons\u2019 Kartik Mohindra",
-      "source": "BusinessLine",
-      "published": "2026-12-25T14:43:51Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Sarvam AI FY26 results: Net loss widens to \u20b9366 crore as GPU and infrastructure spending surges six-fold",
-      "source": "Livemint",
-      "published": "2026-12-25T14:34:35Z",
-      "sector": "Infrastructure",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Two ECL officials suspended over Chinakuri blast; rescue at crucial stage",
-      "source": "Business Standard",
-      "published": "2026-12-25T14:15:47Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "India\u2019s oil demand likely to grow by 410,000 barrels/day in 2027: OPEC",
-      "source": "BusinessLine",
-      "published": "2026-12-25T14:05:25Z",
-      "sector": "Oil & Gas",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "DRDO asks Bharat Forge-led consortium to form SPV for \u20b915,000 cr AMCA prototype deal",
-      "source": "BusinessLine",
-      "published": "2026-12-25T13:44:48Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Unacademy co-founders Roman Saini, Sumit Jain launch Longshot Capital; \u20b9700 cr fund to back AI and deeptech startups",
-      "source": "Livemint",
-      "published": "2026-12-25T13:35:50Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Punjab and Haryana HC stays Bhagwant Mann's cash scheme: Why did court put \u20b99,300 crore plan on hold? What did CM say?",
-      "source": "Livemint",
-      "published": "2026-12-25T13:32:02Z",
-      "sector": "General",
-      "sentiment": "Neutral"
     }
   ]
 }
