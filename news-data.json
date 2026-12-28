@@ -1,57 +1,57 @@
 {
-  "lastUpdated": "2026-12-28 00:40 UTC",
-  "bullishSector": "Oil & Gas",
+  "lastUpdated": "2026-12-28 07:05 UTC",
+  "bullishSector": "Defence",
   "riskSector": "Railways",
-  "emergingTheme": "Oil & Gas",
+  "emergingTheme": "Defence",
   "opportunities": [
     {
-      "headline": "Index Outlook: Slip before a rally",
+      "headline": "Cement makers ramp up capacity as slower growth, fuel costs squeeze margins",
+      "sector": "General",
+      "source": "Business Standard"
+    },
+    {
+      "headline": "Sheikh Hasina to arrive in Kolkata today, security tightened along border",
+      "sector": "General",
+      "source": "Business Standard"
+    },
+    {
+      "headline": "Bharat Electronics eyes growth from strong order pipeline, new products",
+      "sector": "Defence",
+      "source": "Business Standard"
+    },
+    {
+      "headline": "Sheikh Hasina to arrive in Kolkata on Sunday, security tightened along India-Bangladesh border",
       "sector": "General",
       "source": "BusinessLine"
     },
     {
-      "headline": "US Market Outlook: Set for a Santa Claus rally",
+      "headline": "Cement makers ramp up capacity as slower growth, fuel costs squeeze margins",
       "sector": "General",
       "source": "BusinessLine"
     },
     {
-      "headline": "Delhi HC overturns rent controller\u2019s order rejecting eviction plea over landlord\u2019s \u20b920 lakh income, \u20b962 lakh car",
-      "sector": "Auto",
-      "source": "Livemint"
-    },
-    {
-      "headline": "Woman sold property for \u20b92.25 cr, kept gains in savings account instead of CGAS deposit: Why ITAT allowed tax relief",
-      "sector": "Oil & Gas",
-      "source": "Livemint"
-    },
-    {
-      "headline": "AI pushes global 2026 venture capital mega rounds to record $410 billion: S&P Global",
-      "sector": "General",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "Ambuja Cements gets GST orders involving \u20b9102 cr in tax & penalty, plans to file appeal",
-      "sector": "General",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "Gwalior consumer court: Flipkart, dealer told to pay \u20b910,000 over wrong-colour electric scooter booking dispute: Details",
+      "headline": "Year-end financial checklist: 7 things to check about your savings, investments and expenses before 2027",
       "sector": "General",
       "source": "Livemint"
     },
     {
-      "headline": "India-UK free trade deal implementation propels ties in 2026",
-      "sector": "General",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "Listed REITs vs real estate mutual funds explained: Key differences, 2026 returns and which investment came out on top",
+      "headline": "Oracle's AI growth is strong, but can it overcome rising debt and negative cash flow?",
       "sector": "General",
       "source": "Livemint"
     },
     {
-      "headline": "Indian oil companies face rising debt risks in FY27 as crude costs, LPG losses and capex pile up",
-      "sector": "Oil & Gas",
+      "headline": "SpaceX's AI expansion faces a $1 trillion hurdle | Can Elon Musk pull it off? Key challenges and potential payoffs",
+      "sector": "Defence",
+      "source": "Livemint"
+    },
+    {
+      "headline": "Merger News: Tata Steel receives NCLT order copy approving Neelachal Ispat merger with itself",
+      "sector": "Defence",
+      "source": "Livemint"
+    },
+    {
+      "headline": "Cred gets RBI approval to acquire 100% stake in NBFC Newtap Finance; here's what it means",
+      "sector": "NBFC",
       "source": "Livemint"
     }
   ],
@@ -83,6 +83,202 @@
     }
   ],
   "news": [
+    {
+      "headline": "Andhra Pradesh plans 18 solar power plants in Markapuram dist at \u20b9283.86 cr",
+      "source": "Business Standard",
+      "published": "2026-12-27T06:59:13Z",
+      "sector": "Power",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Cement makers ramp up capacity as slower growth, fuel costs squeeze margins",
+      "source": "Business Standard",
+      "published": "2026-12-27T06:54:05Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Pharma industry eyes high-value leap in 2027 amid global headwinds",
+      "source": "Business Standard",
+      "published": "2026-12-27T06:48:56Z",
+      "sector": "Renewables",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "FPIs pull out \u20b91 trillion from Indian equities, inflows may return in 2027",
+      "source": "Business Standard",
+      "published": "2026-12-27T06:37:40Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Sheikh Hasina to arrive in Kolkata today, security tightened along border",
+      "source": "Business Standard",
+      "published": "2026-12-27T06:37:06Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Delhi-Mumbai Expressway to get new interchange in Rajasthan, Centre agrees in principle; here's where",
+      "source": "Livemint",
+      "published": "2026-12-27T06:28:54Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "FPIs pull out over \u20b91 lakh crore from Indian equities in 2026",
+      "source": "BusinessLine",
+      "published": "2026-12-27T06:28:42Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Bharat Electronics eyes growth from strong order pipeline, new products",
+      "source": "Business Standard",
+      "published": "2026-12-27T06:23:42Z",
+      "sector": "Defence",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Oil prices, trading activity of foreign investors, IIP data to drive markets this week: Analysts",
+      "source": "BusinessLine",
+      "published": "2026-12-27T06:18:07Z",
+      "sector": "Oil & Gas",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Gold may rebound 40% to $5,000 in 2027 after sharp correction in 2026, say experts",
+      "source": "BusinessLine",
+      "published": "2026-12-27T06:11:10Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Sheikh Hasina to arrive in Kolkata on Sunday, security tightened along India-Bangladesh border",
+      "source": "BusinessLine",
+      "published": "2026-12-27T06:01:45Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Tax reforms gather pace, investors look to Budget 2027 for LTCG, STT relief",
+      "source": "Business Standard",
+      "published": "2026-12-27T06:00:23Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "All about fixed income laddering",
+      "source": "BusinessLine",
+      "published": "2026-12-27T05:46:33Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Car sale: Why must seller be at the buyer\u2019s mercy?",
+      "source": "BusinessLine",
+      "published": "2026-12-27T05:44:05Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Chasing the ghost price trap",
+      "source": "BusinessLine",
+      "published": "2026-12-27T05:43:53Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Oil prices, foreign investors' trading activity may drive markets this week",
+      "source": "Business Standard",
+      "published": "2026-12-27T05:40:15Z",
+      "sector": "Oil & Gas",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Cement makers ramp up capacity as slower growth, fuel costs squeeze margins",
+      "source": "BusinessLine",
+      "published": "2026-12-27T05:21:48Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Year-end financial checklist: 7 things to check about your savings, investments and expenses before 2027",
+      "source": "Livemint",
+      "published": "2026-12-27T05:09:33Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Oracle's AI growth is strong, but can it overcome rising debt and negative cash flow?",
+      "source": "Livemint",
+      "published": "2026-12-27T05:04:29Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "SASCI may see higher allocation sans relaxed conditions in FY 28 budget",
+      "source": "BusinessLine",
+      "published": "2026-12-27T04:20:19Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "SpaceX's AI expansion faces a $1 trillion hurdle | Can Elon Musk pull it off? Key challenges and potential payoffs",
+      "source": "Livemint",
+      "published": "2026-12-27T03:50:47Z",
+      "sector": "Defence",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Merger News: Tata Steel receives NCLT order copy approving Neelachal Ispat merger with itself",
+      "source": "Livemint",
+      "published": "2026-12-27T03:23:29Z",
+      "sector": "Defence",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Tension reported across Bangladesh as Hasina stays firm on threat to return",
+      "source": "Business Standard",
+      "published": "2026-12-27T03:11:04Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Tata Sons boardroom dispute: Trusts seek amendments to pending court suits",
+      "source": "Business Standard",
+      "published": "2026-12-27T02:59:13Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Cred gets RBI approval to acquire 100% stake in NBFC Newtap Finance; here's what it means",
+      "source": "Livemint",
+      "published": "2026-12-27T02:41:22Z",
+      "sector": "NBFC",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Gold rate in Bengaluru today, 27 December: Check 24K, 22K and 18K prices per 10 grams, plus weekly trend for gold buyers",
+      "source": "Livemint",
+      "published": "2026-12-27T02:21:50Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Tata Trusts seeks amendment to suits against Tata Sons, says report: Here's what it wants now",
+      "source": "Livemint",
+      "published": "2026-12-27T01:37:54Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Gold, silver prices today, 27 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
+      "source": "Livemint",
+      "published": "2026-12-27T01:13:08Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
     {
       "headline": "DRDO asks Bharat Forge-led consortium to form SPV for \u20b915,000 crore AMCA fighter prototype project",
       "source": "Livemint",
@@ -234,202 +430,6 @@
       "headline": "Anand Mohan surrenders, alleges 'conspiracy' after SC quashes his remission",
       "source": "Business Standard",
       "published": "2026-12-26T13:52:48Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Women's reservation will reshape legislatures, economy: Sitharaman",
-      "source": "Business Standard",
-      "published": "2026-12-26T13:33:29Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "India's first space unicorn Skyroot to build \u20b9400 crore rocket campus in Andhra Pradesh: What's inside?",
-      "source": "Livemint",
-      "published": "2026-12-26T13:05:31Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Woman sold property for \u20b92.25 cr, kept gains in savings account instead of CGAS deposit: Why ITAT allowed tax relief",
-      "source": "Livemint",
-      "published": "2026-12-26T12:45:35Z",
-      "sector": "Oil & Gas",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Pawan Khera defends 'Gaddar' remark, says INDIA bloc to decide on RJD ties",
-      "source": "Business Standard",
-      "published": "2026-12-26T12:43:13Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "SpiceJet denies fund diversion, says Ajay Singh invested over \u20b9500 crore",
-      "source": "Business Standard",
-      "published": "2026-12-26T12:23:27Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "SpiceJet denies fund diversion allegations, says efforts underway to revive airline",
-      "source": "BusinessLine",
-      "published": "2026-12-26T12:18:12Z",
-      "sector": "Auto",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "SpiceJet denies fund diversion, calls Ajay Singh property claims false; what about pending salaries and flights?",
-      "source": "Livemint",
-      "published": "2026-12-26T12:14:30Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "AI pushes global 2026 venture capital mega rounds to record $410 billion: S&P Global",
-      "source": "BusinessLine",
-      "published": "2026-12-26T11:57:27Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "SoftBank hits pause on SB Energy IPO as Masayoshi Son\u2019s $500 billion AI dream runs into a funding hurdle",
-      "source": "Livemint",
-      "published": "2026-12-26T11:36:50Z",
-      "sector": "Banking",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "State, central disaster response teams deployed at Meghalaya mine blast site, search underway",
-      "source": "BusinessLine",
-      "published": "2026-12-26T11:20:06Z",
-      "sector": "Defence",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Ambuja Cements gets GST orders involving \u20b9102 cr in tax & penalty, plans to file appeal",
-      "source": "BusinessLine",
-      "published": "2026-12-26T10:48:40Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Nepal imposes 2-month protest restrictions in sensitive areas of Kathmandu",
-      "source": "Business Standard",
-      "published": "2026-12-26T10:28:49Z",
-      "sector": "General",
-      "sentiment": "Negative"
-    },
-    {
-      "headline": "Winter gridlock in Kashmir turns police into first responders",
-      "source": "BusinessLine",
-      "published": "2026-12-26T10:17:22Z",
-      "sector": "Insurance",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Gujarat reclaims 4,830 hectares of encroached government land, pegs value at \u20b94,102 crore",
-      "source": "BusinessLine",
-      "published": "2026-12-26T10:11:16Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Safety concerns shadow over 1,100-MT coal production target for 2027 after West Bengal mine blast",
-      "source": "BusinessLine",
-      "published": "2026-12-26T09:58:20Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Lakshadweep cargo row: Congress alleges supply disruption, Centre responds",
-      "source": "Business Standard",
-      "published": "2026-12-26T09:55:21Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Tamil Nadu raises permissible paddy stock limit to 6 months for millers",
-      "source": "Business Standard",
-      "published": "2026-12-26T09:53:48Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "India's fiscal deficit seen narrowing to 4-4.1% in FY28, debt ratio to fall",
-      "source": "BusinessLine",
-      "published": "2026-12-26T09:42:14Z",
-      "sector": "General",
-      "sentiment": "Negative"
-    },
-    {
-      "headline": "14 years after booking a flat in Kolkata, woman still awaits possession: What National Consumer Commission ruled in 2026",
-      "source": "Livemint",
-      "published": "2026-12-26T09:28:33Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Gwalior consumer court: Flipkart, dealer told to pay \u20b910,000 over wrong-colour electric scooter booking dispute: Details",
-      "source": "Livemint",
-      "published": "2026-12-26T09:17:07Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Bharat Forge beats Tata and L&T to build India\u2019s fifth-generation fighter; Baba Kalyani calls it \u2018defining moment\u2019",
-      "source": "Livemint",
-      "published": "2026-12-26T08:33:09Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "India-UK free trade deal implementation propels ties in 2026",
-      "source": "BusinessLine",
-      "published": "2026-12-26T08:26:43Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Nifty and Nifty Bank Prediction for the week 28 Dec\u201926 to 01 Jan\u201927 by BL GURU",
-      "source": "BusinessLine",
-      "published": "2026-12-26T08:16:51Z",
-      "sector": "Banking",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Nifty & Bank Nifty \u0b87\u0ba8\u0bcd\u0ba4 \u0bb5\u0bbe\u0bb0\u0bae\u0bcd (28 Dec\u201926 to 01 Jan\u201927)\n\u0b8e\u0ba9\u0bcd\u0ba9 \u0b86\u0b95\u0bc1\u0bae\u0bcd? \u0b8e\u0b99\u0bcd\u0b95\u0bc1 \u0b9a\u0bc6\u0bb2\u0bcd\u0bb2\u0bc1\u0bae\u0bcd?",
-      "source": "BusinessLine",
-      "published": "2026-12-26T08:11:48Z",
-      "sector": "Banking",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Income tax case: ITAT Bangalore deletes \u20b921.08 lakh expense addition for Bengaluru petrol pump owner after appeal",
-      "source": "Livemint",
-      "published": "2026-12-26T07:51:24Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Listed REITs vs real estate mutual funds explained: Key differences, 2026 returns and which investment came out on top",
-      "source": "Livemint",
-      "published": "2026-12-26T07:29:20Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Indian oil companies face rising debt risks in FY27 as crude costs, LPG losses and capex pile up",
-      "source": "Livemint",
-      "published": "2026-12-26T07:14:20Z",
-      "sector": "Oil & Gas",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "SpiceJet crisis: Why cash-trapped airline has been asked to vacate office space at some airports \u2014 What we know so far",
-      "source": "Livemint",
-      "published": "2026-12-26T06:56:28Z",
       "sector": "General",
       "sentiment": "Neutral"
     }
