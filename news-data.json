@@ -1,9 +1,14 @@
 {
-  "lastUpdated": "2026-12-28 18:38 UTC",
+  "lastUpdated": "2026-12-29 01:05 UTC",
   "bullishSector": "Banking",
   "riskSector": "Metal",
   "emergingTheme": "Banking",
   "opportunities": [
+    {
+      "headline": "2026: the year the old order unravelled",
+      "sector": "General",
+      "source": "Livemint"
+    },
     {
       "headline": "Equity, debt and gold: How should you divide your investment portfolio in 2027? Here's what investors need to know",
       "sector": "General",
@@ -48,11 +53,6 @@
       "headline": "WeWork India secures \u20b9464 crore Amgen contract for Hyderabad workspace: When will deal commence? Check tenure & details",
       "sector": "General",
       "source": "Livemint"
-    },
-    {
-      "headline": "India's healthcare paradox: Strong vital signs, weak affordability pulse",
-      "sector": "Pharma",
-      "source": "Business Standard"
     }
   ],
   "risks": [
@@ -68,6 +68,34 @@
     }
   ],
   "news": [
+    {
+      "headline": "How JSW is bankrolling its big auto bet",
+      "source": "Livemint",
+      "published": "2026-12-28T00:35:03Z",
+      "sector": "Banking",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "2026: the year the old order unravelled",
+      "source": "Livemint",
+      "published": "2026-12-28T00:30:19Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "India's InvIT assets could grow fivefold to \u20b942 trillion by 2030: Bharat InvIT",
+      "source": "Livemint",
+      "published": "2026-12-28T00:15:03Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Japan Life Insurers Revamp Products in Battle for Savings",
+      "source": "Livemint",
+      "published": "2026-12-27T21:27:10Z",
+      "sector": "Auto",
+      "sentiment": "Neutral"
+    },
     {
       "headline": "Equity, debt and gold: How should you divide your investment portfolio in 2027? Here's what investors need to know",
       "source": "Livemint",
@@ -387,34 +415,6 @@
       "headline": "17,000 jobs at risk? Realme faces backlash from Indian distributors over proposed shift in business model",
       "source": "Livemint",
       "published": "2026-12-27T11:18:13Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Grover Zampa targets one-third revenue each from wines, RTDs and imported spirits",
-      "source": "BusinessLine",
-      "published": "2026-12-27T11:02:46Z",
-      "sector": "Auto",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Chennai Port plans to merge BD2 berth with DP World container terminal for fresh 30-year concession",
-      "source": "BusinessLine",
-      "published": "2026-12-27T10:55:52Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Budget 2027: FD interest faces higher tax than equity gains. Will the govt offer relief to fixed deposit investors?",
-      "source": "Livemint",
-      "published": "2026-12-27T10:44:27Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "UN\u2019s first woman chief, Hasina\u2019s return and a Christmas controversy",
-      "source": "Livemint",
-      "published": "2026-12-27T10:38:27Z",
       "sector": "General",
       "sentiment": "Neutral"
     }
