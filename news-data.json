@@ -1,9 +1,24 @@
 {
-  "lastUpdated": "2026-12-29 18:40 UTC",
+  "lastUpdated": "2026-12-30 00:39 UTC",
   "bullishSector": "Auto",
-  "riskSector": "Banking",
+  "riskSector": "NBFC",
   "emergingTheme": "Auto",
   "opportunities": [
+    {
+      "headline": "More Retail turns to quick commerce for growth, delays IPO plans",
+      "sector": "General",
+      "source": "Livemint"
+    },
+    {
+      "headline": "How to invest in Specialised Investment Funds: What is minimum investment required for SIFs? Partial withdrawal allowed?",
+      "sector": "General",
+      "source": "Livemint"
+    },
+    {
+      "headline": "Delhi High Court says CISF staff must get full HRA if no govt house is given, orders payment of pending dues",
+      "sector": "General",
+      "source": "Livemint"
+    },
     {
       "headline": "IPO mopup hits record \u20b91.98 trillion in 2026, led by Jio Platforms, NSE",
       "sector": "Telecom",
@@ -38,24 +53,14 @@
       "headline": "Outbound M&A accounts for nearly half of India\u2019s deal value in 2026: EY",
       "sector": "Defence",
       "source": "BusinessLine"
-    },
-    {
-      "headline": "Gold price outlook 2027: Can prices hit \u20b92 lakh per 10 grams after a record rally and sharp correction in 2026?",
-      "sector": "General",
-      "source": "Livemint"
-    },
-    {
-      "headline": "The deeper data points behind PhonePe's first profit",
-      "sector": "General",
-      "source": "Livemint"
-    },
-    {
-      "headline": "Indian realty PE investment falls 20% as domestic capital share hits 77%",
-      "sector": "General",
-      "source": "Business Standard"
     }
   ],
   "risks": [
+    {
+      "headline": "FPI outflows don't indicate weakness in Indian market: MoS Finance",
+      "sector": "NBFC",
+      "source": "Business Standard"
+    },
     {
       "headline": "Debt repayment takes lion\u2019s share of fresh IPO capital in 2026",
       "sector": "General",
@@ -73,6 +78,34 @@
     }
   ],
   "news": [
+    {
+      "headline": "More Retail turns to quick commerce for growth, delays IPO plans",
+      "source": "Livemint",
+      "published": "2026-12-29T00:30:12Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "How to invest in Specialised Investment Funds: What is minimum investment required for SIFs? Partial withdrawal allowed?",
+      "source": "Livemint",
+      "published": "2026-12-28T19:08:39Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "FPI outflows don't indicate weakness in Indian market: MoS Finance",
+      "source": "Business Standard",
+      "published": "2026-12-28T19:02:41Z",
+      "sector": "NBFC",
+      "sentiment": "Negative"
+    },
+    {
+      "headline": "Delhi High Court says CISF staff must get full HRA if no govt house is given, orders payment of pending dues",
+      "source": "Livemint",
+      "published": "2026-12-28T18:42:53Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
     {
       "headline": "IPO mopup hits record \u20b91.98 trillion in 2026, led by Jio Platforms, NSE",
       "source": "Business Standard",
@@ -392,34 +425,6 @@
       "headline": "Kirloskar Industries opposes Sanjay Kirloskar's reappointment as KBL MD, flags governance concerns",
       "source": "BusinessLine",
       "published": "2026-12-28T12:54:29Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Anjali LabTech gives 55% return on Day 1 of listing itself",
-      "source": "BusinessLine",
-      "published": "2026-12-28T12:44:17Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Christmas sales surge on qcom platforms; Zepto up 70%, BigBasket 200%",
-      "source": "Business Standard",
-      "published": "2026-12-28T12:41:08Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "SpiceJet co-founder Ajay Singh offers to exit embattled airline he once rescued",
-      "source": "Moneycontrol",
-      "published": "2026-12-28T12:16:18Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "IEEMA seeks \u20b925,000-crore national mission for electrical equipment sector in Union Budget",
-      "source": "BusinessLine",
-      "published": "2026-12-28T12:01:10Z",
       "sector": "General",
       "sentiment": "Neutral"
     }
