@@ -1,83 +1,300 @@
 {
-  "lastUpdated": "2026-12-30 12:41 UTC",
-  "bullishSector": "Auto",
-  "riskSector": "Banking",
-  "emergingTheme": "Auto",
+  "lastUpdated": "2026-12-30 18:38 UTC",
+  "bullishSector": "Banking",
+  "riskSector": "Defence",
+  "emergingTheme": "Banking",
   "opportunities": [
     {
-      "headline": "Starting your first investment portfolio? 7 costly mistakes young earners must avoid to build long-term wealth",
-      "sector": "General",
+      "headline": "Man shocked by \u20b91.75 lakh mobile bill after 6-day Nepal trip; NCDRC orders telecom firm to pay \u20b925,000",
+      "sector": "Telecom",
       "source": "Livemint"
     },
     {
-      "headline": "All you need is \u20b91 lakh before you even think about complex investments: This one move fixes what most budgets miss",
-      "sector": "Auto",
-      "source": "Livemint"
-    },
-    {
-      "headline": "Solar Industries bags \u20b93,400-crore defence export orders",
-      "sector": "Defence",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "EyeROV completes \u20b947-crore Indian Navy order for indigenous underwater ROVs",
+      "headline": "Weekly Funding Roundup: The startup deals you may have missed in week of December 13",
       "sector": "General",
-      "source": "BusinessLine"
+      "source": "Moneycontrol"
     },
     {
-      "headline": "Gold price outlook 2027: Prices could hit fresh record highs as US Fed runs out of room to raise interest rates",
-      "sector": "General",
-      "source": "Livemint"
-    },
-    {
-      "headline": "Trade deal to lift Himadri Speciality\u2019s US export volumes by 15-20% on tariff certainty, says CMD",
-      "sector": "General",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "Hindustan Construction Company bags \u20b9375-cr order from Adani Group",
-      "sector": "Infrastructure",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "Industrial growth to remain weak in coming months; India's FY27 GDP growth seen at 7.3%: Crisil",
-      "sector": "General",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "What happens when AI becomes ubiquitous? Policymakers will have to deal with a whole new set of worries",
-      "sector": "Insurance",
-      "source": "Livemint"
-    },
-    {
-      "headline": "Stronger rupee, weak demand to weigh on India's IT sector performance in Q3FY27: Report",
-      "sector": "General",
-      "source": "BusinessLine"
-    }
-  ],
-  "risks": [
-    {
-      "headline": "HDFC Bank falls, annual streak at risk",
+      "headline": "Alleged extra payments to MSRDC: US Court appoints Dutch investment firm as the lead plaintiff in lawsuit against HDFC Bank",
       "sector": "Banking",
       "source": "BusinessLine"
     },
     {
-      "headline": "Trump bets on Cuba strike as uncertainty grows over next phase of US policy",
+      "headline": "India\u2019s growth engine shifts gears",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "Investing in 2027? 5 investment options Indian investors should watch - from mutual funds to gold ETFs; list",
+      "sector": "General",
+      "source": "Livemint"
+    },
+    {
+      "headline": "Tax proposals to spur jobs, research, investment",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "PE-backed IPO exits hit record 50 in 2026 as investors turn to public markets",
       "sector": "Insurance",
-      "source": "Business Standard"
+      "source": "BusinessLine"
     },
     {
-      "headline": "Cuba faces stark choices as Trump steps up pressure after US strikes",
+      "headline": "Coca-Cola India posts 15% decline in FY26 net profit to \u20b9524 crore",
       "sector": "General",
-      "source": "Business Standard"
+      "source": "BusinessLine"
     },
     {
-      "headline": "Asian shares edge higher as traders assess Cuba strike, China AI chip curbs",
+      "headline": "Non-PF assets drive PMS industry\u2019s strongest monthly growth of FY27",
       "sector": "General",
-      "source": "Business Standard"
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "Livspace customer left without furniture work updates after paying \u20b92.28 lakh; here\u2019s what the Delhi Commission ordered",
+      "sector": "General",
+      "source": "Livemint"
+    }
+  ],
+  "risks": [
+    {
+      "headline": "Have you taken a gold loan? A 29% fall in gold prices could trigger margin calls and put your jewellery at risk",
+      "sector": "General",
+      "source": "Livemint"
+    },
+    {
+      "headline": "Sensex, Nifty fall on F&O expiry; rupee weakens to six-week low",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "Missed ITR deadline? Filing belated AY 2026-27 return by Dec 31 still costs you capital loss benefits and interest",
+      "sector": "Defence",
+      "source": "Livemint"
+    },
+    {
+      "headline": "HDFC Bank falls, annual streak at risk",
+      "sector": "Banking",
+      "source": "BusinessLine"
     }
   ],
   "news": [
+    {
+      "headline": "Man shocked by \u20b91.75 lakh mobile bill after 6-day Nepal trip; NCDRC orders telecom firm to pay \u20b925,000",
+      "source": "Livemint",
+      "published": "2026-12-29T17:22:01Z",
+      "sector": "Telecom",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "RBI fines 4 cooperative banks \u20b965 lakh for regulatory lapses: Should customers be concerned about their bank?",
+      "source": "Livemint",
+      "published": "2026-12-29T16:49:26Z",
+      "sector": "Banking",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Top Business & Market Headlines Today \u2014 BL Morning Report, December 30, 2026",
+      "source": "BusinessLine",
+      "published": "2026-12-29T16:20:34Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Trump\u2019s offshoring review can breathe life into stalled HIRE Act in 2027",
+      "source": "BusinessLine",
+      "published": "2026-12-29T16:16:01Z",
+      "sector": "Auto",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "India extends sugar stockholding limits for bulk consumers till March 2027, eases norms for imports",
+      "source": "BusinessLine",
+      "published": "2026-12-29T16:10:13Z",
+      "sector": "Sugar",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Weekly Funding Roundup: The startup deals you may have missed in week of December 13",
+      "source": "Moneycontrol",
+      "published": "2026-12-29T15:56:44Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Alleged extra payments to MSRDC: US Court appoints Dutch investment firm as the lead plaintiff in lawsuit against HDFC Bank",
+      "source": "BusinessLine",
+      "published": "2026-12-29T15:48:59Z",
+      "sector": "Banking",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "India\u2019s growth engine shifts gears",
+      "source": "BusinessLine",
+      "published": "2026-12-29T15:48:38Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Have you taken a gold loan? A 29% fall in gold prices could trigger margin calls and put your jewellery at risk",
+      "source": "Livemint",
+      "published": "2026-12-29T15:37:30Z",
+      "sector": "General",
+      "sentiment": "Negative"
+    },
+    {
+      "headline": "A year of living dangerously?",
+      "source": "BusinessLine",
+      "published": "2026-12-29T15:37:12Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Investing in 2027? 5 investment options Indian investors should watch - from mutual funds to gold ETFs; list",
+      "source": "Livemint",
+      "published": "2026-12-29T15:37:10Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Beyond cost of care",
+      "source": "BusinessLine",
+      "published": "2026-12-29T15:26:07Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Sensex, Nifty fall on F&O expiry; rupee weakens to six-week low",
+      "source": "BusinessLine",
+      "published": "2026-12-29T15:20:09Z",
+      "sector": "General",
+      "sentiment": "Negative"
+    },
+    {
+      "headline": "Regulator eases Sir Ratan Tata Trust freeze partially; wants two of its three trustees to give up life tenure",
+      "source": "Livemint",
+      "published": "2026-12-29T15:17:02Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "India\u2019s automotive sector to reach \u20b923.65 trillion by FY28: Report",
+      "source": "BusinessLine",
+      "published": "2026-12-29T15:16:52Z",
+      "sector": "Auto",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Tax proposals to spur jobs, research, investment",
+      "source": "BusinessLine",
+      "published": "2026-12-29T15:15:49Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "The welcome entry of general purpose bonds",
+      "source": "BusinessLine",
+      "published": "2026-12-29T15:09:27Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Telangana govt extends tax exemption for EVs till Dec 2027",
+      "source": "BusinessLine",
+      "published": "2026-12-29T15:01:39Z",
+      "sector": "Auto",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "HDFC Bank lawsuit: US court picks Dutch fund as lead plaintiff over alleged MSRDC payments- What is the case?",
+      "source": "Livemint",
+      "published": "2026-12-29T14:47:28Z",
+      "sector": "Banking",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "PE-backed IPO exits hit record 50 in 2026 as investors turn to public markets",
+      "source": "BusinessLine",
+      "published": "2026-12-29T14:44:00Z",
+      "sector": "Insurance",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Today\u2019s Stock Recommendation: December 30, 2026",
+      "source": "BusinessLine",
+      "published": "2026-12-29T14:36:56Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Coca-Cola India posts 15% decline in FY26 net profit to \u20b9524 crore",
+      "source": "BusinessLine",
+      "published": "2026-12-29T14:19:17Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "UPL targets $200 mn from non-core asset sale",
+      "source": "BusinessLine",
+      "published": "2026-12-29T14:12:55Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "India seeks to avoid premature legitimisation of crypto-assets, FinMin to House Panel",
+      "source": "BusinessLine",
+      "published": "2026-12-29T13:58:19Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Non-PF assets drive PMS industry\u2019s strongest monthly growth of FY27",
+      "source": "BusinessLine",
+      "published": "2026-12-29T13:49:40Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Livspace customer left without furniture work updates after paying \u20b92.28 lakh; here\u2019s what the Delhi Commission ordered",
+      "source": "Livemint",
+      "published": "2026-12-29T13:43:07Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "BSE to levy 15% additional margin on 22 F&O stocks from January 1",
+      "source": "BusinessLine",
+      "published": "2026-12-29T13:37:27Z",
+      "sector": "Auto",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Broker\u2019s Call: IIFL Finance (Buy)",
+      "source": "BusinessLine",
+      "published": "2026-12-29T13:26:35Z",
+      "sector": "NBFC",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Day Trading Guide for December 30: Intraday supports, resistances for Nifty 50 stocks",
+      "source": "BusinessLine",
+      "published": "2026-12-29T13:19:12Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Missed ITR deadline? Filing belated AY 2026-27 return by Dec 31 still costs you capital loss benefits and interest",
+      "source": "Livemint",
+      "published": "2026-12-29T12:55:04Z",
+      "sector": "Defence",
+      "sentiment": "Negative"
+    },
+    {
+      "headline": "Checking your mutual fund app every day makes you poorer: See how 3 minutes on your screen costs you lakhs over time",
+      "source": "Livemint",
+      "published": "2026-12-29T12:51:24Z",
+      "sector": "Auto",
+      "sentiment": "Neutral"
+    },
     {
       "headline": "Labour shortage threatens Tamil Nadu textile industry\u2019s FTA ambitions",
       "source": "BusinessLine",
@@ -209,223 +426,6 @@
       "source": "BusinessLine",
       "published": "2026-12-29T10:26:35Z",
       "sector": "Auto",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "FDs for wealth creation: Are fixed deposits the smartest thing for portfolio diversification? Experts weigh in",
-      "source": "Livemint",
-      "published": "2026-12-29T10:25:18Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Top 3 worst-performing sectors in 2026: What dragged them down?",
-      "source": "BusinessLine",
-      "published": "2026-12-29T10:13:45Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Hindustan Construction Company bags \u20b9375-cr order from Adani Group",
-      "source": "BusinessLine",
-      "published": "2026-12-29T10:02:09Z",
-      "sector": "Infrastructure",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Indian envoy called in by Bangladesh govt; Dhaka expresses anguish over Hasina's attempted return",
-      "source": "BusinessLine",
-      "published": "2026-12-29T10:01:58Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Stop using UPI apps for 7 days, and your bank statement will quietly expose a spending habit you didn\u2019t know existed",
-      "source": "Livemint",
-      "published": "2026-12-29T09:58:28Z",
-      "sector": "Banking",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Union Budget 2027: Higher tax exemption, home loan deductions, LTCG relief, joint ITR filing \u2014 5 changes experts want",
-      "source": "Livemint",
-      "published": "2026-12-29T09:51:08Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "What is barrier-free tolling system introduced to reduce congestion? Here\u2019s how many are operational and how they work",
-      "source": "Livemint",
-      "published": "2026-12-29T09:32:59Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Investors in Indian equity should keep these four risks in mind in 2027",
-      "source": "Livemint",
-      "published": "2026-12-29T09:30:01Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "BSE to levy 15% additional margin on select equity derivatives from January 1",
-      "source": "BusinessLine",
-      "published": "2026-12-29T09:22:39Z",
-      "sector": "Auto",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Industrial growth to remain weak in coming months; India's FY27 GDP growth seen at 7.3%: Crisil",
-      "source": "BusinessLine",
-      "published": "2026-12-29T09:11:51Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "At 30, should all your money go to equity? Here is how to allocate it",
-      "source": "Business Standard",
-      "published": "2026-12-29T09:00:22Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Top 10 IPO stories of 2026: Biggest IPOs & market highlights",
-      "source": "BusinessLine",
-      "published": "2026-12-29T08:46:47Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "What to know about investing bonus in lump sum or staggered manner",
-      "source": "Business Standard",
-      "published": "2026-12-29T08:38:58Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "SIM binding explained: Will WhatsApp and Telegram stop working from 1 January 2027 if SIM is removed?",
-      "source": "Livemint",
-      "published": "2026-12-29T08:34:50Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "No return of Old Pension Scheme for central govt staff, Centre confirms",
-      "source": "Business Standard",
-      "published": "2026-12-29T08:32:32Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "What happens when AI becomes ubiquitous? Policymakers will have to deal with a whole new set of worries",
-      "source": "Livemint",
-      "published": "2026-12-29T08:30:00Z",
-      "sector": "Insurance",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Mutual funds, stocks, gold: Getting the balance right in a portfolio",
-      "source": "Business Standard",
-      "published": "2026-12-29T08:22:18Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Nifty PSU Bank tanks 2% amid cybersecurity woes; PNB, Canara Bank down 3%",
-      "source": "Business Standard",
-      "published": "2026-12-29T08:21:51Z",
-      "sector": "Banking",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Assetz plans to file updated papers for \u20b91,200-crore IPO in Jan 2027, eyes Q2FY27 listing",
-      "source": "BusinessLine",
-      "published": "2026-12-29T08:13:32Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Stronger rupee, weak demand to weigh on India's IT sector performance in Q3FY27: Report",
-      "source": "BusinessLine",
-      "published": "2026-12-29T08:09:57Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Best fixed deposit interest rates: These banks offer up to 7.4% on 3-year FDs. How much will \u20b91 lakh grow?",
-      "source": "Livemint",
-      "published": "2026-12-29T08:00:00Z",
-      "sector": "Banking",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Bajaj Healthcare shares rally 10% to 52-week high on high volumes",
-      "source": "Business Standard",
-      "published": "2026-12-29T07:59:27Z",
-      "sector": "Pharma",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Sensex sinks 509 points as selling deepens",
-      "source": "BusinessLine",
-      "published": "2026-12-29T07:36:02Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "IndiGo shares edge up amid weather disruption, tax order",
-      "source": "BusinessLine",
-      "published": "2026-12-29T07:31:44Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Tata Trusts to meet on January 4 after Maharashtra Charity Commissioner sets deadline to resolve disputes",
-      "source": "Livemint",
-      "published": "2026-12-29T07:18:26Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Cyient DLM share price plunges 35% in 2 days, hits 5-month low; here's why",
-      "source": "Business Standard",
-      "published": "2026-12-29T07:17:30Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Should you repay your education loan early or start investing first?",
-      "source": "Business Standard",
-      "published": "2026-12-29T07:13:09Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Salary credited: How to divide it between spending, saving and investing",
-      "source": "Business Standard",
-      "published": "2026-12-29T07:02:49Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "FarEye IPO: Microsoft-backed delivery software firm files draft papers with SEBI",
-      "source": "BusinessLine",
-      "published": "2026-12-29T07:00:00Z",
-      "sector": "IT",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "HDFC Bank falls, annual streak at risk",
-      "source": "BusinessLine",
-      "published": "2026-12-29T06:56:21Z",
-      "sector": "Banking",
-      "sentiment": "Negative"
-    },
-    {
-      "headline": "Gold price prediction 2027 in India: Check rate forecast by UBS, Morgan Stanley, HSBC, Goldman Sachs, Citi, JPMorgan",
-      "source": "Livemint",
-      "published": "2026-12-29T06:55:16Z",
-      "sector": "General",
       "sentiment": "Neutral"
     }
   ]
