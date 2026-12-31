@@ -1,9 +1,14 @@
 {
-  "lastUpdated": "2026-12-30 18:38 UTC",
+  "lastUpdated": "2026-12-31 00:37 UTC",
   "bullishSector": "Banking",
   "riskSector": "Defence",
   "emergingTheme": "Banking",
   "opportunities": [
+    {
+      "headline": "AdaniConneX bags $65 million more in record investment year from two owners",
+      "sector": "General",
+      "source": "Livemint"
+    },
     {
       "headline": "Man shocked by \u20b91.75 lakh mobile bill after 6-day Nepal trip; NCDRC orders telecom firm to pay \u20b925,000",
       "sector": "Telecom",
@@ -48,14 +53,14 @@
       "headline": "Non-PF assets drive PMS industry\u2019s strongest monthly growth of FY27",
       "sector": "General",
       "source": "BusinessLine"
-    },
-    {
-      "headline": "Livspace customer left without furniture work updates after paying \u20b92.28 lakh; here\u2019s what the Delhi Commission ordered",
-      "sector": "General",
-      "source": "Livemint"
     }
   ],
   "risks": [
+    {
+      "headline": "Venture debt ups the ante as pre-IPO, deeptech demand grows",
+      "sector": "General",
+      "source": "Livemint"
+    },
     {
       "headline": "Have you taken a gold loan? A 29% fall in gold prices could trigger margin calls and put your jewellery at risk",
       "sector": "General",
@@ -78,6 +83,34 @@
     }
   ],
   "news": [
+    {
+      "headline": "AdaniConneX bags $65 million more in record investment year from two owners",
+      "source": "Livemint",
+      "published": "2026-12-30T00:30:16Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Venture debt ups the ante as pre-IPO, deeptech demand grows",
+      "source": "Livemint",
+      "published": "2026-12-30T00:15:16Z",
+      "sector": "General",
+      "sentiment": "Negative"
+    },
+    {
+      "headline": "Sunil Kumar Singh appointed new CBDT chairman",
+      "source": "BusinessLine",
+      "published": "2026-12-29T23:09:02Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Luxembourg royal couple to visit India with 100-member delegation in January",
+      "source": "BusinessLine",
+      "published": "2026-12-29T22:56:38Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
     {
       "headline": "Man shocked by \u20b91.75 lakh mobile bill after 6-day Nepal trip; NCDRC orders telecom firm to pay \u20b925,000",
       "source": "Livemint",
@@ -398,34 +431,6 @@
       "source": "BusinessLine",
       "published": "2026-12-29T10:40:35Z",
       "sector": "Renewables",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "EyeROV completes \u20b947-crore Indian Navy order for indigenous underwater ROVs",
-      "source": "BusinessLine",
-      "published": "2026-12-29T10:36:41Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Gold price outlook 2027: Prices could hit fresh record highs as US Fed runs out of room to raise interest rates",
-      "source": "Livemint",
-      "published": "2026-12-29T10:33:57Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Trade deal to lift Himadri Speciality\u2019s US export volumes by 15-20% on tariff certainty, says CMD",
-      "source": "BusinessLine",
-      "published": "2026-12-29T10:31:55Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Adani Foundation plans longevity, personalised healthcare centre in Gujarat; IISc partnership also on cards",
-      "source": "BusinessLine",
-      "published": "2026-12-29T10:26:35Z",
-      "sector": "Auto",
       "sentiment": "Neutral"
     }
   ]
