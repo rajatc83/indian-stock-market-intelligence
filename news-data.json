@@ -1,9 +1,49 @@
 {
-  "lastUpdated": "2027-01-01 00:41 UTC",
-  "bullishSector": "Defence",
+  "lastUpdated": "2027-01-01 06:55 UTC",
+  "bullishSector": "Banking",
   "riskSector": "Metal",
-  "emergingTheme": "Defence",
+  "emergingTheme": "Banking",
   "opportunities": [
+    {
+      "headline": "Trump signs order to end money transfers to Somalia from US",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "YES Bank shares drop over 8% as investors book profits after SMBC deal",
+      "sector": "Banking",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "Copper surges over 9% on Trump tariffs, wiping out annual losses",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "Meet Chhattisgarh brothers who built \u2018 \u20b9150+ crore\u2019 spice brand, got \u20b91 crore investment from Shark Tank\u2019s Aman Gupta",
+      "sector": "General",
+      "source": "Livemint"
+    },
+    {
+      "headline": "PM Modi asks ministries to turn FTAs into export opportunities, push outreach for trade deals",
+      "sector": "General",
+      "source": "Moneycontrol"
+    },
+    {
+      "headline": "Rupee falls 14 paise to 93.85 against US dollar in early trade",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "Odisha cabinet approves CWC report, agreement between CMs on Mahanadi dispute with Chhattisgarh",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "AI safety takes centre stage as Anthropic, Microsoft CEOs call for stronger safeguards",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
     {
       "headline": "From salary slips to capital gains: Tax mistakes salaried investors should avoid",
       "sector": "General",
@@ -13,49 +53,19 @@
       "headline": "High growth, resilience \u2013 and the chinks within",
       "sector": "General",
       "source": "BusinessLine"
-    },
-    {
-      "headline": "Charity regulator has limited scope to act against SRTT, say legal experts",
-      "sector": "General",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "Tata Trusts row: Charity Commissioner seeks full records of meeting that appointed Neville Tata - CNBC TV18",
-      "sector": "Auto",
-      "source": "CNBCTV18"
-    },
-    {
-      "headline": "Regulator seeks full records of meeting that made Noel Tata's son a trustee",
-      "sector": "General",
-      "source": "Livemint"
-    },
-    {
-      "headline": "M&A deals hots up with top-10 deals adding up to \u20b912.23 lakh crore",
-      "sector": "General",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "What is PhysicsWallah building in Noida on a 19 acre plot? Inside its \u20b9330 crore UP government-backed expansion",
-      "sector": "General",
-      "source": "Livemint"
-    },
-    {
-      "headline": "Sensex falls 636 points, Nifty slips below 25,100 as late selling wipes out early gains",
-      "sector": "Defence",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "Rupee falls 5 paise to close at 93.68 against US dollar",
-      "sector": "General",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "Yes Bank clears Sumitomo investment; Japanese lender to own 62% stake",
-      "sector": "Banking",
-      "source": "Livemint"
     }
   ],
   "risks": [
+    {
+      "headline": "India\u2019s household debt climbs to 45.9% of GDP; RBI warns of multiple loans and pressure on borrowers\u2019 repayment capacity",
+      "sector": "General",
+      "source": "Livemint"
+    },
+    {
+      "headline": "JSW Cement says GST authorities drop \u20b9229.85 crore demand",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
     {
       "headline": "Gold, silver prices crash in 2026: What drove the sharp correction and should investors buy these metals in 2027?",
       "sector": "Metal",
@@ -65,14 +75,205 @@
       "headline": "RBL Bank gets relief as Delhi tax department drops \u20b9164 crore GST demand - CNBC TV18",
       "sector": "Banking",
       "source": "CNBCTV18"
-    },
-    {
-      "headline": "Dixon shares trim sharp losses after HKC venture ends",
-      "sector": "General",
-      "source": "BusinessLine"
     }
   ],
   "news": [
+    {
+      "headline": "India highlights seafarer safety, Global South concerns at UN in 2026",
+      "source": "BusinessLine",
+      "published": "2026-12-31T06:44:02Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "India\u2019s diplomacy weathered a turbulent 2026",
+      "source": "BusinessLine",
+      "published": "2026-12-31T06:28:02Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Trump signs order to end money transfers to Somalia from US",
+      "source": "BusinessLine",
+      "published": "2026-12-31T06:27:57Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Startup employees find new ways to sell Esops. Secondary funds take the load off",
+      "source": "Livemint",
+      "published": "2026-12-31T06:25:36Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "From cautious to bullish: Global brokerages raise India bets as 2026 progresses",
+      "source": "BusinessLine",
+      "published": "2026-12-31T06:21:54Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist",
+      "source": "BusinessLine",
+      "published": "2026-12-31T06:17:14Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Why sectoral funds may make more sense than picking individual stocks",
+      "source": "Livemint",
+      "published": "2026-12-31T06:09:23Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "YES Bank shares drop over 8% as investors book profits after SMBC deal",
+      "source": "BusinessLine",
+      "published": "2026-12-31T06:07:11Z",
+      "sector": "Banking",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Nifty Prediction Today \u2013 December 31, 2026: Nifty 50 Futures: Can go either way. Stay out",
+      "source": "BusinessLine",
+      "published": "2026-12-31T05:39:39Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Copper surges over 9% on Trump tariffs, wiping out annual losses",
+      "source": "BusinessLine",
+      "published": "2026-12-31T05:31:38Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "LIC gets \u20b9506 crore GST demand notice: What is the tax dispute about?",
+      "source": "Livemint",
+      "published": "2026-12-31T05:26:07Z",
+      "sector": "Insurance",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Meet Chhattisgarh brothers who built \u2018 \u20b9150+ crore\u2019 spice brand, got \u20b91 crore investment from Shark Tank\u2019s Aman Gupta",
+      "source": "Livemint",
+      "published": "2026-12-31T05:06:33Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "110 chip design start-ups, MSMEs receive support under semiconductor incentive scheme: Govt",
+      "source": "BusinessLine",
+      "published": "2026-12-31T04:31:45Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "PM Modi asks ministries to turn FTAs into export opportunities, push outreach for trade deals",
+      "source": "Moneycontrol",
+      "published": "2026-12-31T04:27:44Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Rupee falls 14 paise to 93.85 against US dollar in early trade",
+      "source": "BusinessLine",
+      "published": "2026-12-31T04:24:46Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Odisha cabinet approves CWC report, agreement between CMs on Mahanadi dispute with Chhattisgarh",
+      "source": "BusinessLine",
+      "published": "2026-12-31T04:19:38Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Sensex, Nifty open higher; Hindalco jumps nearly 4%",
+      "source": "BusinessLine",
+      "published": "2026-12-31T04:10:16Z",
+      "sector": "Metal",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Gold, silver prices today, 31 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
+      "source": "Livemint",
+      "published": "2026-12-31T03:52:42Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Zoho discloses customer data breach after social engineering attack on employee accounts",
+      "source": "Moneycontrol",
+      "published": "2026-12-31T03:10:50Z",
+      "sector": "Capital Goods",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "AI safety takes centre stage as Anthropic, Microsoft CEOs call for stronger safeguards",
+      "source": "BusinessLine",
+      "published": "2026-12-31T03:05:20Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Indian markets in 2026: How war, rising oil prices and interest rates affected your money",
+      "source": "Moneycontrol",
+      "published": "2026-12-31T03:01:02Z",
+      "sector": "Oil & Gas",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "India\u2019s household debt climbs to 45.9% of GDP; RBI warns of multiple loans and pressure on borrowers\u2019 repayment capacity",
+      "source": "Livemint",
+      "published": "2026-12-31T02:52:40Z",
+      "sector": "General",
+      "sentiment": "Negative"
+    },
+    {
+      "headline": "Last day of 2026 to begin on a cautious opening note for Indian stocks",
+      "source": "BusinessLine",
+      "published": "2026-12-31T02:15:58Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Buzzing stocks: Zydus Life, Bajaj Steel, IndoStar, Uravi Defence, HEG Advanced, Tejas Networks, Gallantt Ispat",
+      "source": "BusinessLine",
+      "published": "2026-12-31T02:10:49Z",
+      "sector": "Defence",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Buzzing stocks. Zydus Life, Bajaj Steel, IndoStar, Uravi Defence, HEG Advanced, Tejas Networks, Gallantt Spat",
+      "source": "BusinessLine",
+      "published": "2026-12-31T02:02:49Z",
+      "sector": "Defence",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Oil market braces for 2027 surplus after a year beset by crises",
+      "source": "Moneycontrol",
+      "published": "2026-12-31T01:59:35Z",
+      "sector": "Oil & Gas",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "JSW Cement says GST authorities drop \u20b9229.85 crore demand",
+      "source": "BusinessLine",
+      "published": "2026-12-31T01:27:54Z",
+      "sector": "General",
+      "sentiment": "Negative"
+    },
+    {
+      "headline": "Sensex today | Stock Market Live Updates: Stock to buy today: Gabriel India (\u20b91,530) \u2013 BUY",
+      "source": "BusinessLine",
+      "published": "2026-12-31T01:05:06Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
     {
       "headline": "Infosys new salary structure: How FY27 hikes, 50% basic pay rule may affect employees' salaries \u2013 what we know",
       "source": "Livemint",
@@ -224,202 +425,6 @@
       "headline": "Unimech Aerospace commissions \u20b920-crore special process cell in existing Bengaluru facility",
       "source": "BusinessLine",
       "published": "2026-12-30T14:12:40Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Charity regulator has limited scope to act against SRTT, say legal experts",
-      "source": "BusinessLine",
-      "published": "2026-12-30T14:05:51Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "PPF vs NSC vs SCSS interest rates in 2027: Could PPF investors get higher returns from January? Here's what to know",
-      "source": "Livemint",
-      "published": "2026-12-30T14:00:50Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Google, Microsoft and Meta turn away from Nvidia? How Jensen Huang's chip empire is losing its grip",
-      "source": "Livemint",
-      "published": "2026-12-30T13:54:41Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Tata Trusts row: Charity Commissioner seeks full records of meeting that appointed Neville Tata - CNBC TV18",
-      "source": "CNBCTV18",
-      "published": "2026-12-30T13:33:30Z",
-      "sector": "Auto",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Regulator seeks full records of meeting that made Noel Tata's son a trustee",
-      "source": "Livemint",
-      "published": "2026-12-30T13:24:42Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "M&A deals hots up with top-10 deals adding up to \u20b912.23 lakh crore",
-      "source": "BusinessLine",
-      "published": "2026-12-30T13:20:56Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "A billion-dollar cybersecurity business takes shape at Infosys",
-      "source": "Livemint",
-      "published": "2026-12-30T13:16:50Z",
-      "sector": "IT",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "94% of active large-cap funds beat the benchmark in 2026: Should you choose them over index funds in 2027? Expert views",
-      "source": "Livemint",
-      "published": "2026-12-30T12:44:40Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Indian economy shows resilience; remains exposed to AI-related risks: RBI",
-      "source": "BusinessLine",
-      "published": "2026-12-30T12:36:29Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "What is PhysicsWallah building in Noida on a 19 acre plot? Inside its \u20b9330 crore UP government-backed expansion",
-      "source": "Livemint",
-      "published": "2026-12-30T12:28:43Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Kitex to shut Kizhakkambalam fabric processing unit on December 31",
-      "source": "BusinessLine",
-      "published": "2026-12-30T12:19:15Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "RBL Bank gets relief as Delhi tax department drops \u20b9164 crore GST demand - CNBC TV18",
-      "source": "CNBCTV18",
-      "published": "2026-12-30T12:18:44Z",
-      "sector": "Banking",
-      "sentiment": "Negative"
-    },
-    {
-      "headline": "Unimech Aerospace commissions \u20b920 crore special process cell at Bengaluru facility",
-      "source": "BusinessLine",
-      "published": "2026-12-30T12:04:41Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Indian e-commerce grows on demand from smaller cities, quick commerce jumps 75%: Report",
-      "source": "BusinessLine",
-      "published": "2026-12-30T11:58:30Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Govt extends textile PLI application deadline by 2 months till Feb 28",
-      "source": "BusinessLine",
-      "published": "2026-12-30T11:57:59Z",
-      "sector": "Insurance",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Sensex falls 636 points, Nifty slips below 25,100 as late selling wipes out early gains",
-      "source": "BusinessLine",
-      "published": "2026-12-30T11:57:31Z",
-      "sector": "Defence",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "RBI chief flags cyber risks, says financial stability not just about balance sheets",
-      "source": "Livemint",
-      "published": "2026-12-30T11:55:04Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Japan\u2019s SMBC\u00a0to up stake in YES BANK from 24.90% to 62%",
-      "source": "BusinessLine",
-      "published": "2026-12-30T11:36:21Z",
-      "sector": "Banking",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Air Ayodhya targets March 2027 launch; plans flights to Ayodhya, Varanasi, Gaya and other religious destinations",
-      "source": "Livemint",
-      "published": "2026-12-30T11:16:08Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "OnePlus Pad Go 2r: Raring to go!",
-      "source": "BusinessLine",
-      "published": "2026-12-30T11:01:58Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Best performing mutual funds in India in last 1 year, all top 5 schemes from healthcare sector | check returns in 2026",
-      "source": "Livemint",
-      "published": "2026-12-30T11:01:30Z",
-      "sector": "Pharma",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Sensex today | Stock Market Highlights: Sensex ends 635 pts down at 81,546, Nifty closes at 25,078; BSE, Shriram Finance lose most",
-      "source": "BusinessLine",
-      "published": "2026-12-30T10:59:15Z",
-      "sector": "NBFC",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Ashok Leyland announces completion of Hinduja Leyland Finance\u2019s merger with NDL Ventures",
-      "source": "BusinessLine",
-      "published": "2026-12-30T10:50:51Z",
-      "sector": "NBFC",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Rupee falls 5 paise to close at 93.68 against US dollar",
-      "source": "BusinessLine",
-      "published": "2026-12-30T10:48:28Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Yes Bank clears Sumitomo investment; Japanese lender to own 62% stake",
-      "source": "Livemint",
-      "published": "2026-12-30T10:39:23Z",
-      "sector": "Banking",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "War and oil bruise markets; 2027 hinges on earnings",
-      "source": "BusinessLine",
-      "published": "2026-12-30T10:36:53Z",
-      "sector": "Oil & Gas",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Govt extends textile PLI application deadline to 28 February",
-      "source": "Livemint",
-      "published": "2026-12-30T10:31:56Z",
-      "sector": "Insurance",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Cupid sinks 28% on F&O debut, drags linked stocks",
-      "source": "BusinessLine",
-      "published": "2026-12-30T10:27:31Z",
       "sector": "General",
       "sentiment": "Neutral"
     }
