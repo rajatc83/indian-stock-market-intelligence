@@ -1,9 +1,44 @@
 {
-  "lastUpdated": "2027-01-02 00:38 UTC",
-  "bullishSector": "Banking",
+  "lastUpdated": "2027-01-02 06:38 UTC",
+  "bullishSector": "Metal",
   "riskSector": "Under Analysis",
-  "emergingTheme": "Banking",
+  "emergingTheme": "Metal",
   "opportunities": [
+    {
+      "headline": "India's steel demand to grow 7% in 2027, outpace production growth: BigMint",
+      "sector": "Metal",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "Institutional investments in Indian real estate touch record $9.1 billion in 2026",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "Steelmakers set for stronger earnings recovery in 2027 as domestic demand, import curbs support prices: Report",
+      "sector": "Metal",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "Rupee starts 2027 in the red, falls 44 paise to 93.90 as oil surges on Iran tensions",
+      "sector": "Oil & Gas",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "RBI sees private investment cycle reviving as capex pipeline rises to \u20b93.2 lakh crore",
+      "sector": "Auto",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "India\u2019s growth seen moderating to 7% in 2027; inflation may ease to 4.5-5%",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "KVP interest rate January-March 2027: 7.5% return retained; check when your investment will double and maturity period",
+      "sector": "General",
+      "source": "Livemint"
+    },
     {
       "headline": "SEBI\u2019s 2027 reforms to lower investment thresholds, tighten scrutiny of IPO funds",
       "sector": "General",
@@ -18,56 +53,178 @@
       "headline": "\u2018Converting procurement intent into contracts remains a key gap\u2019",
       "sector": "General",
       "source": "BusinessLine"
-    },
-    {
-      "headline": "Hyderabad consumer panel orders Kia India, dealer to pay \u20b91.1 lakh over recurring Carens DPF trouble",
-      "sector": "General",
-      "source": "Livemint"
-    },
-    {
-      "headline": "PE-VC investments reach a four-year high at $48.5 billion in 2026",
-      "sector": "General",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "Capex grows by over 14.6% in April-Nov",
-      "sector": "General",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "Deep-sea fishing, offshore mariculture offer growth opportunities for India: CMFRI",
-      "sector": "General",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "Refex bags \u20b9244-crore ash contract",
-      "sector": "General",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "\u2018Converting procurement intent into contracts remains a key gap\u2019",
-      "sector": "General",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "CAIT and IACCIA sign MoU to expand trade and investment ties with 22 Arab countries",
-      "sector": "General",
-      "source": "BusinessLine"
     }
   ],
-  "risks": [
-    {
-      "headline": "India\u2019s household debt climbs to 45.9% of GDP; RBI warns of multiple loans and pressure on borrowers\u2019 repayment capacity",
-      "sector": "General",
-      "source": "Livemint"
-    },
-    {
-      "headline": "JSW Cement says GST authorities drop \u20b9229.85 crore demand",
-      "sector": "General",
-      "source": "BusinessLine"
-    }
-  ],
+  "risks": [],
   "news": [
+    {
+      "headline": "India's steel demand to grow 7% in 2027, outpace production growth: BigMint",
+      "source": "BusinessLine",
+      "published": "2027-01-01T06:00:11Z",
+      "sector": "Metal",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Institutional investments in Indian real estate touch record $9.1 billion in 2026",
+      "source": "BusinessLine",
+      "published": "2027-01-01T05:51:11Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "New Year 2027: 5 smart money habits young Indians should adopt in January to build long-term financial security",
+      "source": "Livemint",
+      "published": "2027-01-01T05:41:18Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Steelmakers set for stronger earnings recovery in 2027 as domestic demand, import curbs support prices: Report",
+      "source": "BusinessLine",
+      "published": "2027-01-01T05:24:51Z",
+      "sector": "Metal",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Nifty Prediction Today \u2013 January 01, 2027: Nifty 50 Futures: Bullish. Can rise more",
+      "source": "BusinessLine",
+      "published": "2027-01-01T05:18:58Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Zepto raises \u20b9444 crore from existing backers in pre-IPO round, listing remains elusive",
+      "source": "Livemint",
+      "published": "2027-01-01T05:17:55Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "SGB 2018-19 Series IV redemption: Investors earn up to 302% returns as RBI fixes final price",
+      "source": "Livemint",
+      "published": "2027-01-01T04:57:51Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Rupee starts 2027 in the red, falls 44 paise to 93.90 as oil surges on Iran tensions",
+      "source": "BusinessLine",
+      "published": "2027-01-01T04:40:34Z",
+      "sector": "Oil & Gas",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Zepto raises Rs 444 crore in pre-IPO placement, fresh issue to shrink",
+      "source": "Moneycontrol",
+      "published": "2027-01-01T04:31:46Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Sensex sheds 318 points as crude oil, US yields weigh",
+      "source": "BusinessLine",
+      "published": "2027-01-01T04:14:26Z",
+      "sector": "Oil & Gas",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Corporate FDs offer up to 8.95% interest in 2027, higher than bank FDs; check tenure-wise returns",
+      "source": "Livemint",
+      "published": "2027-01-01T04:05:01Z",
+      "sector": "Banking",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Tata Trusts deadlock: Mumbai Charity Commissioner sets January 15 deadline to appoint three trustees",
+      "source": "Livemint",
+      "published": "2027-01-01T04:03:38Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "No social media ban in India: Govt proposes algorithm transparency for child safety",
+      "source": "BusinessLine",
+      "published": "2027-01-01T03:58:38Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "FD Interest Rates 2027: 5 private banks offering up to 7.5% returns on fixed deposits; beat SBI, HDFC Bank, ICICI Bank",
+      "source": "Livemint",
+      "published": "2027-01-01T03:57:40Z",
+      "sector": "Banking",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Gold, silver prices today, 1 January: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
+      "source": "Livemint",
+      "published": "2027-01-01T03:52:12Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Oil regulator proposes separate bourse for fuel oil, naphtha, bitumen, pet coke and base oils",
+      "source": "BusinessLine",
+      "published": "2027-01-01T03:50:11Z",
+      "sector": "Oil & Gas",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "RBI sees private investment cycle reviving as capex pipeline rises to \u20b93.2 lakh crore",
+      "source": "BusinessLine",
+      "published": "2027-01-01T03:49:41Z",
+      "sector": "Auto",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Epiq Capital to launch $225 million third fund later this year",
+      "source": "Livemint",
+      "published": "2027-01-01T03:45:02Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Rupee to start 2027 on weak note; RBI likely to step in at 94",
+      "source": "BusinessLine",
+      "published": "2027-01-01T03:30:17Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "India\u2019s growth seen moderating to 7% in 2027; inflation may ease to 4.5-5%",
+      "source": "BusinessLine",
+      "published": "2027-01-01T03:09:20Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Where to invest in 2027: Check stock market outlook this year for your short-term and long-term goals",
+      "source": "Livemint",
+      "published": "2027-01-01T03:04:54Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Indian shares to open lower as Mideast worries push oil above $90",
+      "source": "BusinessLine",
+      "published": "2027-01-01T02:56:11Z",
+      "sector": "Oil & Gas",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "KVP interest rate January-March 2027: 7.5% return retained; check when your investment will double and maturity period",
+      "source": "Livemint",
+      "published": "2027-01-01T01:36:41Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Sensex today | Stock Market Live Updates: Stock to buy today: Vijaya Diagnostic Centre (\u20b91,593) \u2013 BUY",
+      "source": "BusinessLine",
+      "published": "2027-01-01T01:03:23Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
     {
       "headline": "UP Cabinet clears infrastructure projects, semiconductor policy to generate 40,000 jobs",
       "source": "BusinessLine",
@@ -249,174 +406,6 @@
       "published": "2026-12-31T14:52:38Z",
       "sector": "Insurance",
       "sentiment": "Neutral"
-    },
-    {
-      "headline": "Tata Trusts opposes RBI oversight of trustee appointments",
-      "source": "BusinessLine",
-      "published": "2026-12-31T14:45:54Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "PPF, SCSS, NSC rates unchanged for January-March 2027: Check what savers will earn now",
-      "source": "Livemint",
-      "published": "2026-12-31T14:34:04Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "No communication from Qatar Energy on LNG supply from January: Petronet LNG",
-      "source": "BusinessLine",
-      "published": "2026-12-31T14:09:49Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Hyderabad consumer panel orders Kia India, dealer to pay \u20b91.1 lakh over recurring Carens DPF trouble",
-      "source": "Livemint",
-      "published": "2026-12-31T14:09:30Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "PE-VC investments reach a four-year high at $48.5 billion in 2026",
-      "source": "BusinessLine",
-      "published": "2026-12-31T14:03:06Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Greenfield Machilipatnam port on course for 2027 launch",
-      "source": "BusinessLine",
-      "published": "2026-12-31T13:45:26Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "MF investor base set to double to 12 crore in 3-4 years: Aditya Birla Sun Life AMC",
-      "source": "BusinessLine",
-      "published": "2026-12-31T13:44:07Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "10-Year Yield Set to End Year Above 5% First Time in Quarter Century...",
-      "source": "Moneycontrol",
-      "published": "2026-12-31T13:28:36Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Capex grows by over 14.6% in April-Nov",
-      "source": "BusinessLine",
-      "published": "2026-12-31T13:11:00Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Sensex, Nifty snap 10-year winning run",
-      "source": "BusinessLine",
-      "published": "2026-12-31T12:58:01Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "JioStar to sell seven TV channels to Rahul Johri-led consortium under CCI mandate, says report \u2013 Which are they?",
-      "source": "Livemint",
-      "published": "2026-12-31T12:39:23Z",
-      "sector": "Auto",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Pantomath sees primary market fundraising nearing \u20b94 lakh crore in 2027",
-      "source": "BusinessLine",
-      "published": "2026-12-31T12:30:11Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "New YouTube monetisation rules from January 2027: How creators can earn money as view and subscriber targets rise",
-      "source": "Livemint",
-      "published": "2026-12-31T12:27:55Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Akshayakalpa gets into backyard poultry to speed up manure composting",
-      "source": "BusinessLine",
-      "published": "2026-12-31T12:05:35Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Deep-sea fishing, offshore mariculture offer growth opportunities for India: CMFRI",
-      "source": "BusinessLine",
-      "published": "2026-12-31T11:51:44Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Meet Mira Kulkarni, who started Forest Essentials with \u20b92 lakh at 45; now acquired by Est\u00e9e Lauder",
-      "source": "Livemint",
-      "published": "2026-12-31T11:48:06Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Refex bags \u20b9244-crore ash contract",
-      "source": "BusinessLine",
-      "published": "2026-12-31T11:26:45Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "\u2018Converting procurement intent into contracts remains a key gap\u2019",
-      "source": "BusinessLine",
-      "published": "2026-12-31T11:06:02Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Wanbury bets on new products; shares jump 10%",
-      "source": "BusinessLine",
-      "published": "2026-12-31T10:42:46Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "CAIT and IACCIA sign MoU to expand trade and investment ties with 22 Arab countries",
-      "source": "BusinessLine",
-      "published": "2026-12-31T10:33:47Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "New loan aims to rescue lapsed life policies",
-      "source": "BusinessLine",
-      "published": "2026-12-31T10:31:41Z",
-      "sector": "Insurance",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Chasing returns, ignoring risk: What mutual fund investors got wrong in 2026 and how to fix it in 2027 \u2014 Experts suggest",
-      "source": "Livemint",
-      "published": "2026-12-31T10:25:27Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "New grammar of trust: India\u2019s defence ecosystem pivots to private-led scale",
-      "source": "BusinessLine",
-      "published": "2026-12-31T10:13:49Z",
-      "sector": "Defence",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Capex is back, but it is not broad-based, Axis Bank\u2019s Vijay Mudbagal",
-      "source": "BusinessLine",
-      "published": "2026-12-31T10:03:39Z",
-      "sector": "Banking",
-      "sentiment": "Positive"
     }
   ]
 }
