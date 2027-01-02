@@ -1,9 +1,39 @@
 {
-  "lastUpdated": "2027-01-02 06:38 UTC",
-  "bullishSector": "Metal",
-  "riskSector": "Under Analysis",
-  "emergingTheme": "Metal",
+  "lastUpdated": "2027-01-02 12:33 UTC",
+  "bullishSector": "Auto",
+  "riskSector": "Auto",
+  "emergingTheme": "Auto",
   "opportunities": [
+    {
+      "headline": "Quick commerce, food delivery platforms clock record orders as India rings in 2027",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "Indonesia order cushions Tata Motors as domestic CV sales growth moderates",
+      "sector": "Auto",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "Kalpataru Projects International bags new orders worth \u20b91,837 cr in India, abroad",
+      "sector": "Infrastructure",
+      "source": "BusinessLine"
+    },
+    {
+      "headline": "Down 37% in 6 months, up 1,147% in 5 years: Tejas Networks bags $77 million deal; can the stock bounce back?",
+      "sector": "General",
+      "source": "Livemint"
+    },
+    {
+      "headline": "Zydus Wellness shares rise up to 6% as Motilal Oswal upbeat on long-term growth",
+      "sector": "Pharma",
+      "source": "Moneycontrol"
+    },
+    {
+      "headline": "Meesho shares hit record high on earnings hopes",
+      "sector": "General",
+      "source": "BusinessLine"
+    },
     {
       "headline": "India's steel demand to grow 7% in 2027, outpace production growth: BigMint",
       "sector": "Metal",
@@ -23,40 +53,205 @@
       "headline": "Rupee starts 2027 in the red, falls 44 paise to 93.90 as oil surges on Iran tensions",
       "sector": "Oil & Gas",
       "source": "BusinessLine"
-    },
+    }
+  ],
+  "risks": [
     {
-      "headline": "RBI sees private investment cycle reviving as capex pipeline rises to \u20b93.2 lakh crore",
+      "headline": "Sensex, Nifty erase early losses as auto stocks gain",
       "sector": "Auto",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "India\u2019s growth seen moderating to 7% in 2027; inflation may ease to 4.5-5%",
-      "sector": "General",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "KVP interest rate January-March 2027: 7.5% return retained; check when your investment will double and maturity period",
-      "sector": "General",
-      "source": "Livemint"
-    },
-    {
-      "headline": "SEBI\u2019s 2027 reforms to lower investment thresholds, tighten scrutiny of IPO funds",
-      "sector": "General",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "Hospital expansion, specialised care and AI to shape India\u2019s healthcare sector in 2027",
-      "sector": "Pharma",
-      "source": "BusinessLine"
-    },
-    {
-      "headline": "\u2018Converting procurement intent into contracts remains a key gap\u2019",
-      "sector": "General",
       "source": "BusinessLine"
     }
   ],
-  "risks": [],
   "news": [
+    {
+      "headline": "Long bench time costs Infosys staff dearly: More employees hit with low ratings, PIP risk as hikes average 4\u20136%",
+      "source": "Livemint",
+      "published": "2027-01-01T11:50:35Z",
+      "sector": "IT",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Coal India incorporates subsidiary for renewable projects in Uttar Pradesh",
+      "source": "BusinessLine",
+      "published": "2027-01-01T11:48:14Z",
+      "sector": "Renewables",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "bl.Year-Ender 2026 | What lies ahead for India\u2019s banking and NBFC sectors in 2027?",
+      "source": "BusinessLine",
+      "published": "2027-01-01T11:42:36Z",
+      "sector": "Banking",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Quick commerce, food delivery platforms clock record orders as India rings in 2027",
+      "source": "BusinessLine",
+      "published": "2027-01-01T11:38:42Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Zepto raises \u20b9444 crore in pre-IPO placement ahead of IPO",
+      "source": "BusinessLine",
+      "published": "2027-01-01T11:04:59Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Indonesia order cushions Tata Motors as domestic CV sales growth moderates",
+      "source": "BusinessLine",
+      "published": "2027-01-01T10:52:13Z",
+      "sector": "Auto",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "New RBI Kisan Credit Card (KCC) rules from January 1, 2027: 6 year loan tenure, \u20b92 lakh collateral-free credit & more",
+      "source": "Livemint",
+      "published": "2027-01-01T10:47:43Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Govt notifies simplified regulatory framework to enhance 'ease of doing business' in TV, radio-broadcasting sector",
+      "source": "BusinessLine",
+      "published": "2027-01-01T10:43:00Z",
+      "sector": "Infrastructure",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Sensex today | Stock Market Highlights: Markets end first trading session of 2027 on bearish note",
+      "source": "BusinessLine",
+      "published": "2027-01-01T10:29:35Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "HDFC Bank shares trade lower on first trading day of 2027",
+      "source": "BusinessLine",
+      "published": "2027-01-01T09:35:59Z",
+      "sector": "Banking",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Free delivery trap: Why adding one more item hurts your bank balance far more than paying the fee and closing the app",
+      "source": "Livemint",
+      "published": "2027-01-01T09:33:27Z",
+      "sector": "Banking",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Emergency fund in 2027: Should you save for 3, 6 or 12 months of household expenses? Experts explain",
+      "source": "Livemint",
+      "published": "2027-01-01T09:17:08Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Adani bets \u20b92.5 lakh cr on nuclear power, $100 bn on AI data centres in five-sector push",
+      "source": "BusinessLine",
+      "published": "2027-01-01T09:16:53Z",
+      "sector": "Power",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Kalpataru Projects International bags new orders worth \u20b91,837 cr in India, abroad",
+      "source": "BusinessLine",
+      "published": "2027-01-01T09:01:02Z",
+      "sector": "Infrastructure",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "ACC merges with Ambuja Cements in 328:100 share-swap ratio",
+      "source": "BusinessLine",
+      "published": "2027-01-01T08:48:04Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Tata Motors' December CV sales rise 18% to 50,154 units",
+      "source": "BusinessLine",
+      "published": "2027-01-01T08:43:43Z",
+      "sector": "Auto",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "12 grapes, \u20b91 lakh gold coin: India\u2019s quirky New Year\u2019s Eve shopping trends",
+      "source": "BusinessLine",
+      "published": "2027-01-01T08:33:42Z",
+      "sector": "Auto",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Down 37% in 6 months, up 1,147% in 5 years: Tejas Networks bags $77 million deal; can the stock bounce back?",
+      "source": "Livemint",
+      "published": "2027-01-01T08:30:33Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Zydus Wellness shares rise up to 6% as Motilal Oswal upbeat on long-term growth",
+      "source": "Moneycontrol",
+      "published": "2027-01-01T08:20:10Z",
+      "sector": "Pharma",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Sensex, Nifty erase early losses as auto stocks gain",
+      "source": "BusinessLine",
+      "published": "2027-01-01T08:13:26Z",
+      "sector": "Auto",
+      "sentiment": "Negative"
+    },
+    {
+      "headline": "BSE shares rise as new fees kick in",
+      "source": "BusinessLine",
+      "published": "2027-01-01T08:04:12Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Swelect Energy Systems commissions a 5MW solar plant at Davanagere",
+      "source": "BusinessLine",
+      "published": "2027-01-01T07:55:22Z",
+      "sector": "Renewables",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Mutual fund portfolio overlap check: 5 things investors must review before starting new SIPs in 2027 new year",
+      "source": "Livemint",
+      "published": "2027-01-01T07:46:46Z",
+      "sector": "Auto",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "RVNL edges up, but stays near 52-week low",
+      "source": "BusinessLine",
+      "published": "2027-01-01T07:41:55Z",
+      "sector": "Railways",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "Meesho shares hit record high on earnings hopes",
+      "source": "BusinessLine",
+      "published": "2027-01-01T07:17:00Z",
+      "sector": "General",
+      "sentiment": "Positive"
+    },
+    {
+      "headline": "Small savings rates January-March 2027: PPF stays at 7.1%, SCSS and Sukanya Samriddhi offer 8.2% returns to investors!",
+      "source": "Livemint",
+      "published": "2027-01-01T07:03:08Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
+    {
+      "headline": "TotalEnergies to invest another \u20b91,550 crore in JV with Adani Green",
+      "source": "BusinessLine",
+      "published": "2027-01-01T06:42:55Z",
+      "sector": "General",
+      "sentiment": "Neutral"
+    },
     {
       "headline": "India's steel demand to grow 7% in 2027, outpace production growth: BigMint",
       "source": "BusinessLine",
@@ -217,195 +412,6 @@
       "published": "2027-01-01T01:36:41Z",
       "sector": "General",
       "sentiment": "Positive"
-    },
-    {
-      "headline": "Sensex today | Stock Market Live Updates: Stock to buy today: Vijaya Diagnostic Centre (\u20b91,593) \u2013 BUY",
-      "source": "BusinessLine",
-      "published": "2027-01-01T01:03:23Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "UP Cabinet clears infrastructure projects, semiconductor policy to generate 40,000 jobs",
-      "source": "BusinessLine",
-      "published": "2027-01-01T00:30:37Z",
-      "sector": "Insurance",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Delayed UPI rules and merchant fees leave payments firms in limbo",
-      "source": "Livemint",
-      "published": "2027-01-01T00:30:16Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Crisis-hit SpiceJet pushes June quarter earnings deadline to January 30",
-      "source": "BusinessLine",
-      "published": "2027-01-01T00:10:07Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "UPI market-share cap deferred by a year to December 2027; PhonePe, Google Pay benefit",
-      "source": "BusinessLine",
-      "published": "2027-01-01T00:04:00Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "The Fed\u2019s risky retreat from transparency",
-      "source": "Livemint",
-      "published": "2026-12-31T22:00:10Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Indias SpiceJet delays overdue June-quarter results amid funding crisis",
-      "source": "Livemint",
-      "published": "2026-12-31T20:39:31Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Will AI vindicate Karl Marx?",
-      "source": "Livemint",
-      "published": "2026-12-31T18:30:07Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "New Year relief: PhonePe, Google Pay get another year to meet UPI market share cap",
-      "source": "Livemint",
-      "published": "2026-12-31T17:59:54Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Top Business & Market Headlines Today \u2014 BL Morning Report, January 1, 2027",
-      "source": "BusinessLine",
-      "published": "2026-12-31T17:15:18Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Baroda BNP Paribas MF mops up \u20b9828 cr via Balanced Hybrid NFO",
-      "source": "BusinessLine",
-      "published": "2026-12-31T16:52:01Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Vedanta Aluminium \u20b93,400 crore share buyback opens January 1, closes January 7",
-      "source": "BusinessLine",
-      "published": "2026-12-31T16:37:55Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "SEBI\u2019s 2027 reforms to lower investment thresholds, tighten scrutiny of IPO funds",
-      "source": "BusinessLine",
-      "published": "2026-12-31T16:22:17Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "NSE\u2019s electricity futures market share plunges from 75% to 3% in 2026",
-      "source": "BusinessLine",
-      "published": "2026-12-31T16:19:29Z",
-      "sector": "Power",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Hospital expansion, specialised care and AI to shape India\u2019s healthcare sector in 2027",
-      "source": "BusinessLine",
-      "published": "2026-12-31T16:15:09Z",
-      "sector": "Pharma",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "Irdai extends deadline for panel report on insurance distribution reforms",
-      "source": "Livemint",
-      "published": "2026-12-31T16:11:50Z",
-      "sector": "Insurance",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Hope amidst chaos",
-      "source": "BusinessLine",
-      "published": "2026-12-31T15:53:22Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "2027: The year readiness becomes strategy",
-      "source": "BusinessLine",
-      "published": "2026-12-31T15:52:46Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Why India\u2019s rich are ditching old-money pin codes to bet early on new business hubs and rising Tier-2 cities",
-      "source": "Livemint",
-      "published": "2026-12-31T15:51:26Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "\u2018Converting procurement intent into contracts remains a key gap\u2019",
-      "source": "BusinessLine",
-      "published": "2026-12-31T15:51:21Z",
-      "sector": "General",
-      "sentiment": "Positive"
-    },
-    {
-      "headline": "RBI Financial Stability Report flags inflation risks: Will interest rates rise further in 2027? Expert weighs in",
-      "source": "Livemint",
-      "published": "2026-12-31T15:43:26Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Exclusive: Nikhil Kamath never approached Goa govt for startup city land \u2014 sources | Why acquiring 2,000 acres is tough",
-      "source": "Livemint",
-      "published": "2026-12-31T15:43:08Z",
-      "sector": "Auto",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Offshore tax havens\u2019 dollar affair",
-      "source": "BusinessLine",
-      "published": "2026-12-31T15:20:35Z",
-      "sector": "General",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Powering women\u2019s work",
-      "source": "BusinessLine",
-      "published": "2026-12-31T15:18:21Z",
-      "sector": "Power",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Oil \u2014 Turning turbulence into leverage",
-      "source": "BusinessLine",
-      "published": "2026-12-31T15:08:21Z",
-      "sector": "Auto",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "Axis Group, Max Financial extend listing timeline for insurance JV by a year to Apr 2028",
-      "source": "Livemint",
-      "published": "2026-12-31T15:08:08Z",
-      "sector": "Insurance",
-      "sentiment": "Neutral"
-    },
-    {
-      "headline": "IRDAI extends expert committee deadline on insurance distribution reforms to January 31, 2027",
-      "source": "BusinessLine",
-      "published": "2026-12-31T14:52:38Z",
-      "sector": "Insurance",
-      "sentiment": "Neutral"
     }
   ]
 }
